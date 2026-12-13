@@ -222,6 +222,21 @@ a{color:inherit}button,input,select{font:inherit;color:inherit}
 .tl p{margin:0 0 6px;color:var(--ink2);font-size:15.5px}
 .tl a{font:600 14px var(--sans);color:var(--claret);text-decoration:none}
 
+
+/* Ma liste (formulaire -> mail pré-rempli) */
+.mlb{height:38px;border:1px solid var(--claret);background:var(--claret);color:#fff;font:600 14px var(--sans);padding:0 14px;border-radius:2px;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.mlb:hover{filter:brightness(1.1)}
+.mlf label{display:block;font:700 12px var(--sans);letter-spacing:.08em;text-transform:uppercase;margin:18px 0 6px}
+.mlf textarea,.mlf input,.mlf select{width:100%;border:1px solid var(--line);background:var(--paper);border-radius:2px;padding:10px 12px;font:400 16px var(--sans);color:var(--ink)}
+.mlf textarea{min-height:110px;resize:vertical}
+.seg{display:flex;flex-wrap:wrap;gap:0;border:1px solid var(--rule)}
+.seg button{flex:1;border:0;background:none;padding:10px 8px;font:600 14px var(--sans);cursor:pointer;color:var(--ink)}
+.seg button+button{border-left:1px solid var(--rule)}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.mlf .go{margin-top:22px;width:100%;height:48px;border:0;background:var(--claret);color:#fff;font:700 16px var(--sans);cursor:pointer;border-radius:2px}
+.mlf .hint{font:400 14px/1.5 var(--sans);color:var(--ink2);margin:10px 0 0}
+.mlf pre{white-space:pre-wrap;background:var(--deep);padding:10px 12px;font:500 14px/1.5 ui-monospace,monospace;margin:8px 0 0}
+
 /* Pied */
 footer{background:var(--ink);color:color-mix(in srgb,var(--bg) 80%,transparent);margin-top:56px}
 footer .wrap{padding-block:34px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;font:400 14px/1.6 var(--sans)}
@@ -245,6 +260,7 @@ footer a{color:var(--bg)}
     <input class="q" id="q" type="search" placeholder="Entreprise, dirigeant, cabinet…" aria-label="Rechercher">
     <select class="sel" id="fs" aria-label="Filtrer par secteur"><option value="">Tous secteurs</option></select>
     <select class="sel" id="fr" aria-label="Filtrer par région"><option value="">Toutes régions</option></select>
+    <button class="mlb" type="button" id="mlOpen">＋ Ma liste perso</button>
   </div>
 </div></nav>
 
@@ -273,6 +289,21 @@ footer a{color:var(--bg)}
 </main>
 
 <div class="fiche" id="fiche" hidden><div class="fiche-bg" data-close></div><aside class="fiche-p" role="dialog" aria-modal="true" aria-labelledby="fT"><button class="fiche-x" type="button" data-close aria-label="Fermer la fiche">×</button><div id="fB"></div></aside></div>
+
+<div class="fiche" id="ml" hidden><div class="fiche-bg" data-mlclose></div><aside class="fiche-p" role="dialog" aria-modal="true" aria-labelledby="mlT"><button class="fiche-x" type="button" data-mlclose aria-label="Fermer">×</button>
+<div class="fh"><span class="kick">Ta veille perso</span><h2 id="mlT">Ma liste</h2></div>
+<p class="fsum">Ajoute tes clients, cibles, placements ou rencontres : ils seront suivis à chaque édition et regroupés en haut de ton mail, dans « Concerne ta liste ». Ta liste reste privée et n'apparaît jamais sur ce site.</p>
+<form class="mlf" id="mlf">
+<label>Je veux</label><div class="seg" id="mlAct"><button type="button" data-a="ajout" aria-pressed="true">Ajouter</button><button type="button" data-a="retrait" aria-pressed="false">Retirer</button><button type="button" data-a="liste" aria-pressed="false">Voir ma liste</button></div>
+<div id="mlFields">
+<label for="mlN">Société(s) ou personne(s)</label><textarea id="mlN" placeholder="Une par ligne, ex.&#10;Castel&#10;Inetum"></textarea>
+<div id="mlTypeW"><label for="mlType">C'est</label><select id="mlType"><option value="client">Un client</option><option value="cible">Une cible</option><option value="placement">Un placement</option><option value="rencontre">Une rencontre</option><option value="autre">Autre</option></select>
+<label for="mlNote">Note (facultatif)</label><input id="mlNote" placeholder="ex. en cours de vente, suivre le futur DG"></div>
+</div>
+<button class="go" type="submit">Envoyer ma demande</button>
+<p class="hint">Ton appli mail s'ouvre avec la demande déjà rédigée : il ne reste qu'à appuyer sur Envoyer, <b>depuis ton adresse habituelle</b>. C'est pris en compte à l'édition suivante (8h45 ou 18h45) et tu reçois un « C'est noté ✅ ».</p>
+<p class="hint" id="mlPrevH" hidden>Aperçu du mail :</p><pre id="mlPrev" hidden></pre>
+</form></aside></div>
 
 <footer><div class="wrap">
   <div><h2>Qui Bouge</h2><p>Résumés courts rédigés à partir de la presse en ligne. Chaque article appartient à son journal : les liens mènent aux sources. Deux éditions par jour, vers 8h45 et 18h45.</p></div>
@@ -423,6 +454,18 @@ document.addEventListener("click",e=>{const s=e.target.closest(".star");if(s){co
   if(e.target.closest("[data-close]")){closeF();return}
   const g=e.target.closest("[data-go]");if(g){if(cat!=="all"||foc||sect||reg||q){cat="all";foc="";sect="";reg="";q="";$("q").value="";selects();radar();nav();feed()}const t=document.getElementById("a-"+g.dataset.go);if(t){t.classList.add("in");t.scrollIntoView({behavior:"smooth",block:"center"})}}});
 addEventListener("pagehide",()=>{if(items.length)ls.set("b_seen",Date.now())});
+
+const ML="quibouge.alertes@gmail.com";let mlA="ajout";
+const mlLines=()=>{if(mlA==="liste")return["Liste"];const n=$("mlN").value.split(/\n|;/).map(x=>x.trim()).filter(Boolean);const note=$("mlNote").value.trim();return n.map(x=>mlA==="ajout"?`Ajout : ${x} (${$("mlType").value})${note?" — "+note:""}`:`Retrait : ${x}`)};
+const mlPrev=()=>{const l=mlLines();$("mlPrev").textContent=l.join("\n");$("mlPrev").hidden=$("mlPrevH").hidden=!l.length};
+const mlOpen=()=>{const m=$("ml");m.hidden=false;document.body.style.overflow="hidden";setTimeout(()=>$("mlN").focus(),50)};
+const mlClose=()=>{$("ml").hidden=true;document.body.style.overflow=""};
+$("mlOpen").addEventListener("click",mlOpen);
+$("ml").addEventListener("click",e=>{if(e.target.closest("[data-mlclose]"))mlClose();const b=e.target.closest("[data-a]");if(b){mlA=b.dataset.a;$("mlAct").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));$("mlFields").hidden=mlA==="liste";$("mlTypeW").hidden=mlA!=="ajout";mlPrev()}});
+["mlN","mlType","mlNote"].forEach(id=>$(id).addEventListener("input",mlPrev));
+$("mlf").addEventListener("submit",e=>{e.preventDefault();const l=mlLines();if(!l.length){$("mlN").focus();return}location.href=`mailto:${ML}?subject=${encodeURIComponent("Qui Bouge – ma liste")}&body=${encodeURIComponent(l.join("\n")+"\n")}`});
+addEventListener("keydown",e=>{if(e.key==="Escape")mlClose()});
+if(location.hash==="#liste")mlOpen();
 observe();
 const GC="quibouge";if(GC&&/github\.io$/.test(location.hostname)){const t=document.createElement("script");t.async=true;t.dataset.goatcounter="https://"+GC+".goatcounter.com/count";t.src="https://gc.zgo.at/count.js";document.body.appendChild(t)}
 
