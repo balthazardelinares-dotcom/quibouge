@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-13T20:10:00Z",
+ "maj": "2026-12-13T21:05:00Z",
  "alertes": [
   {
    "ajout": 1797192500008,
@@ -41,8 +41,9 @@
     }
    ],
    "piste": "Factorial achète en série depuis sa levée de 150 M$ : recrutements IA et expansion en Allemagne à venir.",
+   "region": "International",
    "resume": "Le spécialiste barcelonais des logiciels RH rachète l'allemand Kenjo (environ 1 100 clients) et Agyn, et crée un labo IA à Barcelone.",
-   "secteur": "Logiciels RH (international)",
+   "secteur": "Tech-Logiciels",
    "source": "FrenchWeb",
    "titre": "Factorial rachète Kenjo et Agyn et lance un labo IA",
    "url": "https://www.frenchweb.fr/breaking-news/factorial-signe-un-accord-pour-racheter-kenjo-et-acquiert-agyn-pour-lancer-son-laboratoire-d-ia/91f1200b-75b8-49b5-972e-a1ba2512340c",
@@ -57,8 +58,9 @@
     "Avio",
     "Iceye"
    ],
+   "region": "International",
    "resume": "L'italien Leonardo monte au capital d'Avio pendant que le finlandais Iceye maintient son projet de rachat, estimé à environ 2 Md€.",
-   "secteur": "Défense, spatial (international)",
+   "secteur": "Défense-Spatial",
    "source": "Boursorama (Reuters)",
    "titre": "Bataille pour le fabricant de fusées Avio",
    "url": "https://www.boursorama.com/bourse/actualites/offres-du-jour-fusions-et-acquisitions-15866416b6e11a4a8dc7f634a5b14535",
@@ -91,8 +93,9 @@
     }
    ],
    "piste": "Nouvelle business unit créée : il va falloir la staffer, et le groupe se pose en consolidateur d'un marché fragmenté.",
+   "region": "Île-de-France",
    "resume": "Aether reprend Canopée, spécialiste de la gestion externalisée de sociétés de projet (infrastructures, énergie, immobilier), et crée un pôle Real Asset Management.",
-   "secteur": "Finance",
+   "secteur": "Banque-Finance",
    "source": "Fiscalonline",
    "titre": "Aether Financial Services finalise le rachat de Canopée Associés",
    "url": "https://fiscalonline.com/on-en-parle/stephenson-harwood-conseille-aether-acquisition-canopee",
@@ -114,6 +117,7 @@
      "poste": "président de Rubix France"
     }
    ],
+   "region": "France",
    "resume": "Les trois sociétés françaises (15 salariés, 3 sites) rejoignent Rubix et complètent sa filiale LIMA, notamment sur les adhésifs mousse et le marquage au sol.",
    "secteur": "Industrie",
    "source": "Bearing News",
@@ -136,8 +140,9 @@
     }
    ],
    "piste": "PME en forte croissance externe : elle va avoir besoin de cadres (finance, intégration, direction de BU).",
+   "region": "Bretagne",
    "resume": "Le groupe breton vise plus de 100 M€ de chiffre d'affaires dès 2027 grâce à cette opération.",
-   "secteur": "Conseil",
+   "secteur": "Audit-Conseil",
    "source": "Le Télégramme",
    "titre": "Virage Conseil (Lorient) rachète Service Innovation Group France",
    "url": "https://www.titrespresse.com/32409942603/virage-conseil-group",
@@ -152,8 +157,9 @@
     "OHLA ŽS"
    ],
    "piste": "Intégration à venir : besoins probables en managers pays et en directeurs des opérations en Europe centrale.",
+   "region": "International",
    "resume": "Vinci Construction renforce son implantation en Tchéquie et en Slovaquie. L'opération doit encore être validée par les autorités, pour une finalisation prévue en 2027.",
-   "secteur": "BTP, infrastructures",
+   "secteur": "BTP-Immobilier",
    "source": "Communiqué Vinci (GlobeNewswire)",
    "titre": "Vinci rachète OHLA ŽS en République tchèque",
    "url": "https://www.globenewswire.com/news-release/2026/12/10/3419475/0/fr/vinci-renforce-sa-position-de-leader-des-infrastructures-en-r%C3%A9publique-tch%C3%A8que-avec-l-acquisition-d-ohla-%C5%BEs.html",
@@ -176,6 +182,7 @@
      "poste": "prédécesseur"
     }
    ],
+   "region": "Île-de-France",
    "resume": "Cet ingénieur des mines, ancien conseiller ministériel, remplace Paul de Sinety au ministère de la Culture.",
    "secteur": "Public",
    "source": "Acteurs publics",
@@ -221,8 +228,9 @@
     }
    ],
    "piste": "Le patron de M6 évoque déjà de probables réductions d'effectifs : des cadres de l'audiovisuel vont devenir disponibles.",
+   "region": "Île-de-France",
    "resume": "Bouygues, TF1 et RTL Group sont entrés en négociations exclusives le 9 décembre. M6 est valorisé 1,9 Md€ (prime de 36 %), pour une finalisation visée d'ici fin 2028.",
-   "secteur": "Médias",
+   "secteur": "Médias-Télécoms",
    "source": "La Réclame",
    "titre": "TF1 relance son projet de rachat de M6",
    "url": "https://lareclame.fr/tf1-m6-rachat-344900",
@@ -281,8 +289,9 @@
     }
    ],
    "piste": "Organigramme resserré et succession du PDG en toile de fond : les équipes sous ces dirigeants vont bouger, et une directrice financière de grand groupe arrive sur le marché.",
+   "region": "Île-de-France",
    "resume": "Maud Bailly, Gaurav Bhushan et Alix Boulnois deviennent DGA au 1er février 2027. Patrick Laurent succédera à Martine Gerow aux finances. Le fonds activiste Parvus réclame toujours le départ du PDG Sébastien Bazin.",
-   "secteur": "Hôtellerie",
+   "secteur": "Hôtellerie-Tourisme",
    "source": "Option Finance",
    "titre": "Accor nomme trois directeurs généraux adjoints et change de directeur financier",
    "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-09-evolutions-au-sein-de-lorganisation-du-groupe-accor.html",
@@ -314,8 +323,9 @@
     }
    ],
    "piste": "BDO achète en rafale (Blueway, Wise Advisory, Ici&Demain, ELIDE) : besoins probables en associés et managers spécialisés asset management.",
+   "region": "Île-de-France",
    "resume": "C'est le 4e rapprochement de BDO France en six mois. ELIDE (25 collaborateurs, 3 M€ de CA) travaille surtout pour des sociétés de gestion d'actifs.",
-   "secteur": "Audit, expertise comptable",
+   "secteur": "Audit-Conseil",
    "source": "Finyear",
    "titre": "BDO France rachète le cabinet ELIDE",
    "url": "https://finyear.com/bdo-france-rachete-elide-4e-acquisition-en-6-mois-dans-lasset-management/",
@@ -336,6 +346,7 @@
     }
    ],
    "piste": "Une startup qui vient de lever recrute dans les mois qui suivent : c'est la liste des boîtes à démarcher.",
+   "region": "France",
    "resume": "Le récap hebdo des tours de table de la French Tech.",
    "secteur": "Startups",
    "source": "Les Pépites Tech",
@@ -360,6 +371,7 @@
      "poste": "prédécesseur"
     }
    ],
+   "region": "Île-de-France",
    "resume": "L'ancien directeur de cabinet d'Annie Genevard prend cette direction du ministère de l'Agriculture, à la place de Serge Lhermitte.",
    "secteur": "Public",
    "source": "Acteurs publics",
@@ -374,8 +386,9 @@
    "entreprises": [
     "Société Générale"
    ],
+   "region": "International",
    "resume": "Les nominations prennent effet au 1er janvier 2027.",
-   "secteur": "Banque",
+   "secteur": "Banque-Finance",
    "source": "Option Finance",
    "titre": "Société Générale nomme trois responsables sur les Amériques",
    "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-01-societe-generale-nomme-trois-responsables-dans-les-ameriques.html",
@@ -395,8 +408,9 @@
     }
    ],
    "piste": "Une direction remaniée chez un champion tech français : à surveiller pour les postes N-1.",
+   "region": "Hauts-de-France",
    "resume": "Cette nomination fait partie d'une série de changements dans la direction du groupe.",
-   "secteur": "Cloud, tech",
+   "secteur": "Tech-Logiciels",
    "source": "Option Finance",
    "titre": "OVHcloud nomme Jean-François Landry directeur financier",
    "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-01-une-salve-de-nominations-a-la-direction-dovh.html",
