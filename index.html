@@ -373,7 +373,7 @@ document.addEventListener("click",e=>{const s=e.target.closest(".star");if(s){co
   const g=e.target.closest("[data-go]");if(g){if(cat!=="all"){cat="all";nav();feed()}const t=document.getElementById("a-"+g.dataset.go);if(t){t.classList.add("in");t.scrollIntoView({behavior:"smooth",block:"center"})}}});
 addEventListener("pagehide",()=>{if(items.length)ls.set("b_seen",Date.now())});
 observe();
-const GC="";if(GC&&/github\.io$/.test(location.hostname)){const t=document.createElement("script");t.async=true;t.dataset.goatcounter="https://"+GC+".goatcounter.com/count";t.src="https://gc.zgo.at/count.js";document.body.appendChild(t)}
+const GC="quibouge";if(GC&&/github\.io$/.test(location.hostname)){const t=document.createElement("script");t.async=true;t.dataset.goatcounter="https://"+GC+".goatcounter.com/count";t.src="https://gc.zgo.at/count.js";document.body.appendChild(t)}
 
 (async()=>{
   const timer=setTimeout(()=>{if(!items.length)$("feed").innerHTML='<p class="empty">Connexion lente… les alertes arrivent.</p>'},10000);
