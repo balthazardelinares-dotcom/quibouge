@@ -466,6 +466,8 @@ $("ml").addEventListener("click",e=>{if(e.target.closest("[data-mlclose]"))mlClo
 $("mlf").addEventListener("submit",e=>{e.preventDefault();const l=mlLines();if(!l.length){$("mlN").focus();return}location.href=`mailto:${ML}?subject=${encodeURIComponent("Qui Bouge – ma liste")}&body=${encodeURIComponent(l.join("\n")+"\n")}`});
 addEventListener("keydown",e=>{if(e.key==="Escape")mlClose()});
 if(location.hash==="#liste")mlOpen();
+if("serviceWorker" in navigator&&/github\.io$/.test(location.hostname))navigator.serviceWorker.register("sw.js").then(r=>r.update()).catch(()=>{});
+let hid=0;document.addEventListener("visibilitychange",()=>{if(document.hidden)hid=Date.now();else if(hid&&Date.now()-hid>30*6e4)location.reload()});
 observe();
 const GC="quibouge";if(GC&&/github\.io$/.test(location.hostname)){const t=document.createElement("script");t.async=true;t.dataset.goatcounter="https://"+GC+".goatcounter.com/count";t.src="https://gc.zgo.at/count.js";document.body.appendChild(t)}
 
