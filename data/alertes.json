@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-13T21:08:00Z",
+ "maj": "2026-12-13T21:10:00Z",
  "alertes": [
   {
    "ajout": 1797196100001,
@@ -406,6 +406,33 @@
    "id": "2026-12-10-bdo-elide"
   },
   {
+   "ajout": 1797196200001,
+   "categorie": "acquisition",
+   "date": "2026-12-07",
+   "entreprises": [
+    "Altamount",
+    "Infosoft"
+   ],
+   "personnes": [
+    {
+     "nom": "Dean Marti",
+     "poste": "vendeur"
+    },
+    {
+     "nom": "Daniel Jossen",
+     "poste": "vendeur"
+    }
+   ],
+   "piste": "Les fondateurs vendeurs sortent : la direction d'Infosoft va probablement être renouvelée ou renforcée.",
+   "region": "Suisse",
+   "resume": "Le spécialiste suisse des logiciels pour les transports publics passe sous le contrôle d'Altamount ; l'opération a été bouclée le 7 décembre, sans montant communiqué.",
+   "secteur": "Tech-Logiciels",
+   "source": "Dealroom",
+   "titre": "Altamount rachète l'éditeur suisse Infosoft",
+   "url": "https://dealroom.co/news/180508-altamount-buys-swiss-transit-software-firm-infosoft-to-grow-european-gro/",
+   "id": "2026-12-07-altamount-infosoft"
+  },
+  {
    "ajout": 1797192500010,
    "categorie": "levee",
    "date": "2026-12-07",
@@ -470,6 +497,32 @@
    "id": "2026-12-02-dgpe-halliez"
   },
   {
+   "ajout": 1797196200000,
+   "categorie": "nomination",
+   "date": "2026-12-01",
+   "entreprises": [
+    "Forvis Mazars"
+   ],
+   "personnes": [
+    {
+     "nom": "Antonio Rubino",
+     "poste": "CEO et président du conseil d'administration de Forvis Mazars en Suisse"
+    },
+    {
+     "nom": "Angelo Accardi",
+     "poste": "DACH Head of Strategic Growth, ancien CEO"
+    }
+   ],
+   "piste": "Un nouveau CEO venu du Financial Advisory recompose souvent son comité de direction : associés M&A et audit à suivre.",
+   "region": "Suisse",
+   "resume": "Il devient CEO et président du conseil d'administration au 1er décembre. Son prédécesseur Angelo Accardi passe à un rôle de croissance stratégique pour la zone DACH.",
+   "secteur": "Audit-Conseil",
+   "source": "Communiqué Forvis Mazars Suisse",
+   "titre": "Antonio Rubino prend la tête de Forvis Mazars en Suisse",
+   "url": "https://www.forvismazars.com/ch/fr/insights/presse/communiques-de-presse/evolution-de-la-direction",
+   "id": "2026-12-01-forvis-mazars-suisse"
+  },
+  {
    "ajout": 1797192500013,
    "categorie": "nomination",
    "date": "2026-12-01",
@@ -505,6 +558,23 @@
    "titre": "OVHcloud nomme Jean-François Landry directeur financier",
    "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-01-une-salve-de-nominations-a-la-direction-dovh.html",
    "id": "2026-12-01-ovh-cfo"
+  },
+  {
+   "ajout": 1797196200002,
+   "categorie": "acquisition",
+   "date": "2026-11-24",
+   "entreprises": [
+    "Jungfraubahn Holding",
+    "Schilthornbahn"
+   ],
+   "piste": "Consolidation dans le tourisme alpin : doublons de direction à prévoir chez Schilthornbahn après le rachat.",
+   "region": "Suisse",
+   "resume": "Les deux sociétés de remontées mécaniques de l'Oberland bernois ont signé un accord ; l'offre de rachat court jusqu'au 9 décembre, avant une période d'acceptation supplémentaire.",
+   "secteur": "Hôtellerie-Tourisme",
+   "source": "Option Finance",
+   "titre": "Jungfraubahn veut racheter Schilthornbahn",
+   "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-11-24-jungfraubahn-holding-veut-soffrir-schilthornbahn.html",
+   "id": "2026-11-24-jungfraubahn-schilthornbahn"
   },
   {
    "ajout": 1797196100005,

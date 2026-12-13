@@ -307,8 +307,16 @@ function card(i){return `<article class="card rise" id="a-${esc(i.id)}" style="$
 ${tags(i)}${i.piste?`<div class="piste"><b>Piste :</b> ${esc(i.piste)}</div>`:""}${more(i)}
 <div class="foot">${srcLink(i)}${starBtn(i)}</div></div></article>`}
 
-function filtered(){const s=q.trim().toLowerCase();let l=items.filter(i=>cat==="all"||(cat==="suivi"?stars.has(i.id):i.categorie===cat));if(s)l=l.filter(i=>[i.titre,i.resume,i.piste,(i.entreprises||[]).join(" "),(i.personnes||[]).map(pTxt).join(" "),i.secteur].join(" ").toLowerCase().includes(s));if(sect)l=l.filter(i=>i.secteur===sect);if(reg)l=l.filter(i=>i.region===reg);return l}
-function selects(){for(const[id,f,cur,lab]of[["fs","secteur",sect,"Tous secteurs"],["fr","region",reg,"Toutes régions"]]){const v=[...new Set(items.map(i=>i[f]).filter(Boolean))].sort((a,b)=>a.localeCompare(b,"fr"));const el=$(id);el.innerHTML=`<option value="">${lab}</option>`+v.map(x=>`<option${x===cur?" selected":""}>${esc(x)}</option>`).join("");el.classList.toggle("on",!!cur)}}
+function filtered(){const s=q.trim().toLowerCase();let l=items.filter(i=>cat==="all"||(cat==="suivi"?stars.has(i.id):i.categorie===cat));if(s)l=l.filter(i=>[i.titre,i.resume,i.piste,(i.entreprises||[]).join(" "),(i.personnes||[]).map(pTxt).join(" "),i.secteur].join(" ").toLowerCase().includes(s));if(sect)l=l.filter(i=>i.secteur===sect);if(reg)l=l.filter(i=>inReg(i,reg));return l}
+const NOFR=["Suisse","International"];
+const inReg=(i,r)=>r==="__fr"?(!!i.region&&!NOFR.includes(i.region)):i.region===r;
+function selects(){
+  const sv=[...new Set(items.map(i=>i.secteur).filter(Boolean))].sort((a,b)=>a.localeCompare(b,"fr"));
+  const fs=$("fs");fs.innerHTML=`<option value="">Tous secteurs</option>`+sv.map(x=>`<option${x===sect?" selected":""}>${esc(x)}</option>`).join("");fs.classList.toggle("on",!!sect);
+  const cnt=r=>items.filter(i=>inReg(i,r)).length;
+  const frR=[...new Set(items.map(i=>i.region).filter(r=>r&&!NOFR.includes(r)&&r!=="France"))].sort((a,b)=>a.localeCompare(b,"fr"));
+  const o=(v,l)=>`<option value="${esc(v)}"${v===reg?" selected":""}>${esc(l)} (${cnt(v)})</option>`;
+  const fr=$("fr");fr.innerHTML=`<option value="">Toutes régions</option><optgroup label="France">${o("__fr","France entière")}${frR.map(r=>o(r,r)).join("")}</optgroup><optgroup label="Suisse">${o("Suisse","Suisse")}</optgroup><optgroup label="Reste du monde">${o("International","International")}</optgroup>`;fr.classList.toggle("on",!!reg)}
 
 function nav(){const c={all:items.length,suivi:items.filter(i=>stars.has(i.id)).length};for(const i of items)c[i.categorie]=(c[i.categorie]||0)+1;
 $("rub").innerHTML=CATS.filter(([k])=>k==="all"||k==="suivi"||c[k]).map(([k,l])=>`<button type="button" data-c="${k}" aria-pressed="${k===cat}">${ico(k)}${l}${k!=="all"?`<sup>${c[k]||0}</sup>`:""}</button>`).join("")}
