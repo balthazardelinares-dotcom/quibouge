@@ -1,0 +1,406 @@
+{
+ "maj": "2026-12-13T20:10:00Z",
+ "alertes": [
+  {
+   "ajout": 1797192500008,
+   "categorie": "acquisition",
+   "date": "2026-12-10",
+   "entreprises": [
+    "Factorial",
+    "Kenjo",
+    "Agyn"
+   ],
+   "liens": [
+    {
+     "source": "Dealroom",
+     "titre": "Factorial buys Kenjo and Agyn, launches AI agent lab",
+     "url": "https://dealroom.co/news/180951-factorial-buys-kenjo-and-agyn-launches-ai-agent-lab/"
+    },
+    {
+     "source": "PR Newswire",
+     "titre": "Communiqué : Factorial acquiert Kenjo et Agyn",
+     "url": "https://www.prnewswire.com/news-releases/factorial-acquiert-kenjo-et-agyn-pour-deployer-lia-dans-lindustrie-allemande-et-lance-le-factorial-ai-lab-302962450.html"
+    }
+   ],
+   "personnes": [
+    {
+     "nom": "David Padilla",
+     "poste": "cofondateur de Kenjo, rejoint l'équipe produit de Factorial"
+    },
+    {
+     "nom": "Gonzalo Abruna",
+     "poste": "cofondateur de Kenjo"
+    },
+    {
+     "nom": "Nikita Benkovich",
+     "poste": "cofondateur d'Agyn, dirigera le Factorial AI Lab"
+    },
+    {
+     "nom": "Vitalii Valkov",
+     "poste": "cofondateur d'Agyn, codirigera le Lab"
+    }
+   ],
+   "piste": "Factorial achète en série depuis sa levée de 150 M$ : recrutements IA et expansion en Allemagne à venir.",
+   "resume": "Le spécialiste barcelonais des logiciels RH rachète l'allemand Kenjo (environ 1 100 clients) et Agyn, et crée un labo IA à Barcelone.",
+   "secteur": "Logiciels RH (international)",
+   "source": "FrenchWeb",
+   "titre": "Factorial rachète Kenjo et Agyn et lance un labo IA",
+   "url": "https://www.frenchweb.fr/breaking-news/factorial-signe-un-accord-pour-racheter-kenjo-et-acquiert-agyn-pour-lancer-son-laboratoire-d-ia/91f1200b-75b8-49b5-972e-a1ba2512340c",
+   "id": "2026-12-10-factorial-kenjo"
+  },
+  {
+   "ajout": 1797192500007,
+   "categorie": "acquisition",
+   "date": "2026-12-10",
+   "entreprises": [
+    "Leonardo",
+    "Avio",
+    "Iceye"
+   ],
+   "resume": "L'italien Leonardo monte au capital d'Avio pendant que le finlandais Iceye maintient son projet de rachat, estimé à environ 2 Md€.",
+   "secteur": "Défense, spatial (international)",
+   "source": "Boursorama (Reuters)",
+   "titre": "Bataille pour le fabricant de fusées Avio",
+   "url": "https://www.boursorama.com/bourse/actualites/offres-du-jour-fusions-et-acquisitions-15866416b6e11a4a8dc7f634a5b14535",
+   "id": "2026-12-10-leonardo-avio"
+  },
+  {
+   "ajout": 1797192500006,
+   "categorie": "acquisition",
+   "date": "2026-12-10",
+   "entreprises": [
+    "Aether Financial Services",
+    "Canopée Associés"
+   ],
+   "liens": [
+    {
+     "source": "CFNEWS",
+     "titre": "Aether s'ouvre au marché des actifs réels",
+     "url": "https://www.cfnews.net/L-actualite/Build-up/Aether-s-ouvre-au-marche-des-actifs-reels-762592"
+    },
+    {
+     "source": "Citywire",
+     "titre": "Aether acquiert Canopée et lance un pôle dédié aux actifs réels",
+     "url": "https://citywire.com/fr/news/aether-acquiert-canop%C3%A9e-et-lance-un-p%C3%B4le-d%C3%A9di%C3%A9-aux-actifs-r%C3%A9els/a2504651"
+    }
+   ],
+   "personnes": [
+    {
+     "nom": "Maximin Bessi",
+     "poste": "fondateur de Canopée (2011)"
+    }
+   ],
+   "piste": "Nouvelle business unit créée : il va falloir la staffer, et le groupe se pose en consolidateur d'un marché fragmenté.",
+   "resume": "Aether reprend Canopée, spécialiste de la gestion externalisée de sociétés de projet (infrastructures, énergie, immobilier), et crée un pôle Real Asset Management.",
+   "secteur": "Finance",
+   "source": "Fiscalonline",
+   "titre": "Aether Financial Services finalise le rachat de Canopée Associés",
+   "url": "https://fiscalonline.com/on-en-parle/stephenson-harwood-conseille-aether-acquisition-canopee",
+   "id": "2026-12-10-aether-canopee"
+  },
+  {
+   "ajout": 1797192500005,
+   "categorie": "acquisition",
+   "date": "2026-12-10",
+   "entreprises": [
+    "Rubix",
+    "ATI",
+    "AFT",
+    "UBI-FLEX"
+   ],
+   "personnes": [
+    {
+     "nom": "Alexandre Labasse",
+     "poste": "président de Rubix France"
+    }
+   ],
+   "resume": "Les trois sociétés françaises (15 salariés, 3 sites) rejoignent Rubix et complètent sa filiale LIMA, notamment sur les adhésifs mousse et le marquage au sol.",
+   "secteur": "Industrie",
+   "source": "Bearing News",
+   "titre": "Rubix rachète ATI, AFT et UBI-FLEX dans l'assemblage",
+   "url": "https://www.bearing-news.com/rubix-strengthens-its-essembly-expertise-with-the-acquisition-of-ati-aft-and-ubi-flex/",
+   "id": "2026-12-10-rubix"
+  },
+  {
+   "ajout": 1797192500003,
+   "categorie": "acquisition",
+   "date": "2026-12-10",
+   "entreprises": [
+    "Virage Conseil",
+    "SIG France"
+   ],
+   "personnes": [
+    {
+     "nom": "Olivier Rome",
+     "poste": "fondateur de Virage Conseil"
+    }
+   ],
+   "piste": "PME en forte croissance externe : elle va avoir besoin de cadres (finance, intégration, direction de BU).",
+   "resume": "Le groupe breton vise plus de 100 M€ de chiffre d'affaires dès 2027 grâce à cette opération.",
+   "secteur": "Conseil",
+   "source": "Le Télégramme",
+   "titre": "Virage Conseil (Lorient) rachète Service Innovation Group France",
+   "url": "https://www.titrespresse.com/32409942603/virage-conseil-group",
+   "id": "2026-12-10-virage-conseil-sig"
+  },
+  {
+   "ajout": 1797192500001,
+   "categorie": "acquisition",
+   "date": "2026-12-10",
+   "entreprises": [
+    "Vinci",
+    "OHLA ŽS"
+   ],
+   "piste": "Intégration à venir : besoins probables en managers pays et en directeurs des opérations en Europe centrale.",
+   "resume": "Vinci Construction renforce son implantation en Tchéquie et en Slovaquie. L'opération doit encore être validée par les autorités, pour une finalisation prévue en 2027.",
+   "secteur": "BTP, infrastructures",
+   "source": "Communiqué Vinci (GlobeNewswire)",
+   "titre": "Vinci rachète OHLA ŽS en République tchèque",
+   "url": "https://www.globenewswire.com/news-release/2026/12/10/3419475/0/fr/vinci-renforce-sa-position-de-leader-des-infrastructures-en-r%C3%A9publique-tch%C3%A8que-avec-l-acquisition-d-ohla-%C5%BEs.html",
+   "id": "2026-12-10-vinci-ohla"
+  },
+  {
+   "ajout": 1797192500009,
+   "categorie": "nomination",
+   "date": "2026-12-09",
+   "entreprises": [
+    "Ministère de la Culture"
+   ],
+   "personnes": [
+    {
+     "nom": "Anthony Chaumuzeau",
+     "poste": "délégué général à la langue française et aux langues de France"
+    },
+    {
+     "nom": "Paul de Sinety",
+     "poste": "prédécesseur"
+    }
+   ],
+   "resume": "Cet ingénieur des mines, ancien conseiller ministériel, remplace Paul de Sinety au ministère de la Culture.",
+   "secteur": "Public",
+   "source": "Acteurs publics",
+   "titre": "Anthony Chaumuzeau prend la délégation générale à la langue française",
+   "url": "https://acteurspublics.fr/nomination/un-ancien-conseiller-ministeriel-nomme-delegue-general-a-la-langue-francaise/",
+   "id": "2026-12-09-chaumuzeau-dglflf"
+  },
+  {
+   "ajout": 1797192500002,
+   "categorie": "acquisition",
+   "date": "2026-12-09",
+   "entreprises": [
+    "TF1",
+    "Bouygues",
+    "M6",
+    "CMA CGM"
+   ],
+   "liens": [
+    {
+     "source": "CB News",
+     "titre": "TF1-M6 : le rapprochement de la deuxième chance ?",
+     "url": "https://www.cbnews.fr/node/105058"
+    },
+    {
+     "source": "CB News",
+     "titre": "Rachat de M6 par TF1 : des lendemains qui chantent ?",
+     "url": "https://www.cbnews.fr/node/105091"
+    },
+    {
+     "source": "FrenchWeb",
+     "titre": "TF1 veut racheter M6 et mise sur le streaming gratuit",
+     "url": "https://www.frenchweb.fr/tf1-veut-racheter-m6-et-mise-sur-le-streaming-gratuit/900000112"
+    }
+   ],
+   "personnes": [
+    {
+     "nom": "Rodolphe Belmer",
+     "poste": "PDG de TF1, futur président du nouvel ensemble"
+    },
+    {
+     "nom": "David Larramendy",
+     "poste": "président du directoire de M6, futur DG du nouvel ensemble"
+    }
+   ],
+   "piste": "Le patron de M6 évoque déjà de probables réductions d'effectifs : des cadres de l'audiovisuel vont devenir disponibles.",
+   "resume": "Bouygues, TF1 et RTL Group sont entrés en négociations exclusives le 9 décembre. M6 est valorisé 1,9 Md€ (prime de 36 %), pour une finalisation visée d'ici fin 2028.",
+   "secteur": "Médias",
+   "source": "La Réclame",
+   "titre": "TF1 relance son projet de rachat de M6",
+   "url": "https://lareclame.fr/tf1-m6-rachat-344900",
+   "id": "2026-12-10-tf1-m6"
+  },
+  {
+   "ajout": 1797192500000,
+   "categorie": "nomination",
+   "date": "2026-12-09",
+   "entreprises": [
+    "Accor",
+    "Ennismore",
+    "Sofitel"
+   ],
+   "liens": [
+    {
+     "source": "L'Écho touristique (AFP)",
+     "titre": "Accor réorganise sa gouvernance sur fond de contestation actionnariale",
+     "url": "https://www.lechotouristique.com/hebergement/accor-reorganise-sa-gouvernance-sur-fond-de-contestation-actionnariale"
+    },
+    {
+     "source": "Hospitality ON",
+     "titre": "Le parcours de Maud Bailly, nouvelle DGA",
+     "url": "https://hospitality-on.com/fr/nomination/maud-bailly-nommee-directrice-generale-adjointe-daccor-la-tete-de-la-division-premium"
+    },
+    {
+     "source": "ABC Bourse",
+     "titre": "Accor prépare la succession de Sébastien Bazin",
+     "url": "https://www.abcbourse.com/marches/accor-reorganise-son-comite-executif-avec-la-nomination-de-trois-directeurs-gene_707409"
+    }
+   ],
+   "personnes": [
+    {
+     "nom": "Maud Bailly",
+     "poste": "DGA, division Premium, Milieu de gamme & Économique"
+    },
+    {
+     "nom": "Gaurav Bhushan",
+     "poste": "DGA, division Luxe & Lifestyle, reste DG d'Ennismore"
+    },
+    {
+     "nom": "Alix Boulnois",
+     "poste": "DGA Commercial, Digital & Tech"
+    },
+    {
+     "nom": "Patrick Laurent",
+     "poste": "futur directeur financier Groupe"
+    },
+    {
+     "nom": "Coline Pont",
+     "poste": "nouvelle DG de Sofitel, MGallery & Emblems"
+    },
+    {
+     "nom": "Martine Gerow",
+     "poste": "directrice financière, quitte le groupe après les résultats 2026"
+    }
+   ],
+   "piste": "Organigramme resserré et succession du PDG en toile de fond : les équipes sous ces dirigeants vont bouger, et une directrice financière de grand groupe arrive sur le marché.",
+   "resume": "Maud Bailly, Gaurav Bhushan et Alix Boulnois deviennent DGA au 1er février 2027. Patrick Laurent succédera à Martine Gerow aux finances. Le fonds activiste Parvus réclame toujours le départ du PDG Sébastien Bazin.",
+   "secteur": "Hôtellerie",
+   "source": "Option Finance",
+   "titre": "Accor nomme trois directeurs généraux adjoints et change de directeur financier",
+   "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-09-evolutions-au-sein-de-lorganisation-du-groupe-accor.html",
+   "id": "2026-12-09-accor-gouvernance"
+  },
+  {
+   "ajout": 1797192500004,
+   "categorie": "fusion",
+   "date": "2026-12-08",
+   "entreprises": [
+    "BDO France",
+    "ELIDE"
+   ],
+   "liens": [
+    {
+     "source": "CFNEWS",
+     "titre": "BDO France se renforce auprès des gestionnaires d'actifs",
+     "url": "https://www.cfnews.net/L-actualite/M-A-Corporate/Operations/100/BDO-France-se-renforce-aupres-des-gestionnaires-d-actifs-764523"
+    }
+   ],
+   "personnes": [
+    {
+     "nom": "Pierre Seguin",
+     "poste": "fondateur d'ELIDE, devient associé chez BDO France"
+    },
+    {
+     "nom": "Arnaud Naudan",
+     "poste": "président du directoire de BDO France"
+    }
+   ],
+   "piste": "BDO achète en rafale (Blueway, Wise Advisory, Ici&Demain, ELIDE) : besoins probables en associés et managers spécialisés asset management.",
+   "resume": "C'est le 4e rapprochement de BDO France en six mois. ELIDE (25 collaborateurs, 3 M€ de CA) travaille surtout pour des sociétés de gestion d'actifs.",
+   "secteur": "Audit, expertise comptable",
+   "source": "Finyear",
+   "titre": "BDO France rachète le cabinet ELIDE",
+   "url": "https://finyear.com/bdo-france-rachete-elide-4e-acquisition-en-6-mois-dans-lasset-management/",
+   "id": "2026-12-10-bdo-elide"
+  },
+  {
+   "ajout": 1797192500010,
+   "categorie": "levee",
+   "date": "2026-12-07",
+   "entreprises": [
+    "French Tech"
+   ],
+   "liens": [
+    {
+     "source": "Journal du Net",
+     "titre": "680 M€ levés en novembre par les start-up françaises",
+     "url": "https://www.journaldunet.com/start-up/1559635-les-start-up-francaises-ont-leve-680-millions-d-euros-en-novembre/"
+    }
+   ],
+   "piste": "Une startup qui vient de lever recrute dans les mois qui suivent : c'est la liste des boîtes à démarcher.",
+   "resume": "Le récap hebdo des tours de table de la French Tech.",
+   "secteur": "Startups",
+   "source": "Les Pépites Tech",
+   "titre": "186,6 M€ levés par les startups françaises en semaine 49",
+   "url": "https://lespepitestech.com/node/35513",
+   "id": "2026-12-07-levees-s49"
+  },
+  {
+   "ajout": 1797192500011,
+   "categorie": "nomination",
+   "date": "2026-12-02",
+   "entreprises": [
+    "Ministère de l'Agriculture"
+   ],
+   "personnes": [
+    {
+     "nom": "Grégoire Halliez",
+     "poste": "DG de la performance économique et environnementale des entreprises"
+    },
+    {
+     "nom": "Serge Lhermitte",
+     "poste": "prédécesseur"
+    }
+   ],
+   "resume": "L'ancien directeur de cabinet d'Annie Genevard prend cette direction du ministère de l'Agriculture, à la place de Serge Lhermitte.",
+   "secteur": "Public",
+   "source": "Acteurs publics",
+   "titre": "Grégoire Halliez nommé directeur général de la DGPE",
+   "url": "https://acteurspublics.fr/nomination/lancien-dircab-dannie-genevard-promu-directeur-dadministration-centrale/",
+   "id": "2026-12-02-dgpe-halliez"
+  },
+  {
+   "ajout": 1797192500013,
+   "categorie": "nomination",
+   "date": "2026-12-01",
+   "entreprises": [
+    "Société Générale"
+   ],
+   "resume": "Les nominations prennent effet au 1er janvier 2027.",
+   "secteur": "Banque",
+   "source": "Option Finance",
+   "titre": "Société Générale nomme trois responsables sur les Amériques",
+   "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-01-societe-generale-nomme-trois-responsables-dans-les-ameriques.html",
+   "id": "2026-12-01-socgen-ameriques"
+  },
+  {
+   "ajout": 1797192500012,
+   "categorie": "nomination",
+   "date": "2026-12-01",
+   "entreprises": [
+    "OVHcloud"
+   ],
+   "personnes": [
+    {
+     "nom": "Jean-François Landry",
+     "poste": "directeur financier"
+    }
+   ],
+   "piste": "Une direction remaniée chez un champion tech français : à surveiller pour les postes N-1.",
+   "resume": "Cette nomination fait partie d'une série de changements dans la direction du groupe.",
+   "secteur": "Cloud, tech",
+   "source": "Option Finance",
+   "titre": "OVHcloud nomme Jean-François Landry directeur financier",
+   "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-01-une-salve-de-nominations-a-la-direction-dovh.html",
+   "id": "2026-12-01-ovh-cfo"
+  }
+ ]
+}
