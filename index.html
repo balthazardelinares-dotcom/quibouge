@@ -27,7 +27,12 @@
 --c-fusion:light-dark(#fff1cc,#33280f);--k-fusion:light-dark(#b45309,#fbbf6b);
 --c-levee:light-dark(#dcfce7,#12301e);--k-levee:light-dark(#15803d,#6ee7a0);
 --c-lancement:light-dark(#efe9ff,#241b3d);--k-lancement:light-dark(#6d28d9,#c4b0ff);
---c-depart:light-dark(#ececec,#232326);--k-depart:light-dark(#374151,#cbd5e1)}
+--c-depart:light-dark(#ececec,#232326);--k-depart:light-dark(#374151,#cbd5e1);
+--c-restructuration:light-dark(#fde2e2,#3b1414);--k-restructuration:light-dark(#991b1b,#fca5a5);
+--c-recrutement:light-dark(#ccfbf1,#0f2e2b);--k-recrutement:light-dark(#0f766e,#5eead4);
+--c-juridique:light-dark(#e0e7ff,#1e1b4b);--k-juridique:light-dark(#3730a3,#a5b4fc);
+--c-pe:light-dark(#e2e8f0,#1e2633);--k-pe:light-dark(#1e293b,#cbd5e1);
+--c-resultats:light-dark(#e0f2fe,#0c2a3d);--k-resultats:light-dark(#075985,#7dd3fc)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
@@ -235,8 +240,8 @@ footer p{margin:6px 0 0;max-width:60ch}
 
 <script>
 {
-const CATS=[["all","À la une"],["nomination","Nominations"],["acquisition","Rachats"],["fusion","Fusions"],["levee","Levées"],["lancement","Lancements"],["depart","Départs"],["suivi","Suivies"]];
-const LAB={nomination:"Nomination",acquisition:"Rachat",fusion:"Fusion",levee:"Levée de fonds",lancement:"Lancement",depart:"Départ"};
+const CATS=[["all","À la une"],["nomination","Nominations"],["acquisition","Rachats"],["fusion","Fusions"],["levee","Levées"],["lancement","Lancements"],["depart","Départs"],["restructuration","Restructurations"],["recrutement","Recrutements"],["juridique","Juridique"],["pe","Private equity"],["resultats","Résultats"],["suivi","Suivies"]];
+const LAB={nomination:"Nomination",acquisition:"Rachat",fusion:"Fusion",levee:"Levée de fonds",lancement:"Lancement",depart:"Départ",restructuration:"Restructuration",recrutement:"Recrutement",juridique:"Juridique",pe:"Private equity",resultats:"Résultats"};
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const ls={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 const $=id=>document.getElementById(id);
@@ -258,6 +263,11 @@ fusion:'<path d="M6 4v5a6 6 0 0 0 6 6 6 6 0 0 0 6-6V4M12 15v6M9 18l3 3 3-3"/>',
 levee:'<path d="M3 17l6-6 4 4 8-8M15 7h6v6"/>',
 lancement:'<path d="M5 15c-1.5 1.5-2 5-2 5s3.5-.5 5-2M9 15l-2-2c1-4 4.5-8 11-9-1 6.5-5 10-9 11zM14.5 9.5h.01"/>',
 depart:'<path d="M14 4H6v16h8M10 12h11M17 8l4 4-4 4"/>',
+restructuration:'<path d="M3 7l6 6 4-4 8 8M15 17h6v-6"/>',
+recrutement:'<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M12 11v5M9.5 13.5h5"/>',
+juridique:'<path d="M12 3v18M7 21h10M5 7h14M5 7l-3 6a3 3 0 0 0 6 0zM19 7l-3 6a3 3 0 0 0 6 0z"/>',
+pe:'<circle cx="12" cy="12" r="9"/><path d="M12 3v9l6.4 6.4"/>',
+resultats:'<path d="M4 20V11M10 20V5M16 20v-6M2 20h20"/>',
 suivi:'<path d="M12 3l2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.3 6.5 20.2l1-6.2L3 9.6l6.2-.9z"/>'};
 const ico=k=>IC[k]?`<svg class="ico" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${IC[k]}</svg>`:"";
 const ILL={
@@ -269,14 +279,14 @@ lancement:`<svg viewBox="0 0 320 140" aria-hidden="true"><path d="M70 120V70l40 
 depart:`<svg viewBox="0 0 320 140" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.5" opacity=".45"><path d="M140 46v16M80 62h120M80 62v14M200 62v14"/></g><rect x="108" y="18" width="64" height="28" rx="6" fill="currentColor"/><rect x="52" y="76" width="56" height="26" rx="6" fill="none" stroke="currentColor" stroke-width="2.5"/><rect x="172" y="76" width="56" height="26" rx="6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-dasharray="5 5"/><g class="float"><rect x="244" y="76" width="56" height="26" rx="6" fill="currentColor" opacity=".85"/></g><path class="dash" d="M230 89h10" stroke="#d7263d" stroke-width="2.5"/><path d="M148 32h-16M60 89h40" stroke="var(--c)" stroke-width="3" stroke-linecap="round"/></svg>`};
 const ill=c=>ILL[c]||ILL.depart;
 const okPhoto=p=>/^photos\/[\w.-]+\.(jpe?g|png|webp)$/i.test(p||"")?p:"";
-const BG={nomination:"#1e3a8a",acquisition:"#9f1239",fusion:"#92400e",levee:"#14532d",lancement:"#4c1d95",depart:"#27272a"};
+const BG={nomination:"#1e3a8a",acquisition:"#9f1239",fusion:"#92400e",levee:"#14532d",lancement:"#4c1d95",depart:"#27272a",restructuration:"#7f1d1d",recrutement:"#115e59",juridique:"#312e81",pe:"#1e293b",resultats:"#0c4a6e"};
 function amount(t){const m=String(t||"").match(/\d[\d\s.,]*\s?(Md€|M€|milliards? d'euros|millions? d'euros|Md\$|M\$)/i);return m?m[0].replace(/milliards? d'euros/i,"Md€").replace(/millions? d'euros/i,"M€"):""}
 function cover(i){const c=LAB[i.categorie]?i.categorie:"depart";const e=i.entreprises||[];const p=(i.personnes||[]).map(x=>typeof x==="string"?{nom:x}:x)[0];let big="",small="";
  if(c==="acquisition"&&e.length>1){big=e[0];small="rachète "+e[1]}
  else if(c==="fusion"&&e.length>1){big=e[0]+" + "+e[1];small="rapprochement"}
  else if((c==="nomination"||c==="depart")&&p){big=p.nom;small=p.poste||e[0]||""}
  else if(c==="levee"&&amount(i.titre)){big=amount(i.titre);small=e[0]||"levés"}
- else{big=e[0]||LAB[c];small=i.secteur||""}
+ else{big=e[0]||LAB[c];small=e.length>1?"avec "+e.slice(1).join(", "):(i.secteur&&i.secteur!==LAB[c]?i.secteur:(i.region||""))}
  return `<div class="cov" style="--bgc:${BG[c]}"><span class="cov-l">${ico(c)}${esc(LAB[c])}</span><span class="cov-b">${esc(big)}</span>${small?`<span class="cov-s">${esc(small)}</span>`:""}<svg class="cov-i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${IC[c]||""}</svg></div>`}
 function visual(i){const p=okPhoto(i.photo);if(!p)return cover(i);return `<img src="${esc(p)}" alt="${esc(i.photo_alt||i.titre)}" loading="lazy" decoding="async">${i.credit?`<span class="cred">${esc(i.credit)}</span>`:""}`}
 
@@ -314,7 +324,7 @@ function front(){
 }
 function count(el,to){const st=performance.now(),d=900,f=t=>{const p=Math.min(1,(t-st)/d);el.textContent=Math.round(to*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)};if(matchMedia("(prefers-reduced-motion:reduce)").matches)el.textContent=to;else requestAnimationFrame(f)}
 function stats(){const n=c=>items.filter(i=>i.categorie===c).length;const nv=lastSeen?items.filter(isNew).length:items.filter(i=>i.date===items[0]?.date).length;
-  const S=[[nv,lastSeen?"nouvelles depuis ta visite":"sur la dernière journée"],[n("nomination")+n("depart"),"nominations et départs"],[n("acquisition")+n("fusion"),"rachats et fusions"],[n("levee")+n("lancement"),"levées et lancements"]];
+  const S=[[nv,lastSeen?"nouvelles depuis ta visite":"sur la dernière journée"],[n("nomination")+n("depart")+n("juridique"),"mouvements de dirigeants et d'associés"],[n("acquisition")+n("fusion")+n("pe")+n("levee"),"deals : rachats, fusions, fonds, levées"],[n("restructuration")+n("recrutement")+n("lancement")+n("resultats"),"signaux emploi et résultats"]];
   $("stats").innerHTML=S.map(([v,l])=>`<div class="stat"><b data-v="${v}">0</b><span>${l}</span></div>`).join("");
   $("stats").querySelectorAll("b").forEach(b=>count(b,+b.dataset.v));}
 function ticker(){const l=items.slice(0,12);if(!l.length)return;const h=l.map(i=>`<li><b>${esc(LAB[i.categorie]||"")}</b>${esc(i.titre)}</li>`).join("");$("tick").innerHTML=h+h}
@@ -338,7 +348,7 @@ function fiche(key){
   const fmt=d=>fmtDay(d,{day:"numeric",month:"long",year:"numeric"});
   $("fB").innerHTML=`<div class="fh"><span class="big${isP?" round":""}" style="background:${col(name)}">${esc(ini(name))}</span><div><div class="fk">${isP?"Dirigeant":"Entreprise"}</div><h2 id="fT">${esc(name)}</h2></div></div>
   <p class="fsum">${list.length} alerte${list.length>1?"s":""}${dates.length>1?` · du ${esc(fmt(dates[0]))} au ${esc(fmt(dates[dates.length-1]))}`:` · ${esc(fmt(dates[0]))}`}${sects.length?` · ${esc(sects.join(", "))}`:""}${regs.length?` · ${esc(regs.join(", "))}`:""}</p>
-  <div class="pills">${Object.entries(cc).map(([c,n])=>`<span class="pill" style="${catVars(c)}">${ico(c)}${n} ${esc((LAB[c]||c).toLowerCase())}${n>1&&c!=="levee"?"s":""}</span>`).join("")}</div>
+  <div class="pills">${Object.entries(cc).map(([c,n])=>`<span class="pill" style="${catVars(c)}">${ico(c)}${esc(LAB[c]||c)} · ${n}</span>`).join("")}</div>
   ${isP&&postes.length?`<div class="fsec"><h3>Postes mentionnés</h3><ul class="postes">${postes.sort((a,b)=>b[0].localeCompare(a[0])).map(([d,p,e])=>`<li>${esc(p)}${e?` <small>· ${esc(e)}</small>`:""} <small>· ${esc(fmt(d))}</small></li>`).join("")}</ul></div>`:""}
   ${!isP&&chipsP?`<div class="fsec"><h3>Dirigeants cités</h3><div class="tags">${chipsP}</div></div>`:""}
   ${chipsE?`<div class="fsec"><h3>${isP?"Entreprises liées":"Entreprises liées dans les mêmes infos"}</h3><div class="tags">${chipsE}</div></div>`:""}

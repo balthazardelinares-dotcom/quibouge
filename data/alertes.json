@@ -1,6 +1,48 @@
 {
- "maj": "2026-12-13T21:05:00Z",
+ "maj": "2026-12-13T21:08:00Z",
  "alertes": [
+  {
+   "ajout": 1797196100001,
+   "categorie": "pe",
+   "date": "2026-12-10",
+   "entreprises": [
+    "Tikehau Capital",
+    "MatHolding",
+    "Netafim"
+   ],
+   "piste": "Un nouvel actionnaire financier renforce en général la gouvernance : recrutements de cadres financiers et d'intégration probables.",
+   "region": "International",
+   "resume": "Le gestionnaire d'actifs français investit dans ce groupe familial espagnol (agriculture, gestion de l'eau), qui doit reprendre 70 % de Netafim au groupe mexicain Orbia.",
+   "secteur": "Banque-Finance",
+   "source": "Idéal Investisseur",
+   "titre": "Tikehau entre au capital de MatHolding, en passe de racheter Netafim",
+   "url": "https://www.ideal-investisseur.fr/actions-b/tikehau-entre-au-capital-de-matholding-en-passe-de-racheter-70-de-netafim/31494.html",
+   "id": "2026-12-10-tikehau-matholding"
+  },
+  {
+   "ajout": 1797196100000,
+   "categorie": "juridique",
+   "date": "2026-12-10",
+   "entreprises": [
+    "Hogan Lovells Cadwalader",
+    "Cahill Gordon & Reindel"
+   ],
+   "liens": [
+    {
+     "source": "Canadian Lawyer",
+     "titre": "Global firms to form Hogan Lovells Cadwalader & Cahill",
+     "url": "https://www.canadianlawyermag.com/news/international/global-firms-to-form-hogan-lovells-cadwalader-cahill/395022"
+    }
+   ],
+   "piste": "Les fusions de cabinets entraînent souvent des départs d'associés, y compris au bureau de Paris : bon moment pour approcher les profils finance et contentieux.",
+   "region": "International",
+   "resume": "Le nouvel ensemble réunirait plus de 3 400 avocats et dépasserait 4,5 Md$ de chiffre d'affaires, ce qui le placerait parmi les cinq premiers cabinets mondiaux. C'est la deuxième fusion du cabinet en un an.",
+   "secteur": "Juridique",
+   "source": "Communiqué Hogan Lovells Cadwalader",
+   "titre": "Hogan Lovells Cadwalader va fusionner avec Cahill Gordon & Reindel",
+   "url": "https://hlc.com/fr/news/hogan-lovells-cadwalader-and-cahill-gordon-and-reindel-announce-intent-to-combine",
+   "id": "2026-12-10-hogan-lovells-cahill"
+  },
   {
    "ajout": 1797192500008,
    "categorie": "acquisition",
@@ -166,6 +208,22 @@
    "id": "2026-12-10-vinci-ohla"
   },
   {
+   "ajout": 1797196100002,
+   "categorie": "restructuration",
+   "date": "2026-12-09",
+   "entreprises": [
+    "Spotify"
+   ],
+   "piste": "Des profils produit, data et marketing tech vont arriver sur le marché, y compris en Europe.",
+   "region": "International",
+   "resume": "Le leader du streaming musical lance une réorganisation qui touche environ 5 % de ses effectifs, et envisage déjà d'autres suppressions en 2027.",
+   "secteur": "Médias-Télécoms",
+   "source": "Siècle Digital",
+   "titre": "Spotify supprime environ 400 postes",
+   "url": "https://siecledigital.fr/2026/12/10/spotify-lance-une-vaste-reorganisation-et-se-separe-de-400-salaries/",
+   "id": "2026-12-09-spotify-reorganisation"
+  },
+  {
    "ajout": 1797192500009,
    "categorie": "nomination",
    "date": "2026-12-09",
@@ -298,6 +356,22 @@
    "id": "2026-12-09-accor-gouvernance"
   },
   {
+   "ajout": 1797196100003,
+   "categorie": "resultats",
+   "date": "2026-12-08",
+   "entreprises": [
+    "Volkswagen"
+   ],
+   "piste": "Deux avertissements d'affilée mettent la direction sous pression : changements au top management et chez les fournisseurs français à surveiller.",
+   "region": "International",
+   "resume": "Moins de trois mois après un premier avertissement en septembre, le constructeur allemand révise encore ses perspectives, sur fond de réductions d'effectifs.",
+   "secteur": "Industrie",
+   "source": "Option Finance",
+   "titre": "Nouvel avertissement sur résultats pour Volkswagen",
+   "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-09-achats-a-bon-compte-sur-vw-malgre-un-nouvel-avertissement.html",
+   "id": "2026-12-08-volkswagen-avertissement"
+  },
+  {
    "ajout": 1797192500004,
    "categorie": "fusion",
    "date": "2026-12-08",
@@ -353,6 +427,22 @@
    "titre": "186,6 M€ levés par les startups françaises en semaine 49",
    "url": "https://lespepitestech.com/node/35513",
    "id": "2026-12-07-levees-s49"
+  },
+  {
+   "ajout": 1797196100004,
+   "categorie": "restructuration",
+   "date": "2026-12-03",
+   "entreprises": [
+    "BNP Paribas"
+   ],
+   "piste": "Banquiers d'affaires et profils RH seniors potentiellement à l'écoute : à approcher avant le plan stratégique de février.",
+   "region": "Île-de-France",
+   "resume": "Le projet a été présenté au CSE central le 3 décembre. Selon la CFDT, 100 postes RH seraient aussi transférés au Portugal. Nouveau plan stratégique attendu en février.",
+   "secteur": "Banque-Finance",
+   "source": "MoneyVox",
+   "titre": "BNP Paribas prévoit 120 suppressions de postes dans sa banque d'investissement en France",
+   "url": "https://www.moneyvox.fr/banque/actualites/111692/bnp-paribas-prevoit-de-supprimer-120-postes-dans-sa-banque-investissement-en-france",
+   "id": "2026-12-03-bnp-paribas-cib"
   },
   {
    "ajout": 1797192500011,
@@ -415,6 +505,34 @@
    "titre": "OVHcloud nomme Jean-François Landry directeur financier",
    "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-01-une-salve-de-nominations-a-la-direction-dovh.html",
    "id": "2026-12-01-ovh-cfo"
+  },
+  {
+   "ajout": 1797196100005,
+   "categorie": "recrutement",
+   "date": "2026-11-16",
+   "entreprises": [
+    "Renault"
+   ],
+   "liens": [
+    {
+     "source": "MotorsActu",
+     "titre": "Renault recrute 2 000 personnes en France et ouvre 1 000 départs volontaires",
+     "url": "https://motorsactu.com/renault-1650-embauches-usines-france-1000-departs-volontaires-2028/"
+    },
+    {
+     "source": "Connaissance des Énergies (AFP)",
+     "titre": "Renault Group prévoit 2 000 créations de postes et 1 000 départs volontaires",
+     "url": "https://www.connaissancedesenergies.org/afp/renault-group-prevoit-2000-creations-de-postes-et-1000-departs-volontaires-en-france-261116"
+    }
+   ],
+   "piste": "Besoins en managers de production et en RH industrielles dans les usines, mais des ingénieurs expérimentés vont aussi quitter le groupe.",
+   "region": "France",
+   "resume": "Les embauches visent surtout les usines, notamment Douai et Sandouville. En parallèle, 1 000 départs volontaires sont ouverts dans l'ingénierie, sans licenciement.",
+   "secteur": "Industrie",
+   "source": "Journal de l'Automobile",
+   "titre": "Renault va recruter 2 000 personnes en France d'ici fin 2028",
+   "url": "https://journalauto.com/constructeurs/renault-va-embaucher-dans-ses-usines-francaises/",
+   "id": "2026-11-16-renault-embauches"
   }
  ]
 }
