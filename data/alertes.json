@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-13T21:45:00Z",
+ "maj": "2026-12-13T21:50:00Z",
  "alertes": [
   {
    "ajout": 1797196300000,
@@ -565,6 +565,36 @@
    "id": "2026-12-02-dgpe-halliez"
   },
   {
+   "ajout": 1797196400001,
+   "categorie": "nomination",
+   "date": "2026-12-01",
+   "entreprises": [
+    "Richemont",
+    "Delvaux"
+   ],
+   "focus": [
+    "luxe"
+   ],
+   "personnes": [
+    {
+     "nom": "Yanina Novitskaya",
+     "poste": "directrice générale de Delvaux"
+    },
+    {
+     "nom": "Philippe Fortunato",
+     "poste": "directeur général des Maisons Mode et Accessoires de Richemont"
+    }
+   ],
+   "piste": "Nouvelle DG venue de Cartier : son équipe de direction à Bruxelles risque d'être remaniée, et un poste se libère chez Cartier.",
+   "region": "International",
+   "resume": "Passée par Cartier, elle dirige depuis le 1er décembre la maison belge de maroquinerie, rattachée à Philippe Fortunato, patron des maisons Mode et Accessoires de Richemont.",
+   "secteur": "Luxe-Mode",
+   "source": "Journal du Luxe",
+   "titre": "Yanina Novitskaya prend la direction générale de Delvaux (Richemont)",
+   "url": "https://www.journalduluxe.fr/fr/mode/delvaux-nomme-sa-nouvelle-directrice-generale",
+   "id": "2026-12-01-delvaux-novitskaya"
+  },
+  {
    "ajout": 1797196200000,
    "categorie": "nomination",
    "date": "2026-12-01",
@@ -641,6 +671,48 @@
    "titre": "OVHcloud nomme Jean-François Landry directeur financier",
    "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-01-une-salve-de-nominations-a-la-direction-dovh.html",
    "id": "2026-12-01-ovh-cfo"
+  },
+  {
+   "ajout": 1797196400000,
+   "categorie": "nomination",
+   "date": "2026-11-30",
+   "entreprises": [
+    "LVMH",
+    "Louis Vuitton"
+   ],
+   "focus": [
+    "luxe"
+   ],
+   "liens": [
+    {
+     "source": "Luxury Tribune",
+     "titre": "Louis Vuitton nomme Damien Bertrand au poste de directeur général",
+     "url": "https://www.luxurytribune.com/louis-vuitton-damien-bertrand"
+    },
+    {
+     "source": "FashionUnited",
+     "titre": "Damien Bertrand est le nouveau directeur général de Louis Vuitton",
+     "url": "https://fashionunited.fr/actualite/people/damien-bertrand-est-le-nouveau-directeur-general-de-louis-vuitton/2026113043726"
+    }
+   ],
+   "personnes": [
+    {
+     "nom": "Damien Bertrand",
+     "poste": "directeur général de Louis Vuitton au 1er janvier 2027"
+    },
+    {
+     "nom": "Pietro Beccari",
+     "poste": "président de Louis Vuitton, PDG de LVMH Fashion Group"
+    }
+   ],
+   "piste": "Un nouveau DG recompose généralement son comité de direction : le poste de DG délégué se libère et des mouvements sont à prévoir dans les équipes de Vuitton.",
+   "region": "Île-de-France",
+   "resume": "Directeur général délégué de la marque, il succède à Pietro Beccari au 1er janvier 2027. Beccari reste président de Louis Vuitton et PDG de LVMH Fashion Group, alors que les ventes de la maison reculent.",
+   "secteur": "Luxe-Mode",
+   "source": "Communiqué LVMH",
+   "titre": "Damien Bertrand devient directeur général de Louis Vuitton",
+   "url": "https://www.lvmh.com/fr/publications/annonce-concernant-louis-vuitton",
+   "id": "2026-11-30-louis-vuitton-bertrand"
   },
   {
    "ajout": 1797196300002,

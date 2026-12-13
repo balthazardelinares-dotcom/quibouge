@@ -124,7 +124,8 @@ a{color:inherit}button,input{font:inherit;color:inherit}
 .rh{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 16px;margin-bottom:14px}
 .rh h2{font-size:clamp(26px,3.4vw,34px);color:#fff}.rh h2 span{color:#f5c542}
 .rh p{margin:0;color:#bdbdbd;font-size:14px;max-width:60ch}
-.fbtn{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.fbtn{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+@media(max-width:1150px){.fbtn{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .fb{display:flex;align-items:center;gap:12px;text-align:left;border:1px solid #333;background:#1b1b1d;color:#f2f2f2;border-radius:14px;padding:12px 14px;cursor:pointer;min-height:64px;transition:border-color .2s,background .2s,transform .2s}
 .fb:hover{border-color:#f5c542;transform:translateY(-2px)}
 .fb[aria-pressed=true]{background:#f5c542;color:#111;border-color:#f5c542}
@@ -150,7 +151,7 @@ a{color:inherit}button,input{font:inherit;color:inherit}
 @media(max-width:760px){.fbtn{grid-template-columns:1fr}.rl{grid-template-columns:1fr}}
 </style>
 <section class="radar" aria-labelledby="radarT"><div class="wrap">
-  <div class="rh"><h2 id="radarT">Radar <span>Juridique &amp; Finance</span></h2><p>Directeurs juridiques, avocats et cabinets, directeurs financiers : les mouvements à suivre en priorité.</p></div>
+  <div class="rh"><h2 id="radarT">Radar <span>Juridique, Finance &amp; Luxe</span></h2><p>Directeurs juridiques, avocats et cabinets, directeurs financiers, grandes maisons du luxe : les mouvements à suivre en priorité.</p></div>
   <div class="fbtn" id="fbtn"></div>
   <ul class="rl" id="rl"></ul>
   <p class="rempty" id="rempty" hidden>Pas encore d'alerte sur ce focus : les éditions du matin et du soir les cherchent en priorité.</p>
@@ -348,16 +349,16 @@ ${tags(i)}${i.piste?`<div class="piste"><b>Piste :</b> ${esc(i.piste)}</div>`:""
 
 function filtered(){const s=q.trim().toLowerCase();let l=items.filter(i=>cat==="all"||(cat==="suivi"?stars.has(i.id):i.categorie===cat));if(s)l=l.filter(i=>[i.titre,i.resume,i.piste,(i.entreprises||[]).join(" "),(i.personnes||[]).map(pTxt).join(" "),i.secteur].join(" ").toLowerCase().includes(s));if(foc)l=l.filter(i=>fset(i).includes(foc));if(sect)l=l.filter(i=>i.secteur===sect);if(reg)l=l.filter(i=>inReg(i,reg));return l}
 const NOFR=["Suisse","International"];
-const FOC={dj:{l:"Direction juridique",s:"DJ nommés, recherchés, équipes",i:'<path d="M12 3v18M7 21h10M5 7h14M5 7l-3 6a3 3 0 0 0 6 0zM19 7l-3 6a3 3 0 0 0 6 0z"/>'},avocats:{l:"Cabinets d'avocats",s:"Associés, équipes, cessions, recrutements",i:'<path d="M4 21V9l8-5 8 5v12M9 21v-6h6v6M8 11h.01M12 11h.01M16 11h.01"/>'},daf:{l:"Directeurs financiers",s:"DAF / CFO, sociétés cotées et non cotées",i:'<path d="M3 3v18h18M7 15l4-4 3 3 6-6M16 8h4v4"/>'}};
+const FOC={dj:{l:"Direction juridique",s:"DJ nommés, recherchés, équipes",i:'<path d="M12 3v18M7 21h10M5 7h14M5 7l-3 6a3 3 0 0 0 6 0zM19 7l-3 6a3 3 0 0 0 6 0z"/>'},avocats:{l:"Cabinets d'avocats",s:"Associés, équipes, cessions, recrutements",i:'<path d="M4 21V9l8-5 8 5v12M9 21v-6h6v6M8 11h.01M12 11h.01M16 11h.01"/>'},daf:{l:"Directeurs financiers",s:"DAF / CFO, sociétés cotées et non cotées",i:'<path d="M3 3v18h18M7 15l4-4 3 3 6-6M16 8h4v4"/>'},luxe:{l:"Luxe & horlogerie",s:"LVMH, Richemont, Chanel, Hermès, Kering, mode, montres, retail",i:'<path d="M6 3h12l4 6-10 12L2 9zM2 9h20M12 21 8 9l4-6 4 6"/>'}};
 let foc="";
 const fset=i=>Array.isArray(i.focus)?i.focus.filter(f=>FOC[f]):[];
 const fico=f=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${FOC[f].i}</svg>`;
-const fbadge=i=>fset(i).map(f=>`<span class="fx">${fico(f)}${esc(f==="dj"?"Focus DJ":f==="avocats"?"Focus avocats":"Focus DAF")}</span>`).join("");
+const fbadge=i=>fset(i).map(f=>`<span class="fx">${fico(f)}${esc(f==="dj"?"Focus DJ":f==="avocats"?"Focus avocats":f==="luxe"?"Focus luxe":"Focus DAF")}</span>`).join("");
 function radar(){
   const c=f=>items.filter(i=>fset(i).includes(f)).length;
   $("fbtn").innerHTML=Object.entries(FOC).map(([k,o])=>`<button class="fb" type="button" data-foc="${k}" aria-pressed="${foc===k}"><span class="fi">${fico(k)}</span><span><b>${esc(o.l)}</b><small>${esc(o.s)}</small></span><span class="n">${c(k)}</span></button>`).join("");
   const l=items.filter(i=>fset(i).length&&(!foc||fset(i).includes(foc))).slice(0,6);
-  const one=i=>{const f=foc&&fset(i).includes(foc)?foc:fset(i)[0];return `<span class="fx">${fico(f)}${esc(f==="dj"?"Focus DJ":f==="avocats"?"Focus avocats":"Focus DAF")}</span>`};
+  const one=i=>{const f=foc&&fset(i).includes(foc)?foc:fset(i)[0];return `<span class="fx">${fico(f)}${esc(f==="dj"?"Focus DJ":f==="avocats"?"Focus avocats":f==="luxe"?"Focus luxe":"Focus DAF")}</span>`};
   $("rl").innerHTML=l.map(i=>`<li data-go="${esc(i.id)}">${one(i)}<b>${esc(i.titre)}</b><small>${esc(fmtDay(i.date))} · ${esc(LAB[i.categorie]||"")}${i.region?" · "+esc(i.region):""}</small></li>`).join("");
   $("rempty").hidden=!!l.length;
 }
