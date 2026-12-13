@@ -1,6 +1,35 @@
 {
- "maj": "2026-12-13T21:10:00Z",
+ "maj": "2026-12-13T21:45:00Z",
  "alertes": [
+  {
+   "ajout": 1797196300000,
+   "categorie": "nomination",
+   "date": "2026-12-10",
+   "entreprises": [
+    "Ministères sociaux"
+   ],
+   "focus": [
+    "dj"
+   ],
+   "personnes": [
+    {
+     "nom": "Nicolas Agnoux",
+     "poste": "directeur des affaires juridiques des ministères sociaux"
+    },
+    {
+     "nom": "Pearl Nguyên Duy",
+     "poste": "prédécesseure"
+    }
+   ],
+   "piste": "Profil de directrice juridique publique qui change de poste : à suivre pour une éventuelle mobilité vers le privé.",
+   "region": "Île-de-France",
+   "resume": "Maître des requêtes au Conseil d'État, il remplace Pearl Nguyên Duy à la tête de la direction juridique des ministères sociaux, nomination faite en Conseil des ministres.",
+   "secteur": "Public",
+   "source": "Acteurs publics",
+   "titre": "Nicolas Agnoux nommé directeur des affaires juridiques des ministères sociaux",
+   "url": "https://acteurspublics.fr/nomination/nicolas-agnoux-promu-directeur-dadministration-centrale/",
+   "id": "2026-12-10-agnoux-daj-ministeres-sociaux"
+  },
   {
    "ajout": 1797196100001,
    "categorie": "pe",
@@ -26,6 +55,9 @@
    "entreprises": [
     "Hogan Lovells Cadwalader",
     "Cahill Gordon & Reindel"
+   ],
+   "focus": [
+    "avocats"
    ],
    "liens": [
     {
@@ -208,6 +240,38 @@
    "id": "2026-12-10-vinci-ohla"
   },
   {
+   "ajout": 1797196300001,
+   "categorie": "nomination",
+   "date": "2026-12-09",
+   "entreprises": [
+    "Ministère de la Justice"
+   ],
+   "focus": [
+    "dj"
+   ],
+   "liens": [
+    {
+     "source": "Acteurs publics",
+     "titre": "Le chef du pôle justice du cabinet Lecornu va être promu directeur d'administration centrale",
+     "url": "https://acteurspublics.fr/nomination/le-chef-du-pole-justice-du-cabinet-lecornu-promu-directeur-dadministration-centrale/"
+    }
+   ],
+   "personnes": [
+    {
+     "nom": "Nicolas Hennebelle",
+     "poste": "directeur des affaires criminelles et des grâces"
+    }
+   ],
+   "piste": "Son départ libère le poste de conseiller justice à Matignon ; mouvements à suivre dans les directions juridiques publiques.",
+   "region": "Île-de-France",
+   "resume": "Ce magistrat, jusqu'ici chef du pôle justice au cabinet du Premier ministre, prendra la tête de la DACG au ministère de la Justice à partir du 4 janvier.",
+   "secteur": "Public",
+   "source": "Lexis Veille",
+   "titre": "Nicolas Hennebelle nommé directeur des affaires criminelles et des grâces",
+   "url": "https://www.lexisveille.fr/nicolas-hennebelle-est-nomme-directeur-des-affaires-criminelles-et-des-graces",
+   "id": "2026-12-09-hennebelle-dacg"
+  },
+  {
    "ajout": 1797196100002,
    "categorie": "restructuration",
    "date": "2026-12-09",
@@ -297,11 +361,15 @@
   {
    "ajout": 1797192500000,
    "categorie": "nomination",
+   "cotee": true,
    "date": "2026-12-09",
    "entreprises": [
     "Accor",
     "Ennismore",
     "Sofitel"
+   ],
+   "focus": [
+    "daf"
    ],
    "liens": [
     {
@@ -540,24 +608,64 @@
   {
    "ajout": 1797192500012,
    "categorie": "nomination",
+   "cotee": true,
    "date": "2026-12-01",
    "entreprises": [
     "OVHcloud"
    ],
+   "focus": [
+    "daf"
+   ],
+   "liens": [
+    {
+     "source": "Idéal Investisseur",
+     "titre": "OVH Groupe : nouveau directeur financier et un ex-colonel recruté pour la défense",
+     "url": "https://www.ideal-investisseur.fr/actions-b/ovh-groupe-nouveau-directeur-financier-et-un-ex-colonel-recrute-pour-la-defense/30612.html"
+    }
+   ],
    "personnes": [
     {
      "nom": "Jean-François Landry",
-     "poste": "directeur financier"
+     "poste": "directeur financier d'OVHcloud, ex-DAF groupe de Socotec"
+    },
+    {
+     "nom": "Stéphanie Besnier",
+     "poste": "directrice financière sortante"
     }
    ],
-   "piste": "Une direction remaniée chez un champion tech français : à surveiller pour les postes N-1.",
+   "piste": "Deux pistes : la DAF sortante Stéphanie Besnier, et le poste de DAF groupe qui se libère chez Socotec (société non cotée).",
    "region": "Hauts-de-France",
-   "resume": "Cette nomination fait partie d'une série de changements dans la direction du groupe.",
+   "resume": "Ancien directeur financier groupe de Socotec (et passé par Kereis, JCDecaux et Valeo), il succède à Stéphanie Besnier et entre au comité exécutif, dans une série de nominations à la direction.",
    "secteur": "Tech-Logiciels",
    "source": "Option Finance",
    "titre": "OVHcloud nomme Jean-François Landry directeur financier",
    "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-01-une-salve-de-nominations-a-la-direction-dovh.html",
    "id": "2026-12-01-ovh-cfo"
+  },
+  {
+   "ajout": 1797196300002,
+   "categorie": "juridique",
+   "date": "2026-11-25",
+   "entreprises": [
+    "CMS Francis Lefebvre"
+   ],
+   "focus": [
+    "avocats"
+   ],
+   "personnes": [
+    {
+     "nom": "Romain Genois",
+     "poste": "avocat counsel, département fiscal"
+    }
+   ],
+   "piste": "Promotion interne : les collaborateurs seniors fiscalistes du bureau qui n'ont pas été promus peuvent être ouverts à un départ.",
+   "region": "Auvergne-Rhône-Alpes",
+   "resume": "Le bureau lyonnais renforce son département fiscal ; il compte 71 personnes dont 13 associés et 10 counsels.",
+   "secteur": "Juridique",
+   "source": "Communiqué CMS Francis Lefebvre",
+   "titre": "CMS Francis Lefebvre Lyon nomme Romain Genois counsel en fiscal",
+   "url": "https://cms.law/en/fra/news-information/cms-francis-lefebvre-lyon-nomme-romain-genois-en-qualite-d-avocat-counsel",
+   "id": "2026-11-25-cms-lyon-genois"
   },
   {
    "ajout": 1797196200002,
