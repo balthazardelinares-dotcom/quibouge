@@ -283,6 +283,23 @@ a{color:inherit}button,input,select{font:inherit;color:inherit}
 .pil .pa button,.pil .pa a{border:1px solid var(--line);background:var(--paper);font:600 13px var(--sans);padding:6px 10px;border-radius:2px;cursor:pointer;color:var(--ink);text-decoration:none}
 .pil .pa button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .pil .empty{padding:24px 0}
+.ppl .cx{display:inline-flex;gap:4px;margin-left:6px;vertical-align:1px}
+.ppl .cx a,.ppl .cx button{display:inline-flex;align-items:center;justify-content:center;min-width:30px;height:26px;padding:0 7px;border:1px solid var(--line);background:var(--paper);border-radius:2px;font:700 12px var(--sans);color:var(--oxford);text-decoration:none;cursor:pointer}
+.ppl .cx .ok{color:var(--teal);border-color:var(--teal)}
+.ct-who{font:400 14.5px/1.4 var(--sans);color:var(--ink2);margin:4px 0 12px}
+.ct-row{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.ct-row a,.ct-row button{flex:1 1 140px;text-align:center;border:1px solid var(--ink);background:var(--paper);color:var(--ink);font:600 14.5px var(--sans);padding:12px 10px;border-radius:2px;cursor:pointer;text-decoration:none}
+.ct-row .main{background:var(--claret);border-color:var(--claret);color:#fff}
+.ct-ta{width:100%;min-height:210px;box-sizing:border-box;border:1px solid var(--line);background:var(--paper);color:var(--ink);font:400 15px/1.45 var(--sans);padding:10px;border-radius:2px}
+.ct-in{width:100%;box-sizing:border-box;border:1px solid var(--line);background:var(--paper);color:var(--ink);font:400 15px var(--sans);padding:10px;border-radius:2px;margin:4px 0 8px}
+.ct-lb{display:block;font:700 11px var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--ink2);margin-top:10px}
+.ct-mail{font:600 14px var(--sans);color:var(--oxford);word-break:break-all}
+.ct-note{font:400 13px/1.4 var(--sans);color:var(--ink2);margin:6px 0}
+.adj{margin:14px 0 6px;padding:12px;border:1px solid var(--claret);background:var(--paper)}
+.adj h3{margin:0 0 4px;font:700 17px var(--serif)}
+.adj ol{margin:8px 0 0;padding-left:20px}.adj li{margin:8px 0;font:400 14.5px/1.4 var(--sans)}
+.adj li b{font-weight:700}.adj li button{margin-left:6px;border:0;background:var(--claret);color:#fff;font:600 13px var(--sans);padding:5px 10px;border-radius:2px;cursor:pointer}
+.adj li.done{opacity:.55}
 .suiv{margin:0 0 14px;border:0;background:var(--claret);color:#fff;font:600 14px var(--sans);padding:9px 14px;border-radius:2px;cursor:pointer}
 @media(max-width:760px){
   .fbtn2{display:inline-flex;align-items:center;flex:1}
@@ -397,7 +414,22 @@ footer a{color:var(--bg)}
 <div class="fh"><span class="kick">Ton suivi</span><h2 id="piT">Pistes de recrutement</h2></div>
 <p class="fsum">Toutes les pistes repérées dans les alertes : postes qui se libèrent, personnes à approcher. Marque-les pour t'organiser (enregistré sur ce téléphone).</p>
 <div class="seg" id="piTab"><button type="button" data-p="todo" aria-pressed="true">À traiter</button><button type="button" data-p="go" aria-pressed="false">À creuser</button><button type="button" data-p="done" aria-pressed="false">Traitées</button></div>
-<ul class="pil" id="piL"></ul></aside></div>
+<div class="adj" id="adj" hidden></div><ul class="pil" id="piL"></ul></aside></div>
+<div class="fiche" id="ct" hidden><div class="fiche-bg" data-cclose></div><aside class="fiche-p" role="dialog" aria-modal="true" aria-labelledby="ctT"><button class="fiche-x" type="button" data-cclose aria-label="Fermer">×</button>
+<div class="fh"><span class="kick">Passer à l'action</span><h2 id="ctT"></h2></div><p class="ct-who" id="ctWho"></p>
+<div id="ctMail"></div>
+<div class="seg" id="ctTpl"><button type="button" data-tp="felic">Félicitations</button><button type="button" data-tp="revoir">Se revoir</button><button type="button" data-tp="pres">Présentation</button></div>
+<label class="ct-lb" for="ctObj">Objet</label><input class="ct-in" id="ctObj">
+<label class="ct-lb" for="ctTa">Message (modifiable)</label><textarea class="ct-ta" id="ctTa"></textarea>
+<div class="ct-row"><a class="main" id="ctSend" href="#">✉ Ouvrir dans ma messagerie</a><button type="button" id="ctLi">in · Copier + ouvrir LinkedIn</button></div>
+<p class="ct-note" id="ctPlq"></p>
+<div class="ct-row"><button type="button" id="ctDone">✓ Marquer comme contacté</button></div>
+<details><summary class="ct-lb" style="cursor:pointer">Ma signature et ma plaquette</summary>
+<label class="ct-lb" for="ctSig">Signature</label><textarea class="ct-ta" id="ctSig" style="min-height:90px"></textarea>
+<label class="ct-lb" for="ctPl">Lien vers ta plaquette (facultatif)</label><input class="ct-in" id="ctPl" placeholder="https://…" inputmode="url">
+<p class="ct-note">Enregistré sur ce téléphone. Sans lien, pense à joindre la plaquette dans Outlook avant d'envoyer.</p></details>
+</aside></div>
+
 
 <footer><div class="wrap">
   <div><h2>Qui Bouge</h2><p>Résumés courts rédigés à partir de la presse en ligne. Chaque article appartient à son journal : les liens mènent aux sources. Deux éditions par jour, vers 8h45 et 18h45.</p></div>
@@ -450,7 +482,7 @@ function fmtDay(d,o){const [y,m,j]=String(d).split("-").map(Number);if(!y)return
 const isNew=i=>lastSeen&&(i.ajout||0)>lastSeen;
 const pTxt=p=>typeof p==="string"?p:[p.nom,p.poste].filter(Boolean).join(" ");
 const okUrl=u=>/^https:\/\//.test(u||"")?u:"";
-function ppl(i){const l=Array.isArray(i.personnes)?i.personnes:[];if(!l.length)return"";return `<ul class="ppl">${l.slice(0,4).map(p=>{const o=typeof p==="string"?{nom:p}:p;const a=o.naissance||o.age?`<span class="age">${o.naissance?"né(e) en "+esc(o.naissance):""}${o.naissance&&o.age?" · ":""}${o.age?esc(o.age)+" ans":""}</span>`:"";return `<li><button class="pn" type="button" data-f="p-${esc(slug(o.nom))}">${esc(o.nom)}</button>${o.poste?` <em>— ${esc(o.poste)}</em>`:""}${a}</li>`}).join("")}${l.length>4?`<li><em>+${l.length-4} autres</em></li>`:""}</ul>`}
+function ppl(i){if(!i||!i.id)i=i||{};const l=Array.isArray(i.personnes)?i.personnes:[];if(!l.length)return"";return `<ul class="ppl">${l.slice(0,4).map(p=>{const o=typeof p==="string"?{nom:p}:p;const a=o.naissance||o.age?`<span class="age">${o.naissance?"né(e) en "+esc(o.naissance):""}${o.naissance&&o.age?" · ":""}${o.age?esc(o.age)+" ans":""}</span>`:"";return `<li><button class="pn" type="button" data-f="p-${esc(slug(o.nom))}">${esc(o.nom)}</button>${o.poste?` <em>— ${esc(o.poste)}</em>`:""}${a}${cxBtns(i,o)}</li>`}).join("")}${l.length>4?`<li><em>+${l.length-4} autres</em></li>`:""}</ul>`}
 function more(i){const l=(Array.isArray(i.liens)?i.liens:[]).filter(x=>x&&okUrl(x.url));if(!l.length)return"";return `<details class="more"><summary>Pour aller plus loin (${l.length})</summary><ul>${l.map(x=>`<li><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.titre||x.url)}</a>${x.source?` <span>· ${esc(x.source)}</span>`:""}</li>`).join("")}</ul></details>`}
 function srcLink(i){const u=okUrl(i.url);return u?`<a href="${esc(u)}" target="_blank" rel="noopener">Lire l'article · ${esc(i.source||"source")} ↗</a>`:`<span>${esc(i.source||"")}</span>`}
 function starBtn(i){return `<button class="star" type="button" data-s="${esc(i.id)}" aria-pressed="${stars.has(i.id)}" aria-label="Suivre cette alerte">${stars.has(i.id)?"★":"☆"}</button>`}
@@ -609,10 +641,58 @@ const pBadge=()=>{const n=items.filter(i=>i.piste&&pState(i.id)==="todo").length
 const pRender=()=>{const l=items.filter(i=>i.piste&&pState(i.id)===pTab);
   $("piTab").querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.p===pTab));
   $("piL").innerHTML=l.length?l.map(i=>`<li><span class="pk">${esc(LAB[i.categorie]||"")} · ${esc(fmtDay(i.date))}</span><b>${esc(i.titre)}</b><div class="pp">${esc(i.piste)}</div><div class="pa">${pTab!=="go"?`<button type="button" data-ps="go" data-id="${esc(i.id)}">À creuser</button>`:""}${pTab!=="done"?`<button type="button" data-ps="done" data-id="${esc(i.id)}">Traitée ✓</button>`:""}${pTab!=="todo"?`<button type="button" data-ps="todo" data-id="${esc(i.id)}">Remettre à traiter</button>`:""}${okUrl(i.url)?`<a href="${esc(i.url)}" target="_blank" rel="noopener">Article ↗</a>`:""}</div></li>`).join(""):`<li class="empty">${pTab==="todo"?"Toutes les pistes sont traitées 👌":"Rien ici pour l'instant."}</li>`};
-const pOpen=()=>{pRender();$("pi").hidden=false;document.body.style.overflow="hidden"};
+
+/* ---- Contacter (mail / LinkedIn) ---- */
+const okMail=m=>/^[^\s@<>"]+@[^\s@<>"]+\.[a-z]{2,}$/i.test(m||"")?m:"";
+const liUrl=o=>/^https:\/\/([a-z]+\.)?linkedin\.com\//.test(o.linkedin||"")?o.linkedin:"https://www.linkedin.com/search/results/people/?keywords="+encodeURIComponent(o.nom);
+let cts=ls.get("b_contactes",{});
+const pKey=o=>slug(o.nom||"");
+function cxBtns(i,o){if(!o||!o.nom||!i.id)return"";const k=pKey(o);const done=cts[k];
+  return `<span class="cx"><a href="${esc(liUrl(o))}" target="_blank" rel="noopener" aria-label="LinkedIn de ${esc(o.nom)}">in</a><button type="button" class="${done?"ok":""}" data-ct="${esc(i.id)}" data-cn="${esc(o.nom)}" aria-label="Contacter ${esc(o.nom)}">${done?"✓":"✉"}</button></span>`}
+const prenom=n=>String(n||"").trim().split(/\s+/)[0]||"";
+let ctCur=null,ctTp="felic";
+const sig=()=>ls.get("b_sig","Charles\nLivingstone RH");
+const plq=()=>ls.get("b_plq","");
+function ctFait(i,o){const e=(i.entreprises||[])[0]||"";const p=o.poste||"";
+  if(i.categorie==="depart")return `votre nouvelle étape${e?" après "+e:""}`;
+  if(i.categorie==="nomination"||i.categorie==="recrutement"||/promeu|promot|nomm|rejoin|arriv|devient|coopt|prend la t|succ[eè]de|recrut/i.test((i.titre||"")+" "+p))return `votre nomination${p?" ("+p.replace(/^./,c=>c.toLowerCase())+(e&&!p.includes(e)?", "+e:"")+")":e?" chez "+e:""}`;
+  return e?`l'actualité ${/^[aeiouyhéèêâîô]/i.test(e)?"d'":"de "}${e}`:"votre actualité"}
+function ctText(){const {i,o}=ctCur;const P=prenom(o.nom);const f=ctFait(i,o);const pl=plq();const pls=pl?`\n\nMa plaquette : ${pl}`:"";
+  const T={felic:[`Félicitations`,`Bonjour ${P},\n\nJe viens d'apprendre ${f} : toutes mes félicitations !\n\nJe serais ravi d'échanger avec vous à l'occasion, notamment si vous êtes amené(e) à renforcer vos équipes.${pls}\n\nBien à vous,\n${sig()}`],
+    revoir:[`Un café prochainement ?`,`Bonjour ${P},\n\nJ'ai vu passer ${f}, félicitations. Cela fait un moment que nous n'avons pas échangé : seriez-vous disponible pour un café ou un déjeuner dans les prochaines semaines ?\n\nBien à vous,\n${sig()}`],
+    pres:[`Présentation – ${sig().split("\n").slice(-1)[0]}`,`Bonjour ${P},\n\nFélicitations pour ${f}.\n\nJe me permets de me présenter : chasseur de têtes, j'accompagne directions juridiques, cabinets d'avocats et directions financières dans leurs recrutements.${pl?"\n\nVous trouverez ma plaquette ici : "+pl:" Vous trouverez ma plaquette en pièce jointe."}\n\nJe serais heureux d'en discuter si vos équipes évoluent.\n\nBien cordialement,\n${sig()}`]};
+  return T[ctTp]}
+function ctFill(){const [ob,tx]=ctText();$("ctObj").value=ob;$("ctTa").value=tx;$("ctTpl").querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.tp===ctTp));
+  $("ctPlq").textContent=(ctTp==="pres"&&!plq())?"📎 Pense à joindre ta plaquette dans Outlook (ou ajoute son lien dans « Ma signature »).":"";ctLink()}
+function ctLink(){const {o}=ctCur;const m=okMail(o.email);$("ctSend").href=`mailto:${m?encodeURIComponent(m).replace("%40","@"):""}?subject=${encodeURIComponent($("ctObj").value)}&body=${encodeURIComponent($("ctTa").value)}`}
+function ctOpen(id,nom){const i=items.find(x=>x.id===id);if(!i)return;const o=(i.personnes||[]).map(x=>typeof x==="string"?{nom:x}:x).find(x=>x.nom===nom);if(!o)return;
+  ctCur={i,o};ctTp=i.categorie==="depart"?"revoir":"felic";$("ctT").textContent=o.nom;$("ctWho").textContent=[o.poste,(i.entreprises||[]).join(", ")].filter(Boolean).join(" · ");
+  const m=okMail(o.email);$("ctMail").innerHTML=m?`<p class="ct-note">E-mail pro : <span class="ct-mail">${esc(m)}</span>${okUrl(o.profil)?` · <a href="${esc(o.profil)}" target="_blank" rel="noopener">source</a>`:""}</p>`:`<p class="ct-note">Pas d'e-mail public trouvé : passe par LinkedIn (ou complète l'adresse dans ta messagerie).${okUrl(o.profil)?` <a href="${esc(o.profil)}" target="_blank" rel="noopener">Page officielle ↗</a>`:""}</p>`;
+  $("ctSig").value=sig();$("ctPl").value=plq();$("ctDone").textContent=cts[pKey(o)]?"✓ Contacté le "+cts[pKey(o)]:"✓ Marquer comme contacté";ctFill();$("ct").hidden=false;document.body.style.overflow="hidden"}
+const ctClose=()=>{$("ct").hidden=true;if(["pi","fiche","ml"].every(k=>$(k).hidden))document.body.style.overflow=""};
+const ctMark=()=>{if(!ctCur)return;const k=pKey(ctCur.o);cts[k]=new Date().toLocaleDateString("fr-FR");ls.set("b_contactes",cts);$("ctDone").textContent="✓ Contacté le "+cts[k];document.querySelectorAll(`[data-cn="${CSS.escape(ctCur.o.nom)}"]`).forEach(b=>{b.classList.add("ok");b.textContent="✓"});adjRender()};
+$("ct").addEventListener("click",e=>{if(e.target.closest("[data-cclose]")){ctClose();return}const t=e.target.closest("[data-tp]");if(t){ctTp=t.dataset.tp;ctFill()}});
+$("ctObj").addEventListener("input",ctLink);$("ctTa").addEventListener("input",ctLink);
+$("ctSig").addEventListener("change",()=>{ls.set("b_sig",$("ctSig").value.trim()||"Charles\nLivingstone RH");ctFill()});
+$("ctPl").addEventListener("change",()=>{const v=$("ctPl").value.trim();ls.set("b_plq",okUrl(v));ctFill()});
+$("ctSend").addEventListener("click",()=>setTimeout(ctMark,400));
+$("ctLi").addEventListener("click",async()=>{const {o}=ctCur;const tx=$("ctTa").value;try{await navigator.clipboard.writeText(tx)}catch(e){}$("ctLi").textContent="Message copié ✓ · ouverture…";setTimeout(()=>$("ctLi").textContent="in · Copier + ouvrir LinkedIn",2500);window.open(liUrl(o),"_blank","noopener");setTimeout(ctMark,400)});
+$("ctDone").addEventListener("click",ctMark);
+document.addEventListener("click",e=>{const b=e.target.closest("[data-ct]");if(b){e.preventDefault();e.stopPropagation();ctOpen(b.dataset.ct,b.dataset.cn)}},true);
+/* ---- Actions du jour : 2 avocats + 2 dirigeants ---- */
+let ADJ=null;
+const isAv=(i,o)=>fset(i).includes("avocats")||i.secteur==="Juridique"&&/avocat|associ|counsel/i.test(o.poste||"");
+function adjPick(){const pool=[];const seen=new Set();const now=Date.now();
+  items.filter(i=>!i.rattrapage&&(now-new Date(i.date))<10*864e5).forEach(i=>(i.personnes||[]).forEach(x=>{const o=typeof x==="string"?{nom:x}:x;const k=pKey(o);if(!o.nom||seen.has(k))return;seen.add(k);pool.push({i,o,av:isAv(i,o),sc:(okMail(o.email)?2:0)+(/linkedin\.com\/in\//.test(o.linkedin||"")?1:0)+(fset(i).length?1:0)})}));
+  const pick=av=>pool.filter(x=>x.av===av&&!cts[pKey(x.o)]).sort((a,b)=>b.sc-a.sc||String(b.i.date).localeCompare(a.i.date)).slice(0,2);
+  if(ADJ&&ADJ.length){const r=ADJ.map(a=>pool.find(x=>x.i.id===a.alerte&&x.o.nom===a.nom)||(()=>{const i=items.find(z=>z.id===a.alerte);const o=i&&(i.personnes||[]).map(x=>typeof x==="string"?{nom:x}:x).find(x=>x.nom===a.nom);return o?{i,o,av:isAv(i,o)}:null})()).filter(Boolean);if(r.length)return r}
+  return [...pick(true),...pick(false)]}
+function adjRender(){const el=$("adj");if(!el)return;const l=adjPick();if(!l.length){el.hidden=true;return}el.hidden=false;
+  el.innerHTML=`<h3>🎯 Tes actions du jour</h3><p class="ct-note">2 avocats et 2 dirigeants qui ont une actu : un mail ou un message LinkedIn, en 2 clics.</p><ol>${l.map(x=>{const d=cts[pKey(x.o)];return `<li class="${d?"done":""}"><b>${esc(x.o.nom)}</b> — ${esc(x.o.poste||"")}${(x.i.entreprises||[])[0]&&!(x.o.poste||"").includes(x.i.entreprises[0])?" ("+esc(x.i.entreprises[0])+")":""} <button type="button" data-ct="${esc(x.i.id)}" data-cn="${esc(x.o.nom)}">${d?"✓ Fait":"Contacter"}</button></li>`}).join("")}</ol>`}
+const pOpen=()=>{pRender();adjRender();$("pi").hidden=false;document.body.style.overflow="hidden"};
 const pClose=()=>{$("pi").hidden=true;document.body.style.overflow=""};
 $("pi").addEventListener("click",e=>{if(e.target.closest("[data-pclose]")){pClose();return}const t=e.target.closest("[data-p]");if(t){pTab=t.dataset.p;pRender();return}const b=e.target.closest("[data-ps]");if(b){pst[b.dataset.id]=b.dataset.ps;if(b.dataset.ps==="todo")delete pst[b.dataset.id];ls.set("b_pistes",pst);pRender();pBadge()}});
-addEventListener("keydown",e=>{if(e.key==="Escape")pClose()});
+addEventListener("keydown",e=>{if(e.key==="Escape"){if(!$("ct").hidden)ctClose();else pClose()}});
 /* ---- Barre d'onglets ---- */
 const smooth=()=>matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth";
 document.querySelector(".tabs").addEventListener("click",e=>{const b=e.target.closest("[data-t]");if(!b)return;const t=b.dataset.t;
@@ -660,6 +740,7 @@ const GC="quibouge";if(GC&&/github\.io$/.test(location.hostname)){const t=docume
     db.collection("alertes").onSnapshot(snap=>{clearTimeout(timer);items=snap.docs.map(d=>({...d.data(),id:d.id})).sort((a,b)=>String(b.date).localeCompare(String(a.date))||(b.ajout||0)-(a.ajout||0));all()},()=>{clearTimeout(timer);$("feed").innerHTML='<p class="empty">Impossible de charger les alertes pour le moment.</p>'});
     return}
   fetch("data/sources.json?v="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(setSrc).catch(()=>{});
+  fetch("data/actions.json?v="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(d=>{if(d&&d.date===new Date().toLocaleDateString("sv-SE",{timeZone:"Europe/Paris"})&&Array.isArray(d.actions))ADJ=d.actions}).catch(()=>{});
   try{
     const r=await fetch("data/alertes.json?v="+Date.now(),{cache:"no-store"});
     if(!r.ok)throw new Error(r.status);
