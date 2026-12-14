@@ -302,6 +302,10 @@ a{color:inherit}button,input,select{font:inherit;color:inherit}
   footer{margin-bottom:0}
 }
 
+.bell{margin-top:14px;border:1px solid var(--claret);background:var(--claret);color:#fff;font:600 14px var(--sans);padding:9px 16px;border-radius:20px;cursor:pointer}
+.bell.on{background:none;color:var(--claret)}
+.bellh{max-width:420px;margin:10px auto 0;font:400 14px/1.5 var(--sans);color:var(--ink2)}
+
 /* Pied */
 footer{background:var(--ink);color:color-mix(in srgb,var(--bg) 80%,transparent);margin-top:56px}
 footer .wrap{padding-block:34px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;font:400 14px/1.6 var(--sans)}
@@ -316,6 +320,8 @@ footer a{color:var(--bg)}
 <header class="mast"><div class="wrap">
   <h1>Qui Bouge</h1>
   <p class="tag">Dirigeants, cabinets, deals : la veille de ceux qui bougent</p>
+  <button class="bell" type="button" id="bell" hidden>🔔 Activer les notifications</button>
+  <p class="bellh" id="bellh" hidden></p>
   <div class="rules"></div>
 </div></header>
 
@@ -617,6 +623,29 @@ document.querySelector(".tabs").addEventListener("click",e=>{const b=e.target.cl
   else if(t==="pistes")pOpen();
   else if(t==="liste")mlOpen()});
 if(location.hash==="#pistes")setTimeout(pOpen,300);
+
+/* ---- Notifications push (OneSignal) ---- */
+const OS_ID="f81aad91-bc2f-4c46-9974-fc0630728e76";
+const isIOS=/iPad|iPhone|iPod/.test(navigator.userAgent)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1);
+const standalone=matchMedia("(display-mode: standalone)").matches||navigator.standalone===true;
+const bell=$("bell"),bellh=$("bellh");
+const bellSet=(txt,on,hint)=>{bell.hidden=false;bell.textContent=txt;bell.classList.toggle("on",!!on);bellh.hidden=!hint;bellh.textContent=hint||""};
+if(/github\.io$/.test(location.hostname)){
+  if(isIOS&&!standalone){bellSet("🔔 Recevoir les notifications",false,"");bell.onclick=()=>{bellh.hidden=false;bellh.textContent="Sur iPhone : touche le bouton Partager de Safari puis « Sur l'écran d'accueil », ouvre Qui Bouge depuis l'icône, puis touche ce bouton.";};}
+  else{
+    window.OneSignalDeferred=window.OneSignalDeferred||[];
+    const sc=document.createElement("script");sc.src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js";sc.defer=true;document.head.appendChild(sc);
+    OneSignalDeferred.push(async OS=>{
+      try{await OS.init({appId:OS_ID,serviceWorkerPath:"quibouge/push/onesignal/OneSignalSDKWorker.js",serviceWorkerParam:{scope:"/quibouge/push/onesignal/"},notifyButton:{enable:false}});}catch(e){return}
+      const upd=()=>{const ok=OS.Notifications.permission&&OS.User.PushSubscription.optedIn;if(!OS.Notifications.isPushSupported()){bell.hidden=true;return}
+        if(ok)bellSet("🔔 Notifications activées",true,"");else bellSet("🔔 Activer les notifications",false,"Une notif à chaque édition et pour les infos importantes de la journée.")};
+      upd();
+      OS.Notifications.addEventListener("permissionChange",upd);OS.User.PushSubscription.addEventListener("change",upd);
+      bell.onclick=async()=>{if(OS.User.PushSubscription.optedIn&&OS.Notifications.permission){bellh.hidden=false;bellh.textContent="C'est actif. Pour couper : Réglages du téléphone → Notifications → Qui Bouge.";return}
+        try{await OS.Notifications.requestPermission();await OS.User.PushSubscription.optIn()}catch(e){}upd()};
+    });
+  }
+}
 observe();
 const GC="quibouge";if(GC&&/github\.io$/.test(location.hostname)){const t=document.createElement("script");t.async=true;t.dataset.goatcounter="https://"+GC+".goatcounter.com/count";t.src="https://gc.zgo.at/count.js";document.body.appendChild(t)}
 
