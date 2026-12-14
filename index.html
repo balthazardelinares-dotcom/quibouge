@@ -300,12 +300,12 @@ footer a{color:var(--bg)}
 
 <div class="fiche" id="ml" hidden><div class="fiche-bg" data-mlclose></div><aside class="fiche-p" role="dialog" aria-modal="true" aria-labelledby="mlT"><button class="fiche-x" type="button" data-mlclose aria-label="Fermer">×</button>
 <div class="fh"><span class="kick">Ta veille perso</span><h2 id="mlT">Ma liste</h2></div>
-<p class="fsum">Ajoute tes clients, cibles, placements ou rencontres : ils seront suivis à chaque édition et regroupés en haut de ton mail, dans « Concerne ta liste ». Ta liste reste privée et n'apparaît jamais sur ce site.</p>
+<p class="fsum">Ajoute tes clients, cibles, placements, rencontres, ou un journal à lire en plus : ils seront suivis à chaque édition et regroupés en haut de ton mail, dans « Concerne ta liste ». Ta liste reste privée et n'apparaît jamais sur ce site.</p>
 <form class="mlf" id="mlf">
 <label>Je veux</label><div class="seg" id="mlAct"><button type="button" data-a="ajout" aria-pressed="true">Ajouter</button><button type="button" data-a="retrait" aria-pressed="false">Retirer</button><button type="button" data-a="liste" aria-pressed="false">Voir ma liste</button></div>
 <div id="mlFields">
-<label for="mlN">Société(s) ou personne(s)</label><textarea id="mlN" placeholder="Une par ligne, ex.&#10;Castel&#10;Inetum"></textarea>
-<div id="mlTypeW"><label for="mlType">C'est</label><select id="mlType"><option value="client">Un client</option><option value="cible">Une cible</option><option value="placement">Un placement</option><option value="rencontre">Une rencontre</option><option value="autre">Autre</option></select>
+<label for="mlN">Société(s), personne(s) ou journal</label><textarea id="mlN" placeholder="Une par ligne, ex.&#10;Castel&#10;Inetum&#10;(ou un journal : Challenges)"></textarea>
+<div id="mlTypeW"><label for="mlType">C'est</label><select id="mlType"><option value="client">Un client</option><option value="cible">Une cible</option><option value="placement">Un placement</option><option value="rencontre">Une rencontre</option><option value="journal">Un journal / une source à lire</option><option value="autre">Autre</option></select>
 <label for="mlNote">Note (facultatif)</label><input id="mlNote" placeholder="ex. en cours de vente, suivre le futur DG"></div>
 </div>
 <button class="go" type="submit">Envoyer ma demande</button>
