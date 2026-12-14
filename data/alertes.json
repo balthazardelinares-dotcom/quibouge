@@ -1,6 +1,315 @@
 {
- "maj": "2026-12-14T06:30:40Z",
+ "maj": "2026-12-14T11:07:39Z",
  "alertes": [
+  {
+   "ajout": 1797235461526,
+   "categorie": "acquisition",
+   "date": "2026-12-11",
+   "entreprises": [
+    "Derichebourg",
+    "Daniel González Riestra"
+   ],
+   "focus": [],
+   "personnes": [
+    {
+     "nom": "Enrique Moreno",
+     "poste": "Directeur général, Derichebourg España"
+    }
+   ],
+   "piste": "Derichebourg enchaîne les acquisitions (après Scholz) : la direction M&A et intégration du groupe est à surveiller.",
+   "region": "International",
+   "resume": "Via sa filiale espagnole, le groupe coté reprend Daniel González Riestra, 42 salariés et environ 25 M€ de chiffre d'affaires, avec un site équipé d'un broyeur près de Gijón.",
+   "secteur": "Industrie",
+   "source": "Option Finance",
+   "titre": "Derichebourg rachète un recycleur de métaux dans les Asturies",
+   "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-11-derichebourg-rachete-un-recycleur-de-metaux-en-espagne.html",
+   "id": "2026-12-11-derichebourg-riestra"
+  },
+  {
+   "ajout": 1797235461525,
+   "categorie": "acquisition",
+   "date": "2026-12-11",
+   "entreprises": [
+    "InstallatørGruppen",
+    "Wild Electric"
+   ],
+   "focus": [],
+   "personnes": [],
+   "piste": "Plateforme de build-ups en Suisse : la holding suisse va devoir étoffer finance et intégration (DAF pays, contrôleur).",
+   "region": "Suisse",
+   "resume": "Le groupe danois poursuit sa consolidation en Suisse centrale avec cette entreprise de Kriens d'environ 80 salariés ; sa filiale suisse compte désormais sept sociétés.",
+   "secteur": "BTP-Immobilier",
+   "source": "GlobeNewswire",
+   "titre": "InstallatørGruppen rachète l'électricien lucernois Wild Electric",
+   "url": "https://www.globenewswire.com/news-release/2026/12/11/3419744/0/en/installat%C3%B8rgruppen-expands-its-presence-in-central-switzerland-with-the-acquisition-of-wild-electric-ag.html",
+   "id": "2026-12-11-installatorgruppen-wild-electric"
+  },
+  {
+   "ajout": 1797235461523,
+   "categorie": "acquisition",
+   "date": "2026-12-11",
+   "entreprises": [
+    "Equipe Capital",
+    "Gerd Kommer Invest"
+   ],
+   "focus": [],
+   "personnes": [
+    {
+     "nom": "Christoph Lieber",
+     "poste": "Fondateur et CEO, Equipe Capital"
+    },
+    {
+     "nom": "Gregor Korte",
+     "poste": "Cofondateur, Equipe Capital"
+    },
+    {
+     "nom": "Gerd Kommer",
+     "poste": "Fondateur, Gerd Kommer Invest"
+    }
+   ],
+   "piste": "Plateforme de consolidation de gérants en construction : besoins à venir en finance, compliance et juridique côté holding à Zoug.",
+   "region": "Suisse",
+   "resume": "La société d'investissement de Zoug rachète la majorité du gérant allemand spécialiste des ETF (environ 3,5 Md€ d'actifs clients), première brique d'un groupe de gestion de fortune transfrontalier.",
+   "secteur": "Banque-Finance",
+   "source": "finews.com",
+   "titre": "Le zougois Equipe Capital prend la majorité de Gerd Kommer Invest",
+   "url": "https://www.finews.com/news/english-news/74976-equipe-capital-gerd-kommer-invest-acquisition-christoph-lieber-gregor-korte-wealth-management-consolidation",
+   "id": "2026-12-11-equipe-capital-gerd-kommer"
+  },
+  {
+   "ajout": 1797235461521,
+   "categorie": "pe",
+   "date": "2026-12-11",
+   "entreprises": [
+    "Adagia Partners",
+    "CEME",
+    "Seven2"
+   ],
+   "focus": [],
+   "liens": [
+    {
+     "source": "Le Monde du Droit",
+     "titre": "Willkie conseille Adagia Partners",
+     "url": "https://www.lemondedudroit.fr/deals/106994-willkie-conseille-adagia-partners.html"
+    }
+   ],
+   "personnes": [],
+   "piste": "Nouveau LBO = nouveau management package : possibles renforts au comité de direction (DAF, directeur M&A) pour poursuivre les build-ups.",
+   "region": "Auvergne-Rhône-Alpes",
+   "resume": "Le spécialiste du génie électrique, climatique et de la maintenance (environ 1 550 salariés, 30 agences) prépare son cinquième LBO ; closing attendu au premier trimestre 2027.",
+   "secteur": "Énergie",
+   "source": "CFNEWS",
+   "titre": "Adagia Partners négocie la prise de contrôle de CEME, cédé par Seven2",
+   "url": "https://www.cfnews.net/L-actualite/LBO/Operations/LBO-Quinte/Cinquieme-LBO-pour-CEME-764788",
+   "id": "2026-12-11-adagia-ceme"
+  },
+  {
+   "ajout": 1797235461519,
+   "categorie": "pe",
+   "date": "2026-12-11",
+   "entreprises": [
+    "Siparex",
+    "Fonds France Nucléaire 2"
+   ],
+   "focus": [],
+   "liens": [
+    {
+     "source": "Real Deals",
+     "titre": "Siparex beats target for second nuclear supply chain fund",
+     "url": "https://realdeals.eu.com/article/siparex-beats-target-for-second-nuclear-supply-chain-fund"
+    }
+   ],
+   "personnes": [
+    {
+     "nom": "Benoit Desforges",
+     "poste": "Managing Partner, Fonds France Nucléaire"
+    }
+   ],
+   "piste": "Fonds bien doté qui va multiplier les prises de participation dans des PME et ETI du nucléaire : autant de futurs besoins en DAF et dirigeants.",
+   "region": "France",
+   "resume": "Un an et demi après un premier closing à 100 M€, le deuxième fonds dédié à la filière nucléaire géré par Siparex dépasse son objectif de 300 M€ et triple la taille de son prédécesseur.",
+   "secteur": "Énergie",
+   "source": "CFNEWS",
+   "titre": "Siparex boucle le Fonds France Nucléaire 2 à 315 M€",
+   "url": "https://www.cfnews.net/L-actualite/LBO/Levee-de-fonds/Fonds-France-Nucleaire-2-depasse-son-objectif-765364",
+   "id": "2026-12-11-siparex-ffn2"
+  },
+  {
+   "ajout": 1797235461516,
+   "categorie": "nomination",
+   "date": "2026-12-11",
+   "entreprises": [
+    "Chanel",
+    "Mousse Partners"
+   ],
+   "focus": [
+    "luxe"
+   ],
+   "personnes": [
+    {
+     "age": 40,
+     "nom": "Arthur Heilbronn",
+     "poste": "Président, Mousse Partners"
+    },
+    {
+     "nom": "Charles Heilbronn",
+     "poste": "Fondateur et président du conseil, Mousse Partners"
+    }
+   ],
+   "piste": "Passage de génération chez l'actionnaire de Chanel : à surveiller pour les recrutements d'investisseurs et de juristes au sein du family office.",
+   "region": "International",
+   "resume": "Le fils du fondateur Charles Heilbronn, 40 ans, prend la présidence du family office des Wertheimer tout en restant co-responsable des investissements directs, signe d'une succession qui s'organise.",
+   "secteur": "Luxe-Mode",
+   "source": "FashionNetwork",
+   "titre": "Arthur Heilbronn devient président de Mousse Partners, family office des propriétaires de Chanel",
+   "url": "https://us.fashionnetwork.com/news/Chanel-owners-family-office-elevates-scion-to-president,1892608.html",
+   "id": "2026-12-11-mousse-partners-heilbronn"
+  },
+  {
+   "ajout": 1797235461512,
+   "categorie": "nomination",
+   "date": "2026-12-11",
+   "entreprises": [
+    "TNDA Avocats"
+   ],
+   "focus": [
+    "avocats"
+   ],
+   "personnes": [
+    {
+     "nom": "Bénédicte Litzler",
+     "poste": "Associée droit social, TNDA Avocats"
+    }
+   ],
+   "piste": "TNDA muscle son pôle social par recrutement latéral : cabinet en croissance, à approcher pour des profils de collaborateurs en droit du travail.",
+   "region": "Île-de-France",
+   "resume": "Avocate en droit social depuis 1993, également active en droit pénal du travail et médiatrice, elle a intégré TNDA Avocats en qualité d'associée.",
+   "secteur": "Juridique",
+   "source": "Le Monde du Droit",
+   "titre": "Bénédicte Litzler rejoint TNDA Avocats comme associée",
+   "url": "https://www.lemondedudroit.fr/nominations/107010-benedicte-litzler-rejoint-tnda-avocats-comme-associee.html",
+   "id": "2026-12-11-litzler-tnda"
+  },
+  {
+   "ajout": 1797235461524,
+   "categorie": "acquisition",
+   "date": "2026-12-10",
+   "entreprises": [
+    "Black Forest Labs",
+    "mimic robotics"
+   ],
+   "focus": [],
+   "liens": [
+    {
+     "source": "The Robot Report",
+     "titre": "Black Forest Labs acquires mimic robotics",
+     "url": "https://www.therobotreport.com/black-forest-labs-acquires-mimic-robotics/"
+    }
+   ],
+   "personnes": [
+    {
+     "nom": "Robin Rombach",
+     "poste": "Cofondateur et CEO, Black Forest Labs"
+    }
+   ],
+   "piste": "Nouveau hub zurichois en création : recrutements probables de fonctions support (finance, juridique, RH) pour la division robotique.",
+   "region": "Suisse",
+   "resume": "Le labo d'IA allemand derrière les modèles FLUX s'offre ce spin-off de l'ETH Zurich pour un montant à neuf chiffres ; ses plus de 60 salariés forment une division robotique basée à Zurich.",
+   "secteur": "Startups",
+   "source": "Tech.eu",
+   "titre": "Black Forest Labs rachète la start-up zurichoise mimic robotics",
+   "url": "https://tech.eu/2026/12/10/black-forest-labs-buys-mimic-robotics-in-a-nine-figure-deal/",
+   "id": "2026-12-10-black-forest-labs-mimic"
+  },
+  {
+   "ajout": 1797235461515,
+   "categorie": "nomination",
+   "cotee": true,
+   "date": "2026-12-10",
+   "entreprises": [
+    "Allianz",
+    "Allianz Re"
+   ],
+   "focus": [
+    "daf"
+   ],
+   "personnes": [
+    {
+     "nom": "Holger Tewes-Kampelmann",
+     "poste": "Futur directeur financier, Allianz"
+    },
+    {
+     "nom": "Claire-Marie Coste-Lepoutre",
+     "poste": "Directrice financière, Allianz (futur périmètre assurance des entreprises et réassurance)"
+    },
+    {
+     "nom": "Christopher Townsend",
+     "poste": "Membre sortant du directoire, Allianz"
+    }
+   ],
+   "piste": "La direction générale d'Allianz Re se libère : succession à suivre, et équipes finance réorganisées autour de la Française Claire-Marie Coste-Lepoutre.",
+   "region": "International",
+   "resume": "Holger Tewes-Kampelmann, patron d'Allianz Re, deviendra CFO du groupe au 1er mai 2027 ; l'actuelle CFO Claire-Marie Coste-Lepoutre reprend les activités de Christopher Townsend, qui quitte le directoire.",
+   "secteur": "Assurance",
+   "source": "Option Finance",
+   "titre": "Allianz change de directeur financier en mai 2027",
+   "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-10-un-nouveau-directeur-financier-pour-allianz-en-mai-prochain.html",
+   "id": "2026-12-10-allianz-cfo"
+  },
+  {
+   "ajout": 1797235461513,
+   "categorie": "nomination",
+   "date": "2026-12-10",
+   "entreprises": [
+    "Magenta"
+   ],
+   "focus": [
+    "avocats"
+   ],
+   "personnes": [
+    {
+     "nom": "Morgane Silhol",
+     "poste": "Associée concurrence-distribution, Magenta"
+    }
+   ],
+   "piste": "Son poste de counsel se libère : Magenta pourrait chercher un profil senior en concurrence pour l'épauler.",
+   "region": "Île-de-France",
+   "resume": "Counsel depuis 2023 et au cabinet depuis 2014, elle accède à l'association en droit de la concurrence et de la distribution, conseil comme contentieux.",
+   "secteur": "Juridique",
+   "source": "Le Monde du Droit",
+   "titre": "Magenta promeut Morgane Silhol associée en concurrence",
+   "url": "https://www.lemondedudroit.fr/nominations/106990-magenta-promotion-de-morgane-silhol-associee.html",
+   "id": "2026-12-10-silhol-magenta"
+  },
+  {
+   "ajout": 1797235461509,
+   "categorie": "nomination",
+   "date": "2026-12-10",
+   "entreprises": [
+    "Conseil national des barreaux"
+   ],
+   "focus": [
+    "avocats"
+   ],
+   "personnes": [
+    {
+     "nom": "Hélène Fontaine",
+     "poste": "Présidente élue du Conseil national des barreaux"
+    },
+    {
+     "nom": "Julie Couturier",
+     "poste": "Présidente sortante du CNB"
+    }
+   ],
+   "piste": "Nouvelle gouvernance de la profession : l'équipe et les commissions du CNB vont être recomposées, bon moment pour cartographier les avocats influents qui l'entourent.",
+   "region": "France",
+   "resume": "L'ancienne bâtonnière de Lille a été élue par l'assemblée générale du CNB pour le mandat 2027-2029. Elle succédera à Julie Couturier le 1er janvier 2027.",
+   "secteur": "Juridique",
+   "source": "Le Monde du Droit",
+   "titre": "Hélène Fontaine élue présidente du Conseil national des barreaux",
+   "url": "https://www.lemondedudroit.fr/nominations/107004-helene-fontaine-elue-presidente-du-conseil-national-des-barreaux.html",
+   "id": "2026-12-10-fontaine-cnb"
+  },
   {
    "ajout": 1797196300000,
    "categorie": "nomination",
@@ -267,6 +576,143 @@
    "id": "2026-12-10-vinci-ohla"
   },
   {
+   "ajout": 1797235461522,
+   "categorie": "pe",
+   "date": "2026-12-09",
+   "entreprises": [
+    "UI Investissement",
+    "Saph",
+    "Bpifrance"
+   ],
+   "focus": [],
+   "personnes": [],
+   "piste": "Troisième LBO d'une PME tech : la direction financière sera mise sous pression (reporting fonds, dette) — profil DAF de PME sous LBO à proposer.",
+   "region": "France",
+   "resume": "L'intégrateur de solutions IT et télécom, environ 33 M€ de revenus, finalise la transmission engagée en 2021 avec UI Investissement et Bpifrance à son capital.",
+   "secteur": "Tech-Logiciels",
+   "source": "CFNEWS",
+   "titre": "Le groupe Saph (ex-Saphelec) signe un LBO ter avec UI Investissement",
+   "url": "https://www.cfnews.net/L-actualite/LBO/Operations/LBO-ter/Le-groupe-Saph-se-connecte-a-un-LBO-ter-764704",
+   "id": "2026-12-09-saph-lbo"
+  },
+  {
+   "ajout": 1797235461517,
+   "categorie": "juridique",
+   "date": "2026-12-09",
+   "entreprises": [
+    "Christian Dior SE",
+    "LVMH"
+   ],
+   "focus": [
+    "luxe"
+   ],
+   "liens": [
+    {
+     "source": "Option Finance",
+     "titre": "Christian Dior renouvelle son conseil avant la réorganisation d'Agache",
+     "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-10-07-christian-dior-renouvelle-son-conseil-avant-la-reorganisation-dagache.html"
+    }
+   ],
+   "personnes": [
+    {
+     "nom": "Tony Estanguet",
+     "poste": "Candidat au conseil de surveillance, Christian Dior SE"
+    },
+    {
+     "nom": "Xavier Musca",
+     "poste": "Candidat au conseil de surveillance, Christian Dior SE"
+    },
+    {
+     "nom": "Laurent Mignon",
+     "poste": "Candidat au conseil de surveillance, Christian Dior SE"
+    }
+   ],
+   "piste": "Changement de forme juridique de la holding de contrôle de LVMH : gros chantier pour les équipes juridiques et corporate du groupe, et les cabinets qui l'accompagnent.",
+   "region": "Île-de-France",
+   "resume": "La holding du groupe Arnault, qui doit se transformer en société en commandite par actions, propose huit membres au conseil de surveillance, dont Tony Estanguet, Xavier Musca et Laurent Mignon.",
+   "secteur": "Luxe-Mode",
+   "source": "Communiqué Christian Dior SE (via Trivano)",
+   "titre": "Christian Dior SE dévoile son futur conseil de surveillance avant l'AG du 30 décembre",
+   "url": "https://www.trivano.com/persbericht/781438-781438.html",
+   "id": "2026-12-09-christian-dior-conseil"
+  },
+  {
+   "ajout": 1797235461514,
+   "categorie": "nomination",
+   "cotee": false,
+   "date": "2026-12-09",
+   "entreprises": [
+    "Kerogo Finance"
+   ],
+   "focus": [
+    "daf"
+   ],
+   "personnes": [
+    {
+     "nom": "Priscilla Dubourdieu",
+     "poste": "CFO, Kerogo Finance"
+    }
+   ],
+   "piste": "Consolidateur en forte croissance par acquisitions : besoins probables en contrôle de gestion, consolidation et DJ à mesure que le groupe intègre de nouveaux cabinets.",
+   "region": "Île-de-France",
+   "resume": "Le groupe d'expertise comptable, passé de 57 à près de 100 M€ de chiffre d'affaires en un an, lui confie la structuration de sa fonction finance autour d'une plateforme commune dopée à l'IA.",
+   "secteur": "Audit-Conseil",
+   "source": "Yahoo Finance (PR Newswire)",
+   "titre": "Kerogo Finance recrute Priscilla Dubourdieu comme CFO",
+   "url": "https://fr.finance.yahoo.com/actualites/kerogo-finance-poursuit-trajectoire-croissance-073000670.html",
+   "id": "2026-12-09-kerogo-cfo"
+  },
+  {
+   "ajout": 1797235461511,
+   "categorie": "nomination",
+   "date": "2026-12-09",
+   "entreprises": [
+    "King & Spalding"
+   ],
+   "focus": [
+    "avocats"
+   ],
+   "personnes": [
+    {
+     "nom": "Agnès Bizard",
+     "poste": "Associée arbitrage international, King & Spalding"
+    }
+   ],
+   "piste": "Promotion interne en arbitrage : le bureau va devoir renforcer ses rangs de collaborateurs seniors sous sa nouvelle associée.",
+   "region": "Île-de-France",
+   "resume": "Spécialiste de l'arbitrage international (investissement, construction, énergie et mines), elle devient au 1er janvier 2027 la 19e associée du bureau parisien.",
+   "secteur": "Juridique",
+   "source": "Le Monde du Droit",
+   "titre": "King & Spalding promeut Agnès Bizard associée à Paris",
+   "url": "https://www.lemondedudroit.fr/nominations/106973-agnes-bizard-promue-associee-king-spalding-a-paris.html",
+   "id": "2026-12-09-bizard-king-spalding"
+  },
+  {
+   "ajout": 1797235461510,
+   "categorie": "nomination",
+   "date": "2026-12-09",
+   "entreprises": [
+    "Gide Loyrette Nouel"
+   ],
+   "focus": [
+    "avocats"
+   ],
+   "personnes": [
+    {
+     "nom": "Judith Rousvoal",
+     "poste": "Associée, Gide Loyrette Nouel"
+    }
+   ],
+   "piste": "Départ d'une associée finance structurée chez son précédent cabinet : son équipe de collaborateurs peut être ouverte à un mouvement.",
+   "region": "Île-de-France",
+   "resume": "Spécialiste de titrisation et de financements structurés, passée par Freshfields et Orrick, elle rejoint Gide à Paris en qualité d'associée, là où elle avait commencé sa carrière.",
+   "secteur": "Juridique",
+   "source": "Le Monde du Droit",
+   "titre": "Judith Rousvoal revient chez Gide comme associée",
+   "url": "https://www.lemondedudroit.fr/nominations/106966-judith-rousvoal-rejoint-gide.html",
+   "id": "2026-12-09-rousvoal-gide"
+  },
+  {
    "ajout": 1797196300001,
    "categorie": "nomination",
    "credit": "Moonik · CC BY-SA 3.0 · Wikimedia Commons",
@@ -466,6 +912,33 @@
    "id": "2026-12-09-accor-gouvernance"
   },
   {
+   "ajout": 1797235461518,
+   "categorie": "nomination",
+   "date": "2026-12-08",
+   "entreprises": [
+    "Galeries Lafayette",
+    "Louis Pion",
+    "Royal Quartz"
+   ],
+   "focus": [
+    "luxe"
+   ],
+   "personnes": [
+    {
+     "nom": "Natacha Raab",
+     "poste": "Directrice générale, Louis Pion et Galeries Lafayette Royal Quartz"
+    }
+   ],
+   "piste": "Nouvelle dirigeante venue de LVMH : elle va probablement constituer son comité de direction (finance, achats, retail) dans les prochains mois.",
+   "region": "Île-de-France",
+   "resume": "Forte de 27 ans d'expérience dans les maisons du groupe LVMH, elle est nommée directrice générale du pôle joaillerie-horlogerie du groupe Galeries Lafayette.",
+   "secteur": "Luxe-Mode",
+   "source": "FashionNetwork",
+   "titre": "Natacha Raab prend la tête de Louis Pion et Galeries Lafayette Royal Quartz",
+   "url": "https://fr.fashionnetwork.com/news/Natacha-raab-nommee-directrice-generale-de-louis-pion-et-galeries-lafayette-royal-quartz,1891475.html",
+   "id": "2026-12-08-raab-galeries-lafayette"
+  },
+  {
    "ajout": 1797196100003,
    "categorie": "resultats",
    "credit": "Dietmar Rabich · CC BY-SA 4.0 · Wikimedia Commons",
@@ -520,6 +993,25 @@
    "titre": "BDO France rachète le cabinet ELIDE",
    "url": "https://finyear.com/bdo-france-rachete-elide-4e-acquisition-en-6-mois-dans-lasset-management/",
    "id": "2026-12-10-bdo-elide"
+  },
+  {
+   "ajout": 1797235461520,
+   "categorie": "pe",
+   "date": "2026-12-07",
+   "entreprises": [
+    "Siparex",
+    "SLM"
+   ],
+   "focus": [],
+   "personnes": [],
+   "piste": "Premier investisseur financier : la PME va devoir structurer sa fonction finance (reporting, DAF) pour répondre aux exigences d'un fonds.",
+   "region": "Auvergne-Rhône-Alpes",
+   "resume": "Le spécialiste de la vidéoprotection, créé il y a 22 ans, ouvre pour la première fois son capital : Siparex investit 7 M€ en minoritaire via Siparex Entrepreneurs 6.",
+   "secteur": "Industrie",
+   "source": "CFNEWS",
+   "titre": "Siparex entre au capital du lyonnais SLM",
+   "url": "https://www.cfnews.net/L-actualite/LBO/Operations/OBO/Un-OBO-dans-le-champ-de-vision-de-SLM-762872",
+   "id": "2026-12-07-siparex-slm"
   },
   {
    "ajout": 1797196200001,
