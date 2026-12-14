@@ -264,6 +264,44 @@ a{color:inherit}button,input,select{font:inherit;color:inherit}
 .dosq{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin:18px 0 0;padding:14px 16px;border:1px solid var(--claret);background:var(--paper);font:500 15px var(--sans)}
 .dosq button{border:0;background:var(--claret);color:#fff;font:600 14px var(--sans);padding:9px 14px;cursor:pointer;border-radius:2px}
 
+
+/* Filtres mobiles, chips, onglets, pistes */
+.fbtn2{display:none;height:38px;border:1px solid var(--rule);background:none;color:var(--ink);font:600 14px var(--sans);padding:0 14px;border-radius:2px;cursor:pointer}
+.fbtn2 span{margin-left:6px;background:var(--claret);color:#fff;border-radius:9px;padding:1px 7px;font-size:12px}
+.fbtn2 span:empty{display:none}
+.fsel{display:contents}
+.chips{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;padding:0 0 10px}
+.chip{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--claret);color:var(--claret);background:var(--paper);font:600 13px var(--sans);padding:5px 10px;border-radius:14px;cursor:pointer}
+.chip.clr{border-color:var(--line);color:var(--ink2)}
+.tabs{display:none}
+.pil{list-style:none;margin:14px 0 0;padding:0}
+.pil li{padding:12px 0;border-bottom:1px solid var(--line)}
+.pil .pk{font:700 11px var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--ink2)}
+.pil b{display:block;font:600 16px/1.3 var(--serif);margin:3px 0}
+.pil .pp{font:italic 400 15px/1.45 var(--serif);border-left:3px solid var(--claret);padding-left:10px;margin:6px 0}
+.pil .pa{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.pil .pa button,.pil .pa a{border:1px solid var(--line);background:var(--paper);font:600 13px var(--sans);padding:6px 10px;border-radius:2px;cursor:pointer;color:var(--ink);text-decoration:none}
+.pil .pa button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.pil .empty{padding:24px 0}
+.suiv{margin:0 0 14px;border:0;background:var(--claret);color:#fff;font:600 14px var(--sans);padding:9px 14px;border-radius:2px;cursor:pointer}
+@media(max-width:760px){
+  .fbtn2{display:inline-flex;align-items:center;flex:1}
+  .fsel{display:none}
+  .fsel.open{display:flex;flex-direction:column;gap:8px;width:100%}
+  .fsel.open .sel,.fsel.open .srcb{width:100%;max-width:none;flex:none;height:44px;min-height:44px}
+  .mlb{width:auto!important;flex:1;height:38px!important}
+  .rub{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent)}
+  .rub::-webkit-scrollbar{display:none}
+  .rub button{flex:none}
+  body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
+  .tabs{display:grid;grid-template-columns:repeat(5,1fr);position:fixed;left:0;right:0;bottom:0;z-index:40;background:color-mix(in srgb,var(--bg) 96%,transparent);backdrop-filter:blur(10px);border-top:1px solid var(--line);padding:6px 4px calc(6px + env(safe-area-inset-bottom))}
+  .tabs button{position:relative;display:flex;flex-direction:column;align-items:center;gap:3px;border:0;background:none;color:var(--ink2);font:600 11px var(--sans);padding:4px 0;cursor:pointer}
+  .tabs svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+  .tabs button.on{color:var(--claret)}
+  .tabs .tb{position:absolute;top:0;right:calc(50% - 20px);background:var(--claret);color:#fff;font:700 10px var(--sans);border-radius:8px;padding:1px 5px}
+  footer{margin-bottom:0}
+}
+
 /* Pied */
 footer{background:var(--ink);color:color-mix(in srgb,var(--bg) 80%,transparent);margin-top:56px}
 footer .wrap{padding-block:34px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;font:400 14px/1.6 var(--sans)}
@@ -285,12 +323,16 @@ footer a{color:var(--bg)}
   <div class="rub" id="rub" role="group" aria-label="Rubriques"></div>
   <div class="filt">
     <input class="q" id="q" type="search" placeholder="Entreprise, dirigeant, cabinet…" aria-label="Rechercher">
+    <button class="fbtn2" type="button" id="fOpen" aria-expanded="false">Filtres<span id="fCnt"></span></button>
+    <div class="fsel" id="fsel">
     <select class="sel" id="fs" aria-label="Filtrer par secteur"><option value="">Tous secteurs</option></select>
     <select class="sel" id="fr" aria-label="Filtrer par région"><option value="">Toutes régions</option></select>
     <select class="sel" id="fj" aria-label="Filtrer par journal"><option value="">Tous les journaux</option></select>
     <button class="srcb" type="button" id="srcOpen">Nos sources</button>
+    </div>
     <button class="mlb" type="button" id="mlOpen">＋ Ma liste perso</button>
   </div>
+  <div class="chips" id="chips" hidden></div>
 </div></nav>
 
 <main>
@@ -337,6 +379,19 @@ footer a{color:var(--bg)}
 <div class="fiche" id="srcP" hidden><div class="fiche-bg" data-sclose></div><aside class="fiche-p" role="dialog" aria-modal="true" aria-labelledby="srcT"><button class="fiche-x" type="button" data-sclose aria-label="Fermer">×</button>
 <div class="fh"><span class="kick">Lus à chaque édition</span><h2 id="srcT">Nos sources</h2></div>
 <p class="fsum" id="srcSum">Les journaux consultés matin et soir, classés par thème. Touche un journal pour voir ses alertes.</p><div id="srcL"></div></aside></div>
+
+<nav class="tabs" aria-label="Navigation">
+<button type="button" data-t="une"><svg viewBox="0 0 24 24"><path d="M4 5h13v14H6a2 2 0 0 1-2-2zM17 9h3v8a2 2 0 0 1-2 2M7 9h7M7 13h7M7 16h4"/></svg>À la une</button>
+<button type="button" data-t="radar"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><path d="M12 12l6-6"/></svg>Radar</button>
+<button type="button" data-t="chercher"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>Chercher</button>
+<button type="button" data-t="pistes"><svg viewBox="0 0 24 24"><path d="M9 11l3 3 8-8M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/></svg>Pistes<span class="tb" id="pBadge" hidden></span></button>
+<button type="button" data-t="liste"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>Ma liste</button>
+</nav>
+<div class="fiche" id="pi" hidden><div class="fiche-bg" data-pclose></div><aside class="fiche-p" role="dialog" aria-modal="true" aria-labelledby="piT"><button class="fiche-x" type="button" data-pclose aria-label="Fermer">×</button>
+<div class="fh"><span class="kick">Ton suivi</span><h2 id="piT">Pistes de recrutement</h2></div>
+<p class="fsum">Toutes les pistes repérées dans les alertes : postes qui se libèrent, personnes à approcher. Marque-les pour t'organiser (enregistré sur ce téléphone).</p>
+<div class="seg" id="piTab"><button type="button" data-p="todo" aria-pressed="true">À traiter</button><button type="button" data-p="go" aria-pressed="false">À creuser</button><button type="button" data-p="done" aria-pressed="false">Traitées</button></div>
+<ul class="pil" id="piL"></ul></aside></div>
 
 <footer><div class="wrap">
   <div><h2>Qui Bouge</h2><p>Résumés courts rédigés à partir de la presse en ligne. Chaque article appartient à son journal : les liens mènent aux sources. Deux éditions par jour, vers 8h45 et 18h45.</p></div>
@@ -479,7 +534,7 @@ function fiche(key){
   const chipsP=[...ppl2.keys()].map(n=>`<button class="tag" type="button" data-f="p-${esc(slug(n))}">${esc(n)}</button>`).join("");
   const sects=[...new Set(list.map(i=>i.secteur).filter(Boolean))],regs=[...new Set(list.map(i=>i.region).filter(Boolean))];
   const fmt=d=>fmtDay(d,{day:"numeric",month:"long",year:"numeric"});
-  $("fB").innerHTML=`<div class="fh"><span class="kick">${isP?"Dirigeant":"Entreprise"}</span><h2 id="fT">${esc(name)}</h2></div>
+  $("fB").innerHTML=`<div class="fh"><span class="kick">${isP?"Dirigeant":"Entreprise"}</span><h2 id="fT">${esc(name)}</h2></div><button type="button" class="suiv" data-suiv="${esc(name)}" data-st="${isP?"contact":"cible"}">＋ Suivre ${isP?"cette personne":"cette société"}</button>
   <p class="fsum">${list.length} alerte${list.length>1?"s":""}${dates.length>1?` · du ${esc(fmt(dates[0]))} au ${esc(fmt(dates[dates.length-1]))}`:` · ${esc(fmt(dates[0]))}`}${sects.length?` · ${esc(sects.join(", "))}`:""}${regs.length?` · ${esc(regs.join(", "))}`:""}</p>
   <div class="pills">${Object.entries(cc).map(([c,n])=>`<span class="pill" style="${catVars(c)}">${ico(c)}${esc(LAB[c]||c)} · ${n}</span>`).join("")}</div>
   ${isP&&postes.length?`<div class="fsec"><h3>Postes mentionnés</h3><ul class="postes">${postes.sort((a,b)=>b[0].localeCompare(a[0])).map(([d,p,e])=>`<li>${esc(p)}${e?` <small>· ${esc(e)}</small>`:""} <small>· ${esc(fmt(d))}</small></li>`).join("")}</ul></div>`:""}
@@ -504,7 +559,7 @@ $("fj").addEventListener("change",e=>{jrn=e.target.value;e.target.classList.togg
 $("grp").addEventListener("click",e=>{const b=e.target.closest("[data-g]");if(!b)return;grp=b.dataset.g;ls.set("b_grp2",grp);$("grp").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));feed()});
 addEventListener("hashchange",fromHash);
 addEventListener("keydown",e=>{if(e.key==="Escape")closeF()});
-document.addEventListener("click",e=>{const dz=e.target.closest("[data-dos]");if(dz){mlOpen(dz.dataset.dos,"dossier");return}const s=e.target.closest(".star");if(s){const id=s.dataset.s;stars.has(id)?stars.delete(id):stars.add(id);ls.set("b_stars",[...stars]);document.querySelectorAll(`.star[data-s="${CSS.escape(id)}"]`).forEach(b=>{b.setAttribute("aria-pressed",stars.has(id));b.textContent=stars.has(id)?"★":"☆"});nav();return}
+document.addEventListener("click",e=>{const sv=e.target.closest("[data-suiv]");if(sv){closeF();mlOpen(sv.dataset.suiv,"ajout");$("mlType").value=sv.dataset.st;mlPrev();return}const dz=e.target.closest("[data-dos]");if(dz){mlOpen(dz.dataset.dos,"dossier");return}const s=e.target.closest(".star");if(s){const id=s.dataset.s;stars.has(id)?stars.delete(id):stars.add(id);ls.set("b_stars",[...stars]);document.querySelectorAll(`.star[data-s="${CSS.escape(id)}"]`).forEach(b=>{b.setAttribute("aria-pressed",stars.has(id));b.textContent=stars.has(id)?"★":"☆"});nav();return}
   const fx=e.target.closest("[data-f]");if(fx){e.preventDefault();fiche(fx.dataset.f);return}
   if(e.target.closest("[data-close]")){closeF();return}
   const g=e.target.closest("[data-go]");if(g){if(cat!=="all"||foc||sect||reg||q){cat="all";foc="";sect="";reg="";jrn="";q="";$("q").value="";selects();radar();nav();feed()}const t=document.getElementById("a-"+g.dataset.go);if(t){t.classList.add("in");t.scrollIntoView({behavior:"smooth",block:"center"})}}});
@@ -533,6 +588,35 @@ $("srcOpen").addEventListener("click",srcOpen);$("srcF").addEventListener("click
 $("srcP").addEventListener("click",e=>{if(e.target.closest("[data-sclose]")){srcClose();return}const b=e.target.closest("[data-j]");if(b){jrn=b.dataset.j;cat="all";nav();selects();feed();srcClose();document.querySelector(".sec").scrollIntoView({behavior:"smooth"})}});
 addEventListener("keydown",e=>{if(e.key==="Escape")srcClose()});
 if(location.hash==="#sources")setTimeout(srcOpen,300);
+
+/* ---- Filtres mobiles + chips ---- */
+const chips=()=>{const a=[];if(sect)a.push(["sect",sect]);if(reg)a.push(["reg",reg==="__fr"?"France entière":reg]);if(jrn)a.push(["jrn",jrn]);
+  $("fCnt").textContent=a.length||"";const c=$("chips");c.hidden=!a.length&&!(cat!=="all");
+  c.innerHTML=a.map(([k,v])=>`<button type="button" class="chip" data-ch="${k}">${esc(v)} ×</button>`).join("")+((a.length||cat!=="all")?`<button type="button" class="chip clr" data-ch="all">Tout effacer</button>`:"")};
+$("fOpen").addEventListener("click",()=>{const o=$("fsel").classList.toggle("open");$("fOpen").setAttribute("aria-expanded",o)});
+$("chips").addEventListener("click",e=>{const b=e.target.closest("[data-ch]");if(!b)return;const k=b.dataset.ch;if(k==="sect"||k==="all")sect="";if(k==="reg"||k==="all")reg="";if(k==="jrn"||k==="all")jrn="";if(k==="all"){cat="all";q="";$("q").value="";foc="";radar()}selects();nav();feed()});
+const _feed=feed;feed=function(){_feed();chips();pBadge()};
+/* ---- Pistes ---- */
+let pst=ls.get("b_pistes",{}),pTab="todo";
+const pState=id=>pst[id]||"todo";
+const pBadge=()=>{const n=items.filter(i=>i.piste&&pState(i.id)==="todo").length;const b=$("pBadge");b.textContent=n>99?"99+":n;b.hidden=!n};
+const pRender=()=>{const l=items.filter(i=>i.piste&&pState(i.id)===pTab);
+  $("piTab").querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.p===pTab));
+  $("piL").innerHTML=l.length?l.map(i=>`<li><span class="pk">${esc(LAB[i.categorie]||"")} · ${esc(fmtDay(i.date))}</span><b>${esc(i.titre)}</b><div class="pp">${esc(i.piste)}</div><div class="pa">${pTab!=="go"?`<button type="button" data-ps="go" data-id="${esc(i.id)}">À creuser</button>`:""}${pTab!=="done"?`<button type="button" data-ps="done" data-id="${esc(i.id)}">Traitée ✓</button>`:""}${pTab!=="todo"?`<button type="button" data-ps="todo" data-id="${esc(i.id)}">Remettre à traiter</button>`:""}${okUrl(i.url)?`<a href="${esc(i.url)}" target="_blank" rel="noopener">Article ↗</a>`:""}</div></li>`).join(""):`<li class="empty">${pTab==="todo"?"Toutes les pistes sont traitées 👌":"Rien ici pour l'instant."}</li>`};
+const pOpen=()=>{pRender();$("pi").hidden=false;document.body.style.overflow="hidden"};
+const pClose=()=>{$("pi").hidden=true;document.body.style.overflow=""};
+$("pi").addEventListener("click",e=>{if(e.target.closest("[data-pclose]")){pClose();return}const t=e.target.closest("[data-p]");if(t){pTab=t.dataset.p;pRender();return}const b=e.target.closest("[data-ps]");if(b){pst[b.dataset.id]=b.dataset.ps;if(b.dataset.ps==="todo")delete pst[b.dataset.id];ls.set("b_pistes",pst);pRender();pBadge()}});
+addEventListener("keydown",e=>{if(e.key==="Escape")pClose()});
+/* ---- Barre d'onglets ---- */
+const smooth=()=>matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth";
+document.querySelector(".tabs").addEventListener("click",e=>{const b=e.target.closest("[data-t]");if(!b)return;const t=b.dataset.t;
+  document.querySelectorAll(".tabs button").forEach(x=>x.classList.toggle("on",x===b&&t!=="pistes"&&t!=="liste"));
+  if(t==="une"){cat="all";foc="";nav();radar();feed();scrollTo({top:0,behavior:smooth()})}
+  else if(t==="radar"){document.querySelector(".radar").scrollIntoView({behavior:smooth()})}
+  else if(t==="chercher"){document.querySelector(".nav").scrollIntoView({behavior:smooth()});setTimeout(()=>$("q").focus(),350)}
+  else if(t==="pistes")pOpen();
+  else if(t==="liste")mlOpen()});
+if(location.hash==="#pistes")setTimeout(pOpen,300);
 observe();
 const GC="quibouge";if(GC&&/github\.io$/.test(location.hostname)){const t=document.createElement("script");t.async=true;t.dataset.goatcounter="https://"+GC+".goatcounter.com/count";t.src="https://gc.zgo.at/count.js";document.body.appendChild(t)}
 
