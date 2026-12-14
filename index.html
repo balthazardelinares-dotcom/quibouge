@@ -134,6 +134,9 @@ a{color:inherit}button,input,select{font:inherit;color:inherit}
 @media(max-width:700px){.fbtn{grid-template-columns:1fr}.fb+.fb{border-left:0;padding-left:0;border-top:1px solid var(--line)}.fb:nth-child(-n+2){border-bottom:0}.rl{grid-template-columns:1fr}}
 
 /* Chiffres (bandeau type marchés) */
+.ratt{grid-column:1/-1;display:block;width:100%;text-align:left;margin:0 0 12px;padding:12px 14px;border:1px solid var(--claret);background:var(--paper);color:var(--ink);font:500 14.5px/1.35 var(--sans);border-radius:2px;cursor:pointer}
+.ratt b{font-weight:700}.ratt em{font-style:normal;font-weight:700;color:var(--claret);margin-left:4px}
+.ratt[aria-pressed=true]{background:var(--claret);color:#fff}.ratt[aria-pressed=true] em{color:#fff}
 .stats{border-bottom:1px solid var(--line)}
 .stats .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
 .stat{padding:18px 18px 18px 0}
@@ -494,9 +497,9 @@ function card(i){const f=fset(i).length;return `<article class="card rise${f?" i
 ${i.piste?`<div class="piste"><b>Piste</b>${esc(i.piste)}</div>`:""}${tags(i)}${more(i)}
 <div class="foot">${srcLink(i)}${starBtn(i)}</div></div></article>`}
 
-function filtered(){const s=q.trim().toLowerCase();let l=items.filter(i=>cat==="all"||(cat==="suivi"?stars.has(i.id):cat==="g-new"?isNewI(i):GRP[cat]?GRP[cat].c.includes(i.categorie):i.categorie===cat));if(s)l=l.filter(i=>[i.titre,i.resume,i.piste,(i.entreprises||[]).join(" "),(i.personnes||[]).map(pTxt).join(" "),i.secteur].join(" ").toLowerCase().includes(s));if(foc)l=l.filter(i=>fset(i).includes(foc));if(sect)l=l.filter(i=>i.secteur===sect);if(reg)l=l.filter(i=>inReg(i,reg));if(jrn)l=l.filter(i=>srcName(i)===jrn);return l}
+function filtered(){const s=q.trim().toLowerCase();let l=items.filter(i=>cat==="all"||(cat==="suivi"?stars.has(i.id):cat==="g-new"?isNewI(i):cat==="g-ratt"?!!i.rattrapage:GRP[cat]?GRP[cat].c.includes(i.categorie):i.categorie===cat));if(s)l=l.filter(i=>[i.titre,i.resume,i.piste,(i.entreprises||[]).join(" "),(i.personnes||[]).map(pTxt).join(" "),i.secteur].join(" ").toLowerCase().includes(s));if(foc)l=l.filter(i=>fset(i).includes(foc));if(sect)l=l.filter(i=>i.secteur===sect);if(reg)l=l.filter(i=>inReg(i,reg));if(jrn)l=l.filter(i=>srcName(i)===jrn);return l}
 const NOFR=["Suisse","International"];
-const GRP={"g-new":{l:"Les nouvelles",f:null},"g-mouv":{l:"Mouvements de dirigeants et d'associés",c:["nomination","depart","juridique"]},"g-deals":{l:"Deals : rachats, fusions, fonds, levées",c:["acquisition","fusion","pe","levee"]},"g-sig":{l:"Signaux emploi et résultats",c:["restructuration","recrutement","lancement","resultats"]}};
+const GRP={"g-new":{l:"Les nouvelles",f:null},"g-mouv":{l:"Mouvements de dirigeants et d'associés",c:["nomination","depart","juridique"]},"g-deals":{l:"Deals : rachats, fusions, fonds, levées",c:["acquisition","fusion","pe","levee"]},"g-sig":{l:"Signaux emploi et résultats",c:["restructuration","recrutement","lancement","resultats"]},"g-ratt":{l:"Rattrapage : l'essentiel des 3 derniers mois",c:[]}};
 const isNewI=i=>lastSeen?isNew(i):(items[0]&&i.date===items[0].date);
 const FOC={dj:{l:"Direction juridique",s:"DJ nommés, recherchés, équipes",i:'<path d="M12 3v18M7 21h10M5 7h14M5 7l-3 6a3 3 0 0 0 6 0zM19 7l-3 6a3 3 0 0 0 6 0z"/>'},avocats:{l:"Cabinets d'avocats",s:"Associés, équipes, cessions, recrutements",i:'<path d="M4 21V9l8-5 8 5v12M9 21v-6h6v6M8 11h.01M12 11h.01M16 11h.01"/>'},daf:{l:"Directeurs financiers",s:"DAF / CFO, cotées et non cotées",i:'<path d="M3 3v18h18M7 15l4-4 3 3 6-6M16 8h4v4"/>'},luxe:{l:"Luxe & horlogerie",s:"Groupes, maisons, mode, montres, retail",i:'<path d="M6 3h12l4 6-10 12L2 9zM2 9h20M12 21 8 9l4-6 4 6"/>'}};
 let foc="";
@@ -546,7 +549,7 @@ function stats(){const n=c=>items.filter(i=>i.categorie===c).length;const nv=las
   const S=[[nv,lastSeen?"nouvelles depuis ta dernière visite":"sur la dernière journée"],[n("nomination")+n("depart")+n("juridique"),"mouvements de dirigeants et d'associés"],[n("acquisition")+n("fusion")+n("pe")+n("levee"),"deals : rachats, fusions, fonds, levées"],[n("restructuration")+n("recrutement")+n("lancement")+n("resultats"),"signaux emploi et résultats"]];
   const K=["g-new","g-mouv","g-deals","g-sig"];
   $("stats").innerHTML=S.map(([v,l],k)=>`<button type="button" class="stat" data-g2="${K[k]}" aria-pressed="${cat===K[k]}"><b data-v="${v}">0</b><span>${l}</span><em>Voir →</em></button>`).join("");
-  $("stats").querySelectorAll("b").forEach(b=>count(b,+b.dataset.v));}
+  $("stats").querySelectorAll("b").forEach(b=>count(b,+b.dataset.v));const nr=items.filter(i=>i.rattrapage).length;if(nr)$("stats").insertAdjacentHTML("beforeend",`<button type="button" class="ratt" data-g2="g-ratt" aria-pressed="${cat==="g-ratt"}">📚 <b>Rattrapage des 3 derniers mois</b> · ${nr} alertes <em>Voir →</em></button>`);}
 function ticker(){const l=items.slice(0,12);if(!l.length)return;const h=l.map(i=>`<li><b>${esc(LAB[i.categorie]||"")}</b>${esc(i.titre)}</li>`).join("");$("tick").innerHTML=h+h}
 function feed(){const l=filtered();$("secT").textContent=(foc?"Radar · "+FOC[foc].l+" · ":"")+(cat==="all"?"Toutes les alertes":GRP[cat]?GRP[cat].l:(CATS.find(c=>c[0]===cat)||[,""])[1]);
   const dq=q.trim();const dos=dq.length>2?`<div class="dosq"><span>Besoin de tout savoir sur <b>${esc(dq)}</b> sur les 2-3 derniers mois ?</span><button type="button" data-dos="${esc(dq)}">Demander un dossier</button></div>`:"";
