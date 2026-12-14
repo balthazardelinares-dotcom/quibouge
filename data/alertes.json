@@ -1,6 +1,390 @@
 {
- "maj": "2026-12-14T11:07:39Z",
  "alertes": [
+  {
+   "ajout": 1797271300012,
+   "categorie": "acquisition",
+   "date": "2026-12-14",
+   "entreprises": [
+    "AstraZeneca",
+    "Rhythm Pharmaceuticals"
+   ],
+   "focus": "",
+   "id": "2026-12-14-astrazeneca-rhythm",
+   "liens": [
+    {
+     "source": "Boursorama",
+     "titre": "Rhythm Pharma en hausse",
+     "url": "https://www.boursorama.com/bourse/actualites/rhythm-pharma-en-hausse-apres-des-informations-sur-un-rachat-imminent-par-astrazeneca-pour-pres-de-10-milliards-de-dollars-b54037260088bf88f1920893f7c100fa"
+    }
+   ],
+   "personnes": [],
+   "piste": "Mégadeal pharma : mobilisation des équipes M&A et intégration côté acheteur.",
+   "region": "International",
+   "resume": "Selon le Financial Times, AstraZeneca négocie une offre légèrement supérieure à 10 Md$ pour le spécialiste de l'obésité, financement déjà en place. Un accord pourrait être annoncé dès la semaine prochaine.",
+   "secteur": "Santé-Pharma",
+   "source": "Boursorama",
+   "titre": "AstraZeneca proche de racheter Rhythm Pharmaceuticals pour 10 Md$",
+   "url": "https://www.boursorama.com/bourse/actualites/rhythm-pharma-en-hausse-apres-des-informations-sur-un-rachat-imminent-par-astrazeneca-pour-pres-de-10-milliards-de-dollars-b54037260088bf88f1920893f7c100fa"
+  },
+  {
+   "ajout": 1797271300011,
+   "categorie": "nomination",
+   "date": "2026-12-14",
+   "entreprises": [
+    "Ericsson"
+   ],
+   "focus": "",
+   "id": "2026-12-14-ericsson-cryan",
+   "liens": [
+    {
+     "source": "Boursorama",
+     "titre": "Ericsson nomme Sean Cryan",
+     "url": "https://www.boursorama.com/bourse/actualites/ericsson-nomme-sean-cryan-responsable-de-la-region-emea-1e24d63d3cd870dde4786f72aab813b9"
+    }
+   ],
+   "personnes": [
+    {
+     "nom": "Sean Cryan",
+     "poste": "Responsable EMEA d'Ericsson"
+    },
+    {
+     "nom": "Patrick Johansson",
+     "poste": "Responsable Asie-Pacifique d'Ericsson"
+    }
+   ],
+   "piste": "Nouveau patron EMEA : revue probable des équipes pays, dont la France.",
+   "region": "International",
+   "resume": "Sean Cryan, aujourd'hui patron des clients pour le nord de l'Amérique latine et les Caraïbes, prend la région EMEA et entre au comité exécutif au 1er janvier 2027. Patrick Johansson part diriger l'Asie-Pacifique.",
+   "secteur": "Médias-Télécoms",
+   "source": "Boursorama",
+   "titre": "Ericsson confie l'Europe-Afrique-Moyen-Orient à Sean Cryan",
+   "url": "https://www.boursorama.com/bourse/actualites/ericsson-nomme-sean-cryan-responsable-de-la-region-emea-1e24d63d3cd870dde4786f72aab813b9"
+  },
+  {
+   "ajout": 1797271300010,
+   "categorie": "depart",
+   "date": "2026-12-14",
+   "entreprises": [
+    "Ferrari"
+   ],
+   "focus": "",
+   "id": "2026-12-14-ferrari-vasseur",
+   "liens": [
+    {
+     "source": "Boursorama",
+     "titre": "Fred Vasseur démissionne",
+     "url": "https://www.boursorama.com/bourse/actualites/sport-automobile-fred-vasseur-directeur-d-ecurie-chez-ferrari-demissionne-4bf011c4d6db712044e48c73ca4ff47f"
+    }
+   ],
+   "personnes": [
+    {
+     "nom": "Fred Vasseur",
+     "poste": "Ex-directeur de l'écurie Ferrari"
+    },
+    {
+     "nom": "Benedetto Vigna",
+     "poste": "Directeur général de Ferrari"
+    }
+   ],
+   "piste": "Recherche d'un team principal en cours : mouvements en cascade possibles dans les écuries.",
+   "region": "International",
+   "resume": "Le Français démissionne de son poste de directeur d'écurie et directeur général de la Scuderia, arrivé en 2023. Benedetto Vigna, DG de Ferrari, assure l'intérim ; un successeur doit être nommé avant la saison 2027.",
+   "secteur": "Industrie",
+   "source": "Boursorama",
+   "titre": "Fred Vasseur quitte la direction de l'écurie Ferrari",
+   "url": "https://www.boursorama.com/bourse/actualites/sport-automobile-fred-vasseur-directeur-d-ecurie-chez-ferrari-demissionne-4bf011c4d6db712044e48c73ca4ff47f"
+  },
+  {
+   "ajout": 1797271300009,
+   "categorie": "acquisition",
+   "date": "2026-12-14",
+   "entreprises": [
+    "Eiffage",
+    "Eiffage Energies Systèmes",
+    "Suris"
+   ],
+   "focus": "",
+   "id": "2026-12-14-eiffage-suris",
+   "liens": [
+    {
+     "source": "Boursorama",
+     "titre": "Eiffage a acquis Suris",
+     "url": "https://www.boursorama.com/bourse/actualites/eiffage-a-acquis-la-societe-espagnole-suris-c18f9ad57c918831cbea5eccf3ad9252"
+    },
+    {
+     "source": "Communiqué Eiffage",
+     "titre": "Eiffage renforce sa présence en Espagne",
+     "url": "https://app.eiffage.com/fr/content/eiffage-renforce-sa-presence-en-espagne-avec-lacquisition-de-la-societe-suris"
+    }
+   ],
+   "personnes": [],
+   "piste": "Intégration d'une ETI espagnole : besoin probable d'un DAF ou contrôleur de gestion pour l'Espagne.",
+   "region": "International",
+   "resume": "Via Eiffage Energies Systèmes, le groupe prend 100 % de Suris, spécialiste centenaire des installations électriques, climatiques et de la maintenance (85,8 M€ de chiffre d'affaires, plus de 300 salariés). L'opération, soumise à Bruxelles, vise la Catalogne, la rénovation énergétique et les data centers.",
+   "secteur": "BTP-Immobilier",
+   "source": "Option Finance",
+   "titre": "Eiffage rachète le barcelonais Suris",
+   "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-14-eiffage-se-renforce-en-espagne-avec-une-acquisition.html"
+  },
+  {
+   "ajout": 1797271300008,
+   "categorie": "levee",
+   "cotee": true,
+   "date": "2026-12-14",
+   "entreprises": [
+    "Vicat"
+   ],
+   "focus": "daf",
+   "id": "2026-12-14-vicat-schuldschein",
+   "liens": [
+    {
+     "source": "Option Finance",
+     "titre": "Vicat lève 350 M€",
+     "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-14-vicat-leve-350-millions-deuros-dans-le-cadre-dun-placement-prive-schuldschein.html"
+    }
+   ],
+   "personnes": [],
+   "piste": "Direction financière active sur la diversification des financements : profils trésorerie et financements structurés recherchés.",
+   "region": "Auvergne-Rhône-Alpes",
+   "resume": "Le cimentier boucle un placement privé de droit allemand de 350 M€ alors qu'il en visait 100 M€. Deux tranches : 285 M€ indexés sur l'Euribor et 60 MCHF sur le Saron, à trois et cinq ans.",
+   "secteur": "Industrie",
+   "source": "Option Finance",
+   "titre": "Vicat lève 350 M€ en Schuldschein, quatre fois sursouscrit",
+   "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-14-vicat-leve-350-millions-deuros-dans-le-cadre-dun-placement-prive-schuldschein.html"
+  },
+  {
+   "ajout": 1797271300007,
+   "categorie": "juridique",
+   "date": "2026-12-14",
+   "entreprises": [
+    "Poxel",
+    "Merck KGaA"
+   ],
+   "focus": "",
+   "id": "2026-12-14-poxel-pnf",
+   "liens": [
+    {
+     "source": "Option Finance",
+     "titre": "Poxel dans le viseur du PNF",
+     "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-14-poxel-dans-le-viseur-du-parquet-national-financier.html"
+    }
+   ],
+   "personnes": [],
+   "piste": "Contentieux boursier : besoin probable de conseils en pénal des affaires et en droit boursier.",
+   "region": "Auvergne-Rhône-Alpes",
+   "resume": "Un collectif de 32 actionnaires a porté plainte contre X pour manipulation de cours et informations trompeuses ; le Parquet national financier confirme l'avoir reçue et l'analyse. Le collectif a aussi saisi l'AMF et Merck KGaA. La biotech lyonnaise est sous plan de continuation validé par le tribunal de commerce de Lyon.",
+   "secteur": "Santé-Pharma",
+   "source": "Option Finance",
+   "titre": "Poxel visé par une plainte reçue par le PNF",
+   "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-14-poxel-dans-le-viseur-du-parquet-national-financier.html"
+  },
+  {
+   "ajout": 1797271300006,
+   "categorie": "nomination",
+   "cotee": true,
+   "date": "2026-12-14",
+   "entreprises": [
+    "Johnson & Johnson",
+    "DePuy Synthes"
+   ],
+   "focus": "daf",
+   "id": "2026-12-14-jj-wolk",
+   "liens": [
+    {
+     "source": "Boursorama",
+     "titre": "Le directeur des technologies médicales de J&J prend sa retraite",
+     "url": "https://www.boursorama.com/bourse/actualites/le-directeur-de-la-division-des-technologies-medicales-de-j-j-prend-sa-retraite-le-directeur-financier-joe-wolk-endosse-egalement-le-poste-de-vice-president-8e76526ccd32ec52c564d9346650873c"
+    }
+   ],
+   "personnes": [
+    {
+     "age": 59,
+     "nom": "Joe Wolk",
+     "poste": "Directeur financier et vice-président de J&J"
+    },
+    {
+     "age": 64,
+     "nom": "Joaquin Duato",
+     "poste": "Directeur général de J&J"
+    },
+    {
+     "age": 56,
+     "nom": "Tim Schmid",
+     "poste": "Ex-patron des technologies médicales"
+    }
+   ],
+   "piste": "Scission de DePuy Synthes d'ici mi-2027 : la nouvelle entité devra se doter d'une direction financière et juridique complète.",
+   "region": "International",
+   "resume": "Johnson & Johnson élargit le rôle de son directeur financier Joe Wolk (59 ans), nommé vice-président du comité exécutif au 4 janvier. Le DG Joaquin Duato (64 ans) reprend lui-même les technologies médicales après le départ en retraite de Tim Schmid (56 ans), en pleine préparation de la scission de DePuy Synthes.",
+   "secteur": "Santé-Pharma",
+   "source": "Boursorama",
+   "titre": "J&J : le CFO Joe Wolk devient vice-président, Tim Schmid part",
+   "url": "https://www.boursorama.com/bourse/actualites/j-j-nomme-son-directeur-financier-joe-wolk-au-poste-de-vice-president-le-directeur-de-la-division-des-technologies-medicales-prend-sa-retraite-8e76526ccd32ec52c564d9346650873c"
+  },
+  {
+   "ajout": 1797271300005,
+   "categorie": "nomination",
+   "cotee": true,
+   "date": "2026-12-14",
+   "entreprises": [
+    "Aegon",
+    "Brighthouse Financial"
+   ],
+   "focus": "daf",
+   "id": "2026-12-14-aegon-cfo",
+   "liens": [
+    {
+     "source": "Boursorama",
+     "titre": "Aegon nomme Edward Spehar",
+     "url": "https://www.boursorama.com/bourse/actualites/aegon-nomme-edward-spehar-au-poste-de-directeur-financier-4ac8262b97ca3d78a23df51a256414a4"
+    }
+   ],
+   "personnes": [
+    {
+     "nom": "Edward Spehar",
+     "poste": "Directeur financier d'Aegon (mars 2027)"
+    },
+    {
+     "nom": "Duncan Russell",
+     "poste": "Directeur financier sortant"
+    }
+   ],
+   "piste": "Départ de Duncan Russell et siège vers New York : réorganisation de la fonction finance européenne à suivre.",
+   "region": "International",
+   "resume": "L'assureur néerlandais nomme Edward Spehar, CFO de Brighthouse Financial et ancien de MetLife, directeur financier et membre du comité exécutif à partir de mars 2027. Il remplace Duncan Russell, qui quitte le groupe en avril, alors qu'Aegon transfère son siège statutaire aux États-Unis.",
+   "secteur": "Assurance",
+   "source": "Option Finance",
+   "titre": "Aegon recrute Edward Spehar comme directeur financier",
+   "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-14-aegon-nomme-edward-spehar-au-poste-de-directeur-financier.html"
+  },
+  {
+   "ajout": 1797271300004,
+   "categorie": "nomination",
+   "date": "2026-12-14",
+   "entreprises": [
+    "Wenger Plattner"
+   ],
+   "focus": "avocats",
+   "id": "2026-12-14-wenger-plattner-herzfeld",
+   "liens": [
+    {
+     "source": "Finews",
+     "titre": "Neuer Partner bei Wenger Plattner",
+     "url": "https://www.finews.ch/news/finanzplatz/74994-neuer-partner-wenger-plattner-adam-herzfeld"
+    }
+   ],
+   "personnes": [
+    {
+     "nom": "Adam Herzfeld",
+     "poste": "Associé, Wenger Plattner"
+    }
+   ],
+   "piste": "Promotion interne en private clients : l'équipe peut chercher des collaborateurs seniors pour l'épauler.",
+   "region": "Suisse",
+   "resume": "Le cabinet zurichois promeut Adam Herzfeld associé à partir de 2027. Arrivé en 2019, il dirige l'Israel Desk et renforce les équipes Private Clients et contentieux-arbitrage (successions internationales, art, fondations). Il est inscrit aux barreaux suisse et israélien.",
+   "secteur": "Juridique",
+   "source": "Finews",
+   "titre": "Adam Herzfeld devient associé de Wenger Plattner",
+   "url": "https://www.finews.ch/news/finanzplatz/74994-neuer-partner-wenger-plattner-adam-herzfeld"
+  },
+  {
+   "ajout": 1797271300003,
+   "categorie": "juridique",
+   "date": "2026-12-14",
+   "entreprises": [
+    "Kering",
+    "Gucci"
+   ],
+   "focus": "luxe",
+   "id": "2026-12-14-kering-gucci-fisc",
+   "liens": [
+    {
+     "source": "Modern Diplomacy",
+     "titre": "Kering's Gucci revival plan struggles under de Meo",
+     "url": "https://moderndiplomacy.eu/2026/12/12/kerings-gucci-revival-plan-struggles-to-gain-momentum-under-de-meo"
+    },
+    {
+     "source": "WWD",
+     "titre": "Luca de Meo reflects on 2026",
+     "url": "https://wwd.com/business-news/business-features/luca-de-meo-interview-kering-2026-1239472962/"
+    }
+   ],
+   "personnes": [],
+   "piste": "Dossier fiscal et contentieux : sujet pour les équipes juridiques et fiscales du groupe ; départs à surveiller chez Gucci.",
+   "region": "International",
+   "resume": "Selon La Conceria, qui reprend Glitz, Gucci aurait mis de côté 76 M€ pour solder un contrôle du fisc italien, après les 1,25 Md€ versés par Kering en 2019. L'article évoque aussi le départ d'un manager et d'un designer, non nommés dans la partie accessible.",
+   "secteur": "Luxe-Mode",
+   "source": "La Conceria",
+   "titre": "Gucci provisionnerait 76 M€ pour un contrôle fiscal en Toscane",
+   "url": "https://laconceria.it/en/luxury/sudden-resignations-and-disputes-kering-is-back-in-the-headlines"
+  },
+  {
+   "ajout": 1797271300002,
+   "categorie": "resultats",
+   "date": "2026-12-14",
+   "entreprises": [
+    "Barclays",
+    "LVMH",
+    "Hermès"
+   ],
+   "focus": "luxe",
+   "id": "2026-12-14-barclays-luxe-lvmh",
+   "liens": [
+    {
+     "source": "Boursorama",
+     "titre": "L'année noire se poursuit pour LVMH",
+     "url": "https://www.boursorama.com/bourse/actualites/l-annee-noire-se-poursuit-pour-lvmh-barclays-abaisse-son-conseil-7676c29d9bea1adaaecfc019112b3245"
+    },
+    {
+     "source": "WWD",
+     "titre": "Fine jewelry sparkled while fashion remained stuck in 2026",
+     "url": "https://wwd.com/business-news/business-features/fine-jewelry-sparkled-2026-fashion-stuck-luxury-slow-lane-1239486918/"
+    }
+   ],
+   "personnes": [],
+   "piste": "Pression sur les marges : plans d'économies et revues d'organisation probables dans les maisons, côté finance et contrôle de gestion.",
+   "region": "France",
+   "resume": "Barclays estime que la période faste du luxe depuis le Covid est terminée et passe le secteur à « négatif ». LVMH passe à « pondération en ligne » avec un objectif ramené de 470 à 410 €, Hermès à « sous-pondérer ». L'action LVMH recule de plus de 40 % depuis janvier.",
+   "secteur": "Luxe-Mode",
+   "source": "Option Finance",
+   "titre": "Barclays dégrade le luxe : LVMH et Hermès rétrogradés",
+   "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-14-lannee-noire-se-poursuit-pour-lvmh-barclays-abaisse-son-conseil.html"
+  },
+  {
+   "ajout": 1797271300001,
+   "categorie": "restructuration",
+   "date": "2026-12-14",
+   "entreprises": [
+    "Nexity"
+   ],
+   "focus": "",
+   "id": "2026-12-14-nexity-pse",
+   "liens": [
+    {
+     "source": "Option Finance",
+     "titre": "Nexity face à la crise du logement neuf, 475 postes sur la sellette",
+     "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-14-nexity-face-a-la-crise-du-logement-neuf-475-postes-sur-la-sellette.html"
+    },
+    {
+     "source": "Boursorama",
+     "titre": "Nexity va supprimer 475 postes",
+     "url": "https://www.boursorama.com/bourse/actualites/immobilier-le-promoteur-nexity-va-supprimer-475-postes-face-a-la-crise-de-la-construction-8f40076d74f688d98a1353ab9a5a022a"
+    }
+   ],
+   "personnes": [
+    {
+     "nom": "Véronique Bédague",
+     "poste": "Présidente-directrice générale de Nexity"
+    }
+   ],
+   "piste": "Réorganisation des marques et des frais généraux : besoins probables en RH, juridique social et transformation ; cadres expérimentés de la promotion sur le marché.",
+   "region": "Île-de-France",
+   "resume": "Le promoteur présente un projet de plan de sauvegarde de l'emploi supprimant 475 postes, avec jusqu'à 60 M€ d'économies de coûts fixes par an à partir de 2028. Le développement se recentre sur la marque Nexity et des projets sécurisés ; l'information-consultation du CSE démarre le 5 janvier 2027 pour quatre mois. Le logement neuf est tombé à environ 15 100 réservations au 3e trimestre (-24 %).",
+   "secteur": "BTP-Immobilier",
+   "source": "Communiqué Nexity",
+   "titre": "Nexity lance un PSE de 475 postes",
+   "url": "https://www.globenewswire.com/news-release/2026/12/14/3421057/0/fr/nexity-engage-un-nouveau-plan-d-adaptation-%C3%A0-un-march%C3%A9-descendu-%C3%A0-son-plus-bas-historique.html"
+  },
   {
    "ajout": 1797235461526,
    "categorie": "acquisition",
@@ -10,6 +394,7 @@
     "Daniel González Riestra"
    ],
    "focus": [],
+   "id": "2026-12-11-derichebourg-riestra",
    "personnes": [
     {
      "nom": "Enrique Moreno",
@@ -22,8 +407,7 @@
    "secteur": "Industrie",
    "source": "Option Finance",
    "titre": "Derichebourg rachète un recycleur de métaux dans les Asturies",
-   "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-11-derichebourg-rachete-un-recycleur-de-metaux-en-espagne.html",
-   "id": "2026-12-11-derichebourg-riestra"
+   "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-11-derichebourg-rachete-un-recycleur-de-metaux-en-espagne.html"
   },
   {
    "ajout": 1797235461525,
@@ -34,6 +418,7 @@
     "Wild Electric"
    ],
    "focus": [],
+   "id": "2026-12-11-installatorgruppen-wild-electric",
    "personnes": [],
    "piste": "Plateforme de build-ups en Suisse : la holding suisse va devoir étoffer finance et intégration (DAF pays, contrôleur).",
    "region": "Suisse",
@@ -41,8 +426,38 @@
    "secteur": "BTP-Immobilier",
    "source": "GlobeNewswire",
    "titre": "InstallatørGruppen rachète l'électricien lucernois Wild Electric",
-   "url": "https://www.globenewswire.com/news-release/2026/12/11/3419744/0/en/installat%C3%B8rgruppen-expands-its-presence-in-central-switzerland-with-the-acquisition-of-wild-electric-ag.html",
-   "id": "2026-12-11-installatorgruppen-wild-electric"
+   "url": "https://www.globenewswire.com/news-release/2026/12/11/3419744/0/en/installat%C3%B8rgruppen-expands-its-presence-in-central-switzerland-with-the-acquisition-of-wild-electric-ag.html"
+  },
+  {
+   "ajout": 1797235461524,
+   "categorie": "acquisition",
+   "date": "2026-12-10",
+   "entreprises": [
+    "Black Forest Labs",
+    "mimic robotics"
+   ],
+   "focus": [],
+   "id": "2026-12-10-black-forest-labs-mimic",
+   "liens": [
+    {
+     "source": "The Robot Report",
+     "titre": "Black Forest Labs acquires mimic robotics",
+     "url": "https://www.therobotreport.com/black-forest-labs-acquires-mimic-robotics/"
+    }
+   ],
+   "personnes": [
+    {
+     "nom": "Robin Rombach",
+     "poste": "Cofondateur et CEO, Black Forest Labs"
+    }
+   ],
+   "piste": "Nouveau hub zurichois en création : recrutements probables de fonctions support (finance, juridique, RH) pour la division robotique.",
+   "region": "Suisse",
+   "resume": "Le labo d'IA allemand derrière les modèles FLUX s'offre ce spin-off de l'ETH Zurich pour un montant à neuf chiffres ; ses plus de 60 salariés forment une division robotique basée à Zurich.",
+   "secteur": "Startups",
+   "source": "Tech.eu",
+   "titre": "Black Forest Labs rachète la start-up zurichoise mimic robotics",
+   "url": "https://tech.eu/2026/12/10/black-forest-labs-buys-mimic-robotics-in-a-nine-figure-deal/"
   },
   {
    "ajout": 1797235461523,
@@ -53,6 +468,7 @@
     "Gerd Kommer Invest"
    ],
    "focus": [],
+   "id": "2026-12-11-equipe-capital-gerd-kommer",
    "personnes": [
     {
      "nom": "Christoph Lieber",
@@ -73,8 +489,27 @@
    "secteur": "Banque-Finance",
    "source": "finews.com",
    "titre": "Le zougois Equipe Capital prend la majorité de Gerd Kommer Invest",
-   "url": "https://www.finews.com/news/english-news/74976-equipe-capital-gerd-kommer-invest-acquisition-christoph-lieber-gregor-korte-wealth-management-consolidation",
-   "id": "2026-12-11-equipe-capital-gerd-kommer"
+   "url": "https://www.finews.com/news/english-news/74976-equipe-capital-gerd-kommer-invest-acquisition-christoph-lieber-gregor-korte-wealth-management-consolidation"
+  },
+  {
+   "ajout": 1797235461522,
+   "categorie": "pe",
+   "date": "2026-12-09",
+   "entreprises": [
+    "UI Investissement",
+    "Saph",
+    "Bpifrance"
+   ],
+   "focus": [],
+   "id": "2026-12-09-saph-lbo",
+   "personnes": [],
+   "piste": "Troisième LBO d'une PME tech : la direction financière sera mise sous pression (reporting fonds, dette) — profil DAF de PME sous LBO à proposer.",
+   "region": "France",
+   "resume": "L'intégrateur de solutions IT et télécom, environ 33 M€ de revenus, finalise la transmission engagée en 2021 avec UI Investissement et Bpifrance à son capital.",
+   "secteur": "Tech-Logiciels",
+   "source": "CFNEWS",
+   "titre": "Le groupe Saph (ex-Saphelec) signe un LBO ter avec UI Investissement",
+   "url": "https://www.cfnews.net/L-actualite/LBO/Operations/LBO-ter/Le-groupe-Saph-se-connecte-a-un-LBO-ter-764704"
   },
   {
    "ajout": 1797235461521,
@@ -86,6 +521,7 @@
     "Seven2"
    ],
    "focus": [],
+   "id": "2026-12-11-adagia-ceme",
    "liens": [
     {
      "source": "Le Monde du Droit",
@@ -100,8 +536,26 @@
    "secteur": "Énergie",
    "source": "CFNEWS",
    "titre": "Adagia Partners négocie la prise de contrôle de CEME, cédé par Seven2",
-   "url": "https://www.cfnews.net/L-actualite/LBO/Operations/LBO-Quinte/Cinquieme-LBO-pour-CEME-764788",
-   "id": "2026-12-11-adagia-ceme"
+   "url": "https://www.cfnews.net/L-actualite/LBO/Operations/LBO-Quinte/Cinquieme-LBO-pour-CEME-764788"
+  },
+  {
+   "ajout": 1797235461520,
+   "categorie": "pe",
+   "date": "2026-12-07",
+   "entreprises": [
+    "Siparex",
+    "SLM"
+   ],
+   "focus": [],
+   "id": "2026-12-07-siparex-slm",
+   "personnes": [],
+   "piste": "Premier investisseur financier : la PME va devoir structurer sa fonction finance (reporting, DAF) pour répondre aux exigences d'un fonds.",
+   "region": "Auvergne-Rhône-Alpes",
+   "resume": "Le spécialiste de la vidéoprotection, créé il y a 22 ans, ouvre pour la première fois son capital : Siparex investit 7 M€ en minoritaire via Siparex Entrepreneurs 6.",
+   "secteur": "Industrie",
+   "source": "CFNEWS",
+   "titre": "Siparex entre au capital du lyonnais SLM",
+   "url": "https://www.cfnews.net/L-actualite/LBO/Operations/OBO/Un-OBO-dans-le-champ-de-vision-de-SLM-762872"
   },
   {
    "ajout": 1797235461519,
@@ -112,6 +566,7 @@
     "Fonds France Nucléaire 2"
    ],
    "focus": [],
+   "id": "2026-12-11-siparex-ffn2",
    "liens": [
     {
      "source": "Real Deals",
@@ -131,8 +586,75 @@
    "secteur": "Énergie",
    "source": "CFNEWS",
    "titre": "Siparex boucle le Fonds France Nucléaire 2 à 315 M€",
-   "url": "https://www.cfnews.net/L-actualite/LBO/Levee-de-fonds/Fonds-France-Nucleaire-2-depasse-son-objectif-765364",
-   "id": "2026-12-11-siparex-ffn2"
+   "url": "https://www.cfnews.net/L-actualite/LBO/Levee-de-fonds/Fonds-France-Nucleaire-2-depasse-son-objectif-765364"
+  },
+  {
+   "ajout": 1797235461518,
+   "categorie": "nomination",
+   "date": "2026-12-08",
+   "entreprises": [
+    "Galeries Lafayette",
+    "Louis Pion",
+    "Royal Quartz"
+   ],
+   "focus": [
+    "luxe"
+   ],
+   "id": "2026-12-08-raab-galeries-lafayette",
+   "personnes": [
+    {
+     "nom": "Natacha Raab",
+     "poste": "Directrice générale, Louis Pion et Galeries Lafayette Royal Quartz"
+    }
+   ],
+   "piste": "Nouvelle dirigeante venue de LVMH : elle va probablement constituer son comité de direction (finance, achats, retail) dans les prochains mois.",
+   "region": "Île-de-France",
+   "resume": "Forte de 27 ans d'expérience dans les maisons du groupe LVMH, elle est nommée directrice générale du pôle joaillerie-horlogerie du groupe Galeries Lafayette.",
+   "secteur": "Luxe-Mode",
+   "source": "FashionNetwork",
+   "titre": "Natacha Raab prend la tête de Louis Pion et Galeries Lafayette Royal Quartz",
+   "url": "https://fr.fashionnetwork.com/news/Natacha-raab-nommee-directrice-generale-de-louis-pion-et-galeries-lafayette-royal-quartz,1891475.html"
+  },
+  {
+   "ajout": 1797235461517,
+   "categorie": "juridique",
+   "date": "2026-12-09",
+   "entreprises": [
+    "Christian Dior SE",
+    "LVMH"
+   ],
+   "focus": [
+    "luxe"
+   ],
+   "id": "2026-12-09-christian-dior-conseil",
+   "liens": [
+    {
+     "source": "Option Finance",
+     "titre": "Christian Dior renouvelle son conseil avant la réorganisation d'Agache",
+     "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-10-07-christian-dior-renouvelle-son-conseil-avant-la-reorganisation-dagache.html"
+    }
+   ],
+   "personnes": [
+    {
+     "nom": "Tony Estanguet",
+     "poste": "Candidat au conseil de surveillance, Christian Dior SE"
+    },
+    {
+     "nom": "Xavier Musca",
+     "poste": "Candidat au conseil de surveillance, Christian Dior SE"
+    },
+    {
+     "nom": "Laurent Mignon",
+     "poste": "Candidat au conseil de surveillance, Christian Dior SE"
+    }
+   ],
+   "piste": "Changement de forme juridique de la holding de contrôle de LVMH : gros chantier pour les équipes juridiques et corporate du groupe, et les cabinets qui l'accompagnent.",
+   "region": "Île-de-France",
+   "resume": "La holding du groupe Arnault, qui doit se transformer en société en commandite par actions, propose huit membres au conseil de surveillance, dont Tony Estanguet, Xavier Musca et Laurent Mignon.",
+   "secteur": "Luxe-Mode",
+   "source": "Communiqué Christian Dior SE (via Trivano)",
+   "titre": "Christian Dior SE dévoile son futur conseil de surveillance avant l'AG du 30 décembre",
+   "url": "https://www.trivano.com/persbericht/781438-781438.html"
   },
   {
    "ajout": 1797235461516,
@@ -145,6 +667,7 @@
    "focus": [
     "luxe"
    ],
+   "id": "2026-12-11-mousse-partners-heilbronn",
    "personnes": [
     {
      "age": 40,
@@ -162,64 +685,7 @@
    "secteur": "Luxe-Mode",
    "source": "FashionNetwork",
    "titre": "Arthur Heilbronn devient président de Mousse Partners, family office des propriétaires de Chanel",
-   "url": "https://us.fashionnetwork.com/news/Chanel-owners-family-office-elevates-scion-to-president,1892608.html",
-   "id": "2026-12-11-mousse-partners-heilbronn"
-  },
-  {
-   "ajout": 1797235461512,
-   "categorie": "nomination",
-   "date": "2026-12-11",
-   "entreprises": [
-    "TNDA Avocats"
-   ],
-   "focus": [
-    "avocats"
-   ],
-   "personnes": [
-    {
-     "nom": "Bénédicte Litzler",
-     "poste": "Associée droit social, TNDA Avocats"
-    }
-   ],
-   "piste": "TNDA muscle son pôle social par recrutement latéral : cabinet en croissance, à approcher pour des profils de collaborateurs en droit du travail.",
-   "region": "Île-de-France",
-   "resume": "Avocate en droit social depuis 1993, également active en droit pénal du travail et médiatrice, elle a intégré TNDA Avocats en qualité d'associée.",
-   "secteur": "Juridique",
-   "source": "Le Monde du Droit",
-   "titre": "Bénédicte Litzler rejoint TNDA Avocats comme associée",
-   "url": "https://www.lemondedudroit.fr/nominations/107010-benedicte-litzler-rejoint-tnda-avocats-comme-associee.html",
-   "id": "2026-12-11-litzler-tnda"
-  },
-  {
-   "ajout": 1797235461524,
-   "categorie": "acquisition",
-   "date": "2026-12-10",
-   "entreprises": [
-    "Black Forest Labs",
-    "mimic robotics"
-   ],
-   "focus": [],
-   "liens": [
-    {
-     "source": "The Robot Report",
-     "titre": "Black Forest Labs acquires mimic robotics",
-     "url": "https://www.therobotreport.com/black-forest-labs-acquires-mimic-robotics/"
-    }
-   ],
-   "personnes": [
-    {
-     "nom": "Robin Rombach",
-     "poste": "Cofondateur et CEO, Black Forest Labs"
-    }
-   ],
-   "piste": "Nouveau hub zurichois en création : recrutements probables de fonctions support (finance, juridique, RH) pour la division robotique.",
-   "region": "Suisse",
-   "resume": "Le labo d'IA allemand derrière les modèles FLUX s'offre ce spin-off de l'ETH Zurich pour un montant à neuf chiffres ; ses plus de 60 salariés forment une division robotique basée à Zurich.",
-   "secteur": "Startups",
-   "source": "Tech.eu",
-   "titre": "Black Forest Labs rachète la start-up zurichoise mimic robotics",
-   "url": "https://tech.eu/2026/12/10/black-forest-labs-buys-mimic-robotics-in-a-nine-figure-deal/",
-   "id": "2026-12-10-black-forest-labs-mimic"
+   "url": "https://us.fashionnetwork.com/news/Chanel-owners-family-office-elevates-scion-to-president,1892608.html"
   },
   {
    "ajout": 1797235461515,
@@ -233,6 +699,7 @@
    "focus": [
     "daf"
    ],
+   "id": "2026-12-10-allianz-cfo",
    "personnes": [
     {
      "nom": "Holger Tewes-Kampelmann",
@@ -253,8 +720,33 @@
    "secteur": "Assurance",
    "source": "Option Finance",
    "titre": "Allianz change de directeur financier en mai 2027",
-   "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-10-un-nouveau-directeur-financier-pour-allianz-en-mai-prochain.html",
-   "id": "2026-12-10-allianz-cfo"
+   "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-10-un-nouveau-directeur-financier-pour-allianz-en-mai-prochain.html"
+  },
+  {
+   "ajout": 1797235461514,
+   "categorie": "nomination",
+   "cotee": false,
+   "date": "2026-12-09",
+   "entreprises": [
+    "Kerogo Finance"
+   ],
+   "focus": [
+    "daf"
+   ],
+   "id": "2026-12-09-kerogo-cfo",
+   "personnes": [
+    {
+     "nom": "Priscilla Dubourdieu",
+     "poste": "CFO, Kerogo Finance"
+    }
+   ],
+   "piste": "Consolidateur en forte croissance par acquisitions : besoins probables en contrôle de gestion, consolidation et DJ à mesure que le groupe intègre de nouveaux cabinets.",
+   "region": "Île-de-France",
+   "resume": "Le groupe d'expertise comptable, passé de 57 à près de 100 M€ de chiffre d'affaires en un an, lui confie la structuration de sa fonction finance autour d'une plateforme commune dopée à l'IA.",
+   "secteur": "Audit-Conseil",
+   "source": "Yahoo Finance (PR Newswire)",
+   "titre": "Kerogo Finance recrute Priscilla Dubourdieu comme CFO",
+   "url": "https://fr.finance.yahoo.com/actualites/kerogo-finance-poursuit-trajectoire-croissance-073000670.html"
   },
   {
    "ajout": 1797235461513,
@@ -266,6 +758,7 @@
    "focus": [
     "avocats"
    ],
+   "id": "2026-12-10-silhol-magenta",
    "personnes": [
     {
      "nom": "Morgane Silhol",
@@ -278,8 +771,82 @@
    "secteur": "Juridique",
    "source": "Le Monde du Droit",
    "titre": "Magenta promeut Morgane Silhol associée en concurrence",
-   "url": "https://www.lemondedudroit.fr/nominations/106990-magenta-promotion-de-morgane-silhol-associee.html",
-   "id": "2026-12-10-silhol-magenta"
+   "url": "https://www.lemondedudroit.fr/nominations/106990-magenta-promotion-de-morgane-silhol-associee.html"
+  },
+  {
+   "ajout": 1797235461512,
+   "categorie": "nomination",
+   "date": "2026-12-11",
+   "entreprises": [
+    "TNDA Avocats"
+   ],
+   "focus": [
+    "avocats"
+   ],
+   "id": "2026-12-11-litzler-tnda",
+   "personnes": [
+    {
+     "nom": "Bénédicte Litzler",
+     "poste": "Associée droit social, TNDA Avocats"
+    }
+   ],
+   "piste": "TNDA muscle son pôle social par recrutement latéral : cabinet en croissance, à approcher pour des profils de collaborateurs en droit du travail.",
+   "region": "Île-de-France",
+   "resume": "Avocate en droit social depuis 1993, également active en droit pénal du travail et médiatrice, elle a intégré TNDA Avocats en qualité d'associée.",
+   "secteur": "Juridique",
+   "source": "Le Monde du Droit",
+   "titre": "Bénédicte Litzler rejoint TNDA Avocats comme associée",
+   "url": "https://www.lemondedudroit.fr/nominations/107010-benedicte-litzler-rejoint-tnda-avocats-comme-associee.html"
+  },
+  {
+   "ajout": 1797235461511,
+   "categorie": "nomination",
+   "date": "2026-12-09",
+   "entreprises": [
+    "King & Spalding"
+   ],
+   "focus": [
+    "avocats"
+   ],
+   "id": "2026-12-09-bizard-king-spalding",
+   "personnes": [
+    {
+     "nom": "Agnès Bizard",
+     "poste": "Associée arbitrage international, King & Spalding"
+    }
+   ],
+   "piste": "Promotion interne en arbitrage : le bureau va devoir renforcer ses rangs de collaborateurs seniors sous sa nouvelle associée.",
+   "region": "Île-de-France",
+   "resume": "Spécialiste de l'arbitrage international (investissement, construction, énergie et mines), elle devient au 1er janvier 2027 la 19e associée du bureau parisien.",
+   "secteur": "Juridique",
+   "source": "Le Monde du Droit",
+   "titre": "King & Spalding promeut Agnès Bizard associée à Paris",
+   "url": "https://www.lemondedudroit.fr/nominations/106973-agnes-bizard-promue-associee-king-spalding-a-paris.html"
+  },
+  {
+   "ajout": 1797235461510,
+   "categorie": "nomination",
+   "date": "2026-12-09",
+   "entreprises": [
+    "Gide Loyrette Nouel"
+   ],
+   "focus": [
+    "avocats"
+   ],
+   "id": "2026-12-09-rousvoal-gide",
+   "personnes": [
+    {
+     "nom": "Judith Rousvoal",
+     "poste": "Associée, Gide Loyrette Nouel"
+    }
+   ],
+   "piste": "Départ d'une associée finance structurée chez son précédent cabinet : son équipe de collaborateurs peut être ouverte à un mouvement.",
+   "region": "Île-de-France",
+   "resume": "Spécialiste de titrisation et de financements structurés, passée par Freshfields et Orrick, elle rejoint Gide à Paris en qualité d'associée, là où elle avait commencé sa carrière.",
+   "secteur": "Juridique",
+   "source": "Le Monde du Droit",
+   "titre": "Judith Rousvoal revient chez Gide comme associée",
+   "url": "https://www.lemondedudroit.fr/nominations/106966-judith-rousvoal-rejoint-gide.html"
   },
   {
    "ajout": 1797235461509,
@@ -291,6 +858,7 @@
    "focus": [
     "avocats"
    ],
+   "id": "2026-12-10-fontaine-cnb",
    "personnes": [
     {
      "nom": "Hélène Fontaine",
@@ -307,8 +875,148 @@
    "secteur": "Juridique",
    "source": "Le Monde du Droit",
    "titre": "Hélène Fontaine élue présidente du Conseil national des barreaux",
-   "url": "https://www.lemondedudroit.fr/nominations/107004-helene-fontaine-elue-presidente-du-conseil-national-des-barreaux.html",
-   "id": "2026-12-10-fontaine-cnb"
+   "url": "https://www.lemondedudroit.fr/nominations/107004-helene-fontaine-elue-presidente-du-conseil-national-des-barreaux.html"
+  },
+  {
+   "ajout": 1797196400001,
+   "categorie": "nomination",
+   "credit": "iMahesh · CC BY-SA 4.0 · Wikimedia Commons",
+   "date": "2026-12-01",
+   "entreprises": [
+    "Richemont",
+    "Delvaux"
+   ],
+   "focus": [
+    "luxe"
+   ],
+   "id": "2026-12-01-delvaux-novitskaya",
+   "personnes": [
+    {
+     "nom": "Yanina Novitskaya",
+     "poste": "directrice générale de Delvaux"
+    },
+    {
+     "nom": "Philippe Fortunato",
+     "poste": "directeur général des Maisons Mode et Accessoires de Richemont"
+    }
+   ],
+   "photo": "photos/2026-12-01-delvaux-novitskaya.jpg",
+   "photo_alt": "Galeries Royales Saint-Hubert à Bruxelles",
+   "piste": "Nouvelle DG venue de Cartier : son équipe de direction à Bruxelles risque d'être remaniée, et un poste se libère chez Cartier.",
+   "region": "International",
+   "resume": "Passée par Cartier, elle dirige depuis le 1er décembre la maison belge de maroquinerie, rattachée à Philippe Fortunato, patron des maisons Mode et Accessoires de Richemont.",
+   "secteur": "Luxe-Mode",
+   "source": "Journal du Luxe",
+   "titre": "Yanina Novitskaya prend la direction générale de Delvaux (Richemont)",
+   "url": "https://www.journalduluxe.fr/fr/mode/delvaux-nomme-sa-nouvelle-directrice-generale"
+  },
+  {
+   "ajout": 1797196400000,
+   "categorie": "nomination",
+   "credit": "Gecina · CC BY-SA 4.0 · Wikimedia Commons",
+   "date": "2026-11-30",
+   "entreprises": [
+    "LVMH",
+    "Louis Vuitton"
+   ],
+   "focus": [
+    "luxe"
+   ],
+   "id": "2026-11-30-louis-vuitton-bertrand",
+   "liens": [
+    {
+     "source": "Luxury Tribune",
+     "titre": "Louis Vuitton nomme Damien Bertrand au poste de directeur général",
+     "url": "https://www.luxurytribune.com/louis-vuitton-damien-bertrand"
+    },
+    {
+     "source": "FashionUnited",
+     "titre": "Damien Bertrand est le nouveau directeur général de Louis Vuitton",
+     "url": "https://fashionunited.fr/actualite/people/damien-bertrand-est-le-nouveau-directeur-general-de-louis-vuitton/2026113043726"
+    }
+   ],
+   "personnes": [
+    {
+     "nom": "Damien Bertrand",
+     "poste": "directeur général de Louis Vuitton au 1er janvier 2027"
+    },
+    {
+     "nom": "Pietro Beccari",
+     "poste": "président de Louis Vuitton, PDG de LVMH Fashion Group"
+    }
+   ],
+   "photo": "photos/2026-11-30-louis-vuitton-bertrand.jpg",
+   "photo_alt": "Maison Louis Vuitton sur les Champs-Élysées",
+   "piste": "Un nouveau DG recompose généralement son comité de direction : le poste de DG délégué se libère et des mouvements sont à prévoir dans les équipes de Vuitton.",
+   "region": "Île-de-France",
+   "resume": "Directeur général délégué de la marque, il succède à Pietro Beccari au 1er janvier 2027. Beccari reste président de Louis Vuitton et PDG de LVMH Fashion Group, alors que les ventes de la maison reculent.",
+   "secteur": "Luxe-Mode",
+   "source": "Communiqué LVMH",
+   "titre": "Damien Bertrand devient directeur général de Louis Vuitton",
+   "url": "https://www.lvmh.com/fr/publications/annonce-concernant-louis-vuitton"
+  },
+  {
+   "ajout": 1797196300002,
+   "categorie": "juridique",
+   "credit": "Vincent Montcuit · CC BY-SA 4.0 · Wikimedia Commons",
+   "date": "2026-11-25",
+   "entreprises": [
+    "CMS Francis Lefebvre"
+   ],
+   "focus": [
+    "avocats"
+   ],
+   "id": "2026-11-25-cms-lyon-genois",
+   "personnes": [
+    {
+     "nom": "Romain Genois",
+     "poste": "avocat counsel, département fiscal"
+    }
+   ],
+   "photo": "photos/2026-11-25-cms-lyon-genois.jpg",
+   "photo_alt": "Vue de Lyon",
+   "piste": "Promotion interne : les collaborateurs seniors fiscalistes du bureau qui n'ont pas été promus peuvent être ouverts à un départ.",
+   "region": "Auvergne-Rhône-Alpes",
+   "resume": "Le bureau lyonnais renforce son département fiscal ; il compte 71 personnes dont 13 associés et 10 counsels.",
+   "secteur": "Juridique",
+   "source": "Communiqué CMS Francis Lefebvre",
+   "titre": "CMS Francis Lefebvre Lyon nomme Romain Genois counsel en fiscal",
+   "url": "https://cms.law/en/fra/news-information/cms-francis-lefebvre-lyon-nomme-romain-genois-en-qualite-d-avocat-counsel"
+  },
+  {
+   "ajout": 1797196300001,
+   "categorie": "nomination",
+   "credit": "Moonik · CC BY-SA 3.0 · Wikimedia Commons",
+   "date": "2026-12-09",
+   "entreprises": [
+    "Ministère de la Justice"
+   ],
+   "focus": [
+    "dj"
+   ],
+   "id": "2026-12-09-hennebelle-dacg",
+   "liens": [
+    {
+     "source": "Acteurs publics",
+     "titre": "Le chef du pôle justice du cabinet Lecornu va être promu directeur d'administration centrale",
+     "url": "https://acteurspublics.fr/nomination/le-chef-du-pole-justice-du-cabinet-lecornu-promu-directeur-dadministration-centrale/"
+    }
+   ],
+   "personnes": [
+    {
+     "nom": "Nicolas Hennebelle",
+     "poste": "directeur des affaires criminelles et des grâces"
+    }
+   ],
+   "photo": "photos/2026-12-09-hennebelle-dacg.jpg",
+   "photo_alt": "Ministère de la Justice, place Vendôme",
+   "piste": "Son départ libère le poste de conseiller justice à Matignon ; mouvements à suivre dans les directions juridiques publiques.",
+   "region": "Île-de-France",
+   "resume": "Ce magistrat, jusqu'ici chef du pôle justice au cabinet du Premier ministre, prendra la tête de la DACG au ministère de la Justice à partir du 4 janvier.",
+   "secteur": "Public",
+   "source": "Lexis Veille",
+   "titre": "Nicolas Hennebelle nommé directeur des affaires criminelles et des grâces",
+   "url": "https://www.lexisveille.fr/nicolas-hennebelle-est-nomme-directeur-des-affaires-criminelles-et-des-graces"
   },
   {
    "ajout": 1797196300000,
@@ -321,6 +1029,7 @@
    "focus": [
     "dj"
    ],
+   "id": "2026-12-10-agnoux-daj-ministeres-sociaux",
    "personnes": [
     {
      "nom": "Nicolas Agnoux",
@@ -339,8 +1048,174 @@
    "secteur": "Public",
    "source": "Acteurs publics",
    "titre": "Nicolas Agnoux nommé directeur des affaires juridiques des ministères sociaux",
-   "url": "https://acteurspublics.fr/nomination/nicolas-agnoux-promu-directeur-dadministration-centrale/",
-   "id": "2026-12-10-agnoux-daj-ministeres-sociaux"
+   "url": "https://acteurspublics.fr/nomination/nicolas-agnoux-promu-directeur-dadministration-centrale/"
+  },
+  {
+   "ajout": 1797196200002,
+   "categorie": "acquisition",
+   "credit": "Adrian Sulc · CC BY-SA 3.0 · Wikimedia Commons",
+   "date": "2026-11-24",
+   "entreprises": [
+    "Jungfraubahn Holding",
+    "Schilthornbahn"
+   ],
+   "id": "2026-11-24-jungfraubahn-schilthornbahn",
+   "photo": "photos/2026-11-24-jungfraubahn-schilthornbahn.jpg",
+   "photo_alt": "Train de la Jungfraubahn dans les Alpes bernoises",
+   "piste": "Consolidation dans le tourisme alpin : doublons de direction à prévoir chez Schilthornbahn après le rachat.",
+   "region": "Suisse",
+   "resume": "Les deux sociétés de remontées mécaniques de l'Oberland bernois ont signé un accord ; l'offre de rachat court jusqu'au 9 décembre, avant une période d'acceptation supplémentaire.",
+   "secteur": "Hôtellerie-Tourisme",
+   "source": "Option Finance",
+   "titre": "Jungfraubahn veut racheter Schilthornbahn",
+   "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-11-24-jungfraubahn-holding-veut-soffrir-schilthornbahn.html"
+  },
+  {
+   "ajout": 1797196200001,
+   "categorie": "acquisition",
+   "credit": "Zairon · CC BY-SA 3.0 · Wikimedia Commons",
+   "date": "2026-12-07",
+   "entreprises": [
+    "Altamount",
+    "Infosoft"
+   ],
+   "id": "2026-12-07-altamount-infosoft",
+   "personnes": [
+    {
+     "nom": "Dean Marti",
+     "poste": "vendeur"
+    },
+    {
+     "nom": "Daniel Jossen",
+     "poste": "vendeur"
+    }
+   ],
+   "photo": "photos/2026-12-07-altamount-infosoft.jpg",
+   "photo_alt": "Vue de Lausanne",
+   "piste": "Les fondateurs vendeurs sortent : la direction d'Infosoft va probablement être renouvelée ou renforcée.",
+   "region": "Suisse",
+   "resume": "Le spécialiste suisse des logiciels pour les transports publics passe sous le contrôle d'Altamount ; l'opération a été bouclée le 7 décembre, sans montant communiqué.",
+   "secteur": "Tech-Logiciels",
+   "source": "Dealroom",
+   "titre": "Altamount rachète l'éditeur suisse Infosoft",
+   "url": "https://dealroom.co/news/180508-altamount-buys-swiss-transit-software-firm-infosoft-to-grow-european-gro/"
+  },
+  {
+   "ajout": 1797196200000,
+   "categorie": "nomination",
+   "credit": "Ank Kumar · CC BY-SA 4.0 · Wikimedia Commons",
+   "date": "2026-12-01",
+   "entreprises": [
+    "Forvis Mazars"
+   ],
+   "id": "2026-12-01-forvis-mazars-suisse",
+   "personnes": [
+    {
+     "nom": "Antonio Rubino",
+     "poste": "CEO et président du conseil d'administration de Forvis Mazars en Suisse"
+    },
+    {
+     "nom": "Angelo Accardi",
+     "poste": "DACH Head of Strategic Growth, ancien CEO"
+    }
+   ],
+   "photo": "photos/2026-12-01-forvis-mazars-suisse.jpg",
+   "photo_alt": "Paradeplatz, quartier financier de Zurich",
+   "piste": "Un nouveau CEO venu du Financial Advisory recompose souvent son comité de direction : associés M&A et audit à suivre.",
+   "region": "Suisse",
+   "resume": "Il devient CEO et président du conseil d'administration au 1er décembre. Son prédécesseur Angelo Accardi passe à un rôle de croissance stratégique pour la zone DACH.",
+   "secteur": "Audit-Conseil",
+   "source": "Communiqué Forvis Mazars Suisse",
+   "titre": "Antonio Rubino prend la tête de Forvis Mazars en Suisse",
+   "url": "https://www.forvismazars.com/ch/fr/insights/presse/communiques-de-presse/evolution-de-la-direction"
+  },
+  {
+   "ajout": 1797196100005,
+   "categorie": "recrutement",
+   "credit": "Jérémy-Günther-Heinz Jähnick · CC BY-SA 3.0 · Wikimedia Commons",
+   "date": "2026-11-16",
+   "entreprises": [
+    "Renault"
+   ],
+   "id": "2026-11-16-renault-embauches",
+   "liens": [
+    {
+     "source": "MotorsActu",
+     "titre": "Renault recrute 2 000 personnes en France et ouvre 1 000 départs volontaires",
+     "url": "https://motorsactu.com/renault-1650-embauches-usines-france-1000-departs-volontaires-2028/"
+    },
+    {
+     "source": "Connaissance des Énergies (AFP)",
+     "titre": "Renault Group prévoit 2 000 créations de postes et 1 000 départs volontaires",
+     "url": "https://www.connaissancedesenergies.org/afp/renault-group-prevoit-2000-creations-de-postes-et-1000-departs-volontaires-en-france-261116"
+    }
+   ],
+   "photo": "photos/2026-11-16-renault-embauches.jpg",
+   "photo_alt": "Usine Renault de Douai",
+   "piste": "Besoins en managers de production et en RH industrielles dans les usines, mais des ingénieurs expérimentés vont aussi quitter le groupe.",
+   "region": "France",
+   "resume": "Les embauches visent surtout les usines, notamment Douai et Sandouville. En parallèle, 1 000 départs volontaires sont ouverts dans l'ingénierie, sans licenciement.",
+   "secteur": "Industrie",
+   "source": "Journal de l'Automobile",
+   "titre": "Renault va recruter 2 000 personnes en France d'ici fin 2028",
+   "url": "https://journalauto.com/constructeurs/renault-va-embaucher-dans-ses-usines-francaises/"
+  },
+  {
+   "ajout": 1797196100004,
+   "categorie": "restructuration",
+   "credit": "Mbzt · CC BY 3.0 · Wikimedia Commons",
+   "date": "2026-12-03",
+   "entreprises": [
+    "BNP Paribas"
+   ],
+   "id": "2026-12-03-bnp-paribas-cib",
+   "photo": "photos/2026-12-03-bnp-paribas-cib.jpg",
+   "photo_alt": "Boulevard des Italiens, siège historique de BNP Paribas à Paris",
+   "piste": "Banquiers d'affaires et profils RH seniors potentiellement à l'écoute : à approcher avant le plan stratégique de février.",
+   "region": "Île-de-France",
+   "resume": "Le projet a été présenté au CSE central le 3 décembre. Selon la CFDT, 100 postes RH seraient aussi transférés au Portugal. Nouveau plan stratégique attendu en février.",
+   "secteur": "Banque-Finance",
+   "source": "MoneyVox",
+   "titre": "BNP Paribas prévoit 120 suppressions de postes dans sa banque d'investissement en France",
+   "url": "https://www.moneyvox.fr/banque/actualites/111692/bnp-paribas-prevoit-de-supprimer-120-postes-dans-sa-banque-investissement-en-france"
+  },
+  {
+   "ajout": 1797196100003,
+   "categorie": "resultats",
+   "credit": "Dietmar Rabich · CC BY-SA 4.0 · Wikimedia Commons",
+   "date": "2026-12-08",
+   "entreprises": [
+    "Volkswagen"
+   ],
+   "id": "2026-12-08-volkswagen-avertissement",
+   "photo": "photos/2026-12-08-volkswagen-avertissement.jpg",
+   "photo_alt": "Usine Volkswagen de Wolfsburg",
+   "piste": "Deux avertissements d'affilée mettent la direction sous pression : changements au top management et chez les fournisseurs français à surveiller.",
+   "region": "International",
+   "resume": "Moins de trois mois après un premier avertissement en septembre, le constructeur allemand révise encore ses perspectives, sur fond de réductions d'effectifs.",
+   "secteur": "Industrie",
+   "source": "Option Finance",
+   "titre": "Nouvel avertissement sur résultats pour Volkswagen",
+   "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-09-achats-a-bon-compte-sur-vw-malgre-un-nouvel-avertissement.html"
+  },
+  {
+   "ajout": 1797196100002,
+   "categorie": "restructuration",
+   "credit": "Erik Stattin · CC BY-SA 2.0 · Wikimedia Commons",
+   "date": "2026-12-09",
+   "entreprises": [
+    "Spotify"
+   ],
+   "id": "2026-12-09-spotify-reorganisation",
+   "photo": "photos/2026-12-09-spotify-reorganisation.jpg",
+   "photo_alt": "Siège de Spotify à Stockholm",
+   "piste": "Des profils produit, data et marketing tech vont arriver sur le marché, y compris en Europe.",
+   "region": "International",
+   "resume": "Le leader du streaming musical lance une réorganisation qui touche environ 5 % de ses effectifs, et envisage déjà d'autres suppressions en 2027.",
+   "secteur": "Médias-Télécoms",
+   "source": "Siècle Digital",
+   "titre": "Spotify supprime environ 400 postes",
+   "url": "https://siecledigital.fr/2026/12/10/spotify-lance-une-vaste-reorganisation-et-se-separe-de-400-salaries/"
   },
   {
    "ajout": 1797196100001,
@@ -352,6 +1227,7 @@
     "MatHolding",
     "Netafim"
    ],
+   "id": "2026-12-10-tikehau-matholding",
    "photo": "photos/2026-12-10-tikehau-matholding.jpg",
    "photo_alt": "Quartier d'affaires de La Défense",
    "piste": "Un nouvel actionnaire financier renforce en général la gouvernance : recrutements de cadres financiers et d'intégration probables.",
@@ -360,8 +1236,7 @@
    "secteur": "Banque-Finance",
    "source": "Idéal Investisseur",
    "titre": "Tikehau entre au capital de MatHolding, en passe de racheter Netafim",
-   "url": "https://www.ideal-investisseur.fr/actions-b/tikehau-entre-au-capital-de-matholding-en-passe-de-racheter-70-de-netafim/31494.html",
-   "id": "2026-12-10-tikehau-matholding"
+   "url": "https://www.ideal-investisseur.fr/actions-b/tikehau-entre-au-capital-de-matholding-en-passe-de-racheter-70-de-netafim/31494.html"
   },
   {
    "ajout": 1797196100000,
@@ -375,6 +1250,7 @@
    "focus": [
     "avocats"
    ],
+   "id": "2026-12-10-hogan-lovells-cahill",
    "liens": [
     {
      "source": "Canadian Lawyer",
@@ -390,8 +1266,147 @@
    "secteur": "Juridique",
    "source": "Communiqué Hogan Lovells Cadwalader",
    "titre": "Hogan Lovells Cadwalader va fusionner avec Cahill Gordon & Reindel",
-   "url": "https://hlc.com/fr/news/hogan-lovells-cadwalader-and-cahill-gordon-and-reindel-announce-intent-to-combine",
-   "id": "2026-12-10-hogan-lovells-cahill"
+   "url": "https://hlc.com/fr/news/hogan-lovells-cadwalader-and-cahill-gordon-and-reindel-announce-intent-to-combine"
+  },
+  {
+   "ajout": 1797192500013,
+   "categorie": "nomination",
+   "credit": "Corboz, André · CC BY-SA 4.0 · Wikimedia Commons",
+   "date": "2026-12-01",
+   "entreprises": [
+    "Société Générale"
+   ],
+   "id": "2026-12-01-socgen-ameriques",
+   "photo": "photos/2026-12-01-socgen-ameriques.jpg",
+   "photo_alt": "Tours Société Générale à La Défense",
+   "region": "International",
+   "resume": "Les nominations prennent effet au 1er janvier 2027.",
+   "secteur": "Banque-Finance",
+   "source": "Option Finance",
+   "titre": "Société Générale nomme trois responsables sur les Amériques",
+   "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-01-societe-generale-nomme-trois-responsables-dans-les-ameriques.html"
+  },
+  {
+   "ajout": 1797192500012,
+   "categorie": "nomination",
+   "cotee": true,
+   "credit": "Velvet · CC BY-SA 4.0 · Wikimedia Commons",
+   "date": "2026-12-01",
+   "entreprises": [
+    "OVHcloud"
+   ],
+   "focus": [
+    "daf"
+   ],
+   "id": "2026-12-01-ovh-cfo",
+   "liens": [
+    {
+     "source": "Idéal Investisseur",
+     "titre": "OVH Groupe : nouveau directeur financier et un ex-colonel recruté pour la défense",
+     "url": "https://www.ideal-investisseur.fr/actions-b/ovh-groupe-nouveau-directeur-financier-et-un-ex-colonel-recrute-pour-la-defense/30612.html"
+    }
+   ],
+   "personnes": [
+    {
+     "nom": "Jean-François Landry",
+     "poste": "directeur financier d'OVHcloud, ex-DAF groupe de Socotec"
+    },
+    {
+     "nom": "Stéphanie Besnier",
+     "poste": "directrice financière sortante"
+    }
+   ],
+   "photo": "photos/2026-12-01-ovh-cfo.jpg",
+   "photo_alt": "Site OVHcloud à Roubaix",
+   "piste": "Deux pistes : la DAF sortante Stéphanie Besnier, et le poste de DAF groupe qui se libère chez Socotec (société non cotée).",
+   "region": "Hauts-de-France",
+   "resume": "Ancien directeur financier groupe de Socotec (et passé par Kereis, JCDecaux et Valeo), il succède à Stéphanie Besnier et entre au comité exécutif, dans une série de nominations à la direction.",
+   "secteur": "Tech-Logiciels",
+   "source": "Option Finance",
+   "titre": "OVHcloud nomme Jean-François Landry directeur financier",
+   "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-01-une-salve-de-nominations-a-la-direction-dovh.html"
+  },
+  {
+   "ajout": 1797192500011,
+   "categorie": "nomination",
+   "credit": "Croquant · CC BY-SA 3.0 · Wikimedia Commons",
+   "date": "2026-12-02",
+   "entreprises": [
+    "Ministère de l'Agriculture"
+   ],
+   "id": "2026-12-02-dgpe-halliez",
+   "personnes": [
+    {
+     "nom": "Grégoire Halliez",
+     "poste": "DG de la performance économique et environnementale des entreprises"
+    },
+    {
+     "nom": "Serge Lhermitte",
+     "poste": "prédécesseur"
+    }
+   ],
+   "photo": "photos/2026-12-02-dgpe-halliez.jpg",
+   "photo_alt": "Hôtel de Villeroy, siège du ministère de l'Agriculture",
+   "region": "Île-de-France",
+   "resume": "L'ancien directeur de cabinet d'Annie Genevard prend cette direction du ministère de l'Agriculture, à la place de Serge Lhermitte.",
+   "secteur": "Public",
+   "source": "Acteurs publics",
+   "titre": "Grégoire Halliez nommé directeur général de la DGPE",
+   "url": "https://acteurspublics.fr/nomination/lancien-dircab-dannie-genevard-promu-directeur-dadministration-centrale/"
+  },
+  {
+   "ajout": 1797192500010,
+   "categorie": "levee",
+   "credit": "BobVillars · CC BY-SA 4.0 · Wikimedia Commons",
+   "date": "2026-12-07",
+   "entreprises": [
+    "French Tech"
+   ],
+   "id": "2026-12-07-levees-s49",
+   "liens": [
+    {
+     "source": "Journal du Net",
+     "titre": "680 M€ levés en novembre par les start-up françaises",
+     "url": "https://www.journaldunet.com/start-up/1559635-les-start-up-francaises-ont-leve-680-millions-d-euros-en-novembre/"
+    }
+   ],
+   "photo": "photos/2026-12-07-levees-s49.jpg",
+   "photo_alt": "Espace de startups à Station F, Paris",
+   "piste": "Une startup qui vient de lever recrute dans les mois qui suivent : c'est la liste des boîtes à démarcher.",
+   "region": "France",
+   "resume": "Le récap hebdo des tours de table de la French Tech.",
+   "secteur": "Startups",
+   "source": "Les Pépites Tech",
+   "titre": "186,6 M€ levés par les startups françaises en semaine 49",
+   "url": "https://lespepitestech.com/node/35513"
+  },
+  {
+   "ajout": 1797192500009,
+   "categorie": "nomination",
+   "credit": "Mbzt · CC BY 3.0 · Wikimedia Commons",
+   "date": "2026-12-09",
+   "entreprises": [
+    "Ministère de la Culture"
+   ],
+   "id": "2026-12-09-chaumuzeau-dglflf",
+   "personnes": [
+    {
+     "nom": "Anthony Chaumuzeau",
+     "poste": "délégué général à la langue française et aux langues de France"
+    },
+    {
+     "nom": "Paul de Sinety",
+     "poste": "prédécesseur"
+    }
+   ],
+   "photo": "photos/2026-12-09-chaumuzeau-dglflf.jpg",
+   "photo_alt": "Ministère de la Culture, Palais-Royal à Paris",
+   "region": "Île-de-France",
+   "resume": "Cet ingénieur des mines, ancien conseiller ministériel, remplace Paul de Sinety au ministère de la Culture.",
+   "secteur": "Public",
+   "source": "Acteurs publics",
+   "titre": "Anthony Chaumuzeau prend la délégation générale à la langue française",
+   "url": "https://acteurspublics.fr/nomination/un-ancien-conseiller-ministeriel-nomme-delegue-general-a-la-langue-francaise/"
   },
   {
    "ajout": 1797192500008,
@@ -403,6 +1418,7 @@
     "Kenjo",
     "Agyn"
    ],
+   "id": "2026-12-10-factorial-kenjo",
    "liens": [
     {
      "source": "Dealroom",
@@ -441,8 +1457,7 @@
    "secteur": "Tech-Logiciels",
    "source": "FrenchWeb",
    "titre": "Factorial rachète Kenjo et Agyn et lance un labo IA",
-   "url": "https://www.frenchweb.fr/breaking-news/factorial-signe-un-accord-pour-racheter-kenjo-et-acquiert-agyn-pour-lancer-son-laboratoire-d-ia/91f1200b-75b8-49b5-972e-a1ba2512340c",
-   "id": "2026-12-10-factorial-kenjo"
+   "url": "https://www.frenchweb.fr/breaking-news/factorial-signe-un-accord-pour-racheter-kenjo-et-acquiert-agyn-pour-lancer-son-laboratoire-d-ia/91f1200b-75b8-49b5-972e-a1ba2512340c"
   },
   {
    "ajout": 1797192500007,
@@ -454,6 +1469,7 @@
     "Avio",
     "Iceye"
    ],
+   "id": "2026-12-10-leonardo-avio",
    "photo": "photos/2026-12-10-leonardo-avio.jpg",
    "photo_alt": "Décollage d'une fusée Vega à Kourou",
    "region": "International",
@@ -461,8 +1477,7 @@
    "secteur": "Défense-Spatial",
    "source": "Boursorama (Reuters)",
    "titre": "Bataille pour le fabricant de fusées Avio",
-   "url": "https://www.boursorama.com/bourse/actualites/offres-du-jour-fusions-et-acquisitions-15866416b6e11a4a8dc7f634a5b14535",
-   "id": "2026-12-10-leonardo-avio"
+   "url": "https://www.boursorama.com/bourse/actualites/offres-du-jour-fusions-et-acquisitions-15866416b6e11a4a8dc7f634a5b14535"
   },
   {
    "ajout": 1797192500006,
@@ -473,6 +1488,7 @@
     "Aether Financial Services",
     "Canopée Associés"
    ],
+   "id": "2026-12-10-aether-canopee",
    "liens": [
     {
      "source": "CFNEWS",
@@ -499,8 +1515,7 @@
    "secteur": "Banque-Finance",
    "source": "Fiscalonline",
    "titre": "Aether Financial Services finalise le rachat de Canopée Associés",
-   "url": "https://fiscalonline.com/on-en-parle/stephenson-harwood-conseille-aether-acquisition-canopee",
-   "id": "2026-12-10-aether-canopee"
+   "url": "https://fiscalonline.com/on-en-parle/stephenson-harwood-conseille-aether-acquisition-canopee"
   },
   {
    "ajout": 1797192500005,
@@ -513,6 +1528,7 @@
     "AFT",
     "UBI-FLEX"
    ],
+   "id": "2026-12-10-rubix",
    "personnes": [
     {
      "nom": "Alexandre Labasse",
@@ -526,8 +1542,44 @@
    "secteur": "Industrie",
    "source": "Bearing News",
    "titre": "Rubix rachète ATI, AFT et UBI-FLEX dans l'assemblage",
-   "url": "https://www.bearing-news.com/rubix-strengthens-its-essembly-expertise-with-the-acquisition-of-ati-aft-and-ubi-flex/",
-   "id": "2026-12-10-rubix"
+   "url": "https://www.bearing-news.com/rubix-strengthens-its-essembly-expertise-with-the-acquisition-of-ati-aft-and-ubi-flex/"
+  },
+  {
+   "ajout": 1797192500004,
+   "categorie": "fusion",
+   "credit": "Boubloub · CC0 · Wikimedia Commons",
+   "date": "2026-12-08",
+   "entreprises": [
+    "BDO France",
+    "ELIDE"
+   ],
+   "id": "2026-12-10-bdo-elide",
+   "liens": [
+    {
+     "source": "CFNEWS",
+     "titre": "BDO France se renforce auprès des gestionnaires d'actifs",
+     "url": "https://www.cfnews.net/L-actualite/M-A-Corporate/Operations/100/BDO-France-se-renforce-aupres-des-gestionnaires-d-actifs-764523"
+    }
+   ],
+   "personnes": [
+    {
+     "nom": "Pierre Seguin",
+     "poste": "fondateur d'ELIDE, devient associé chez BDO France"
+    },
+    {
+     "nom": "Arnaud Naudan",
+     "poste": "président du directoire de BDO France"
+    }
+   ],
+   "photo": "photos/2026-12-10-bdo-elide.jpg",
+   "photo_alt": "Immeuble de bureaux avenue Kléber, Paris",
+   "piste": "BDO achète en rafale (Blueway, Wise Advisory, Ici&Demain, ELIDE) : besoins probables en associés et managers spécialisés asset management.",
+   "region": "Île-de-France",
+   "resume": "C'est le 4e rapprochement de BDO France en six mois. ELIDE (25 collaborateurs, 3 M€ de CA) travaille surtout pour des sociétés de gestion d'actifs.",
+   "secteur": "Audit-Conseil",
+   "source": "Finyear",
+   "titre": "BDO France rachète le cabinet ELIDE",
+   "url": "https://finyear.com/bdo-france-rachete-elide-4e-acquisition-en-6-mois-dans-lasset-management/"
   },
   {
    "ajout": 1797192500003,
@@ -538,6 +1590,7 @@
     "Virage Conseil",
     "SIG France"
    ],
+   "id": "2026-12-10-virage-conseil-sig",
    "personnes": [
     {
      "nom": "Olivier Rome",
@@ -552,247 +1605,7 @@
    "secteur": "Audit-Conseil",
    "source": "Le Télégramme",
    "titre": "Virage Conseil (Lorient) rachète Service Innovation Group France",
-   "url": "https://www.titrespresse.com/32409942603/virage-conseil-group",
-   "id": "2026-12-10-virage-conseil-sig"
-  },
-  {
-   "ajout": 1797192500001,
-   "categorie": "acquisition",
-   "credit": "Jiří Sedláček · CC BY-SA 4.0 · Wikimedia Commons",
-   "date": "2026-12-10",
-   "entreprises": [
-    "Vinci",
-    "OHLA ŽS"
-   ],
-   "photo": "photos/2026-12-10-vinci-ohla.jpg",
-   "photo_alt": "Chantier ferroviaire en République tchèque",
-   "piste": "Intégration à venir : besoins probables en managers pays et en directeurs des opérations en Europe centrale.",
-   "region": "International",
-   "resume": "Vinci Construction renforce son implantation en Tchéquie et en Slovaquie. L'opération doit encore être validée par les autorités, pour une finalisation prévue en 2027.",
-   "secteur": "BTP-Immobilier",
-   "source": "Communiqué Vinci (GlobeNewswire)",
-   "titre": "Vinci rachète OHLA ŽS en République tchèque",
-   "url": "https://www.globenewswire.com/news-release/2026/12/10/3419475/0/fr/vinci-renforce-sa-position-de-leader-des-infrastructures-en-r%C3%A9publique-tch%C3%A8que-avec-l-acquisition-d-ohla-%C5%BEs.html",
-   "id": "2026-12-10-vinci-ohla"
-  },
-  {
-   "ajout": 1797235461522,
-   "categorie": "pe",
-   "date": "2026-12-09",
-   "entreprises": [
-    "UI Investissement",
-    "Saph",
-    "Bpifrance"
-   ],
-   "focus": [],
-   "personnes": [],
-   "piste": "Troisième LBO d'une PME tech : la direction financière sera mise sous pression (reporting fonds, dette) — profil DAF de PME sous LBO à proposer.",
-   "region": "France",
-   "resume": "L'intégrateur de solutions IT et télécom, environ 33 M€ de revenus, finalise la transmission engagée en 2021 avec UI Investissement et Bpifrance à son capital.",
-   "secteur": "Tech-Logiciels",
-   "source": "CFNEWS",
-   "titre": "Le groupe Saph (ex-Saphelec) signe un LBO ter avec UI Investissement",
-   "url": "https://www.cfnews.net/L-actualite/LBO/Operations/LBO-ter/Le-groupe-Saph-se-connecte-a-un-LBO-ter-764704",
-   "id": "2026-12-09-saph-lbo"
-  },
-  {
-   "ajout": 1797235461517,
-   "categorie": "juridique",
-   "date": "2026-12-09",
-   "entreprises": [
-    "Christian Dior SE",
-    "LVMH"
-   ],
-   "focus": [
-    "luxe"
-   ],
-   "liens": [
-    {
-     "source": "Option Finance",
-     "titre": "Christian Dior renouvelle son conseil avant la réorganisation d'Agache",
-     "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-10-07-christian-dior-renouvelle-son-conseil-avant-la-reorganisation-dagache.html"
-    }
-   ],
-   "personnes": [
-    {
-     "nom": "Tony Estanguet",
-     "poste": "Candidat au conseil de surveillance, Christian Dior SE"
-    },
-    {
-     "nom": "Xavier Musca",
-     "poste": "Candidat au conseil de surveillance, Christian Dior SE"
-    },
-    {
-     "nom": "Laurent Mignon",
-     "poste": "Candidat au conseil de surveillance, Christian Dior SE"
-    }
-   ],
-   "piste": "Changement de forme juridique de la holding de contrôle de LVMH : gros chantier pour les équipes juridiques et corporate du groupe, et les cabinets qui l'accompagnent.",
-   "region": "Île-de-France",
-   "resume": "La holding du groupe Arnault, qui doit se transformer en société en commandite par actions, propose huit membres au conseil de surveillance, dont Tony Estanguet, Xavier Musca et Laurent Mignon.",
-   "secteur": "Luxe-Mode",
-   "source": "Communiqué Christian Dior SE (via Trivano)",
-   "titre": "Christian Dior SE dévoile son futur conseil de surveillance avant l'AG du 30 décembre",
-   "url": "https://www.trivano.com/persbericht/781438-781438.html",
-   "id": "2026-12-09-christian-dior-conseil"
-  },
-  {
-   "ajout": 1797235461514,
-   "categorie": "nomination",
-   "cotee": false,
-   "date": "2026-12-09",
-   "entreprises": [
-    "Kerogo Finance"
-   ],
-   "focus": [
-    "daf"
-   ],
-   "personnes": [
-    {
-     "nom": "Priscilla Dubourdieu",
-     "poste": "CFO, Kerogo Finance"
-    }
-   ],
-   "piste": "Consolidateur en forte croissance par acquisitions : besoins probables en contrôle de gestion, consolidation et DJ à mesure que le groupe intègre de nouveaux cabinets.",
-   "region": "Île-de-France",
-   "resume": "Le groupe d'expertise comptable, passé de 57 à près de 100 M€ de chiffre d'affaires en un an, lui confie la structuration de sa fonction finance autour d'une plateforme commune dopée à l'IA.",
-   "secteur": "Audit-Conseil",
-   "source": "Yahoo Finance (PR Newswire)",
-   "titre": "Kerogo Finance recrute Priscilla Dubourdieu comme CFO",
-   "url": "https://fr.finance.yahoo.com/actualites/kerogo-finance-poursuit-trajectoire-croissance-073000670.html",
-   "id": "2026-12-09-kerogo-cfo"
-  },
-  {
-   "ajout": 1797235461511,
-   "categorie": "nomination",
-   "date": "2026-12-09",
-   "entreprises": [
-    "King & Spalding"
-   ],
-   "focus": [
-    "avocats"
-   ],
-   "personnes": [
-    {
-     "nom": "Agnès Bizard",
-     "poste": "Associée arbitrage international, King & Spalding"
-    }
-   ],
-   "piste": "Promotion interne en arbitrage : le bureau va devoir renforcer ses rangs de collaborateurs seniors sous sa nouvelle associée.",
-   "region": "Île-de-France",
-   "resume": "Spécialiste de l'arbitrage international (investissement, construction, énergie et mines), elle devient au 1er janvier 2027 la 19e associée du bureau parisien.",
-   "secteur": "Juridique",
-   "source": "Le Monde du Droit",
-   "titre": "King & Spalding promeut Agnès Bizard associée à Paris",
-   "url": "https://www.lemondedudroit.fr/nominations/106973-agnes-bizard-promue-associee-king-spalding-a-paris.html",
-   "id": "2026-12-09-bizard-king-spalding"
-  },
-  {
-   "ajout": 1797235461510,
-   "categorie": "nomination",
-   "date": "2026-12-09",
-   "entreprises": [
-    "Gide Loyrette Nouel"
-   ],
-   "focus": [
-    "avocats"
-   ],
-   "personnes": [
-    {
-     "nom": "Judith Rousvoal",
-     "poste": "Associée, Gide Loyrette Nouel"
-    }
-   ],
-   "piste": "Départ d'une associée finance structurée chez son précédent cabinet : son équipe de collaborateurs peut être ouverte à un mouvement.",
-   "region": "Île-de-France",
-   "resume": "Spécialiste de titrisation et de financements structurés, passée par Freshfields et Orrick, elle rejoint Gide à Paris en qualité d'associée, là où elle avait commencé sa carrière.",
-   "secteur": "Juridique",
-   "source": "Le Monde du Droit",
-   "titre": "Judith Rousvoal revient chez Gide comme associée",
-   "url": "https://www.lemondedudroit.fr/nominations/106966-judith-rousvoal-rejoint-gide.html",
-   "id": "2026-12-09-rousvoal-gide"
-  },
-  {
-   "ajout": 1797196300001,
-   "categorie": "nomination",
-   "credit": "Moonik · CC BY-SA 3.0 · Wikimedia Commons",
-   "date": "2026-12-09",
-   "entreprises": [
-    "Ministère de la Justice"
-   ],
-   "focus": [
-    "dj"
-   ],
-   "liens": [
-    {
-     "source": "Acteurs publics",
-     "titre": "Le chef du pôle justice du cabinet Lecornu va être promu directeur d'administration centrale",
-     "url": "https://acteurspublics.fr/nomination/le-chef-du-pole-justice-du-cabinet-lecornu-promu-directeur-dadministration-centrale/"
-    }
-   ],
-   "personnes": [
-    {
-     "nom": "Nicolas Hennebelle",
-     "poste": "directeur des affaires criminelles et des grâces"
-    }
-   ],
-   "photo": "photos/2026-12-09-hennebelle-dacg.jpg",
-   "photo_alt": "Ministère de la Justice, place Vendôme",
-   "piste": "Son départ libère le poste de conseiller justice à Matignon ; mouvements à suivre dans les directions juridiques publiques.",
-   "region": "Île-de-France",
-   "resume": "Ce magistrat, jusqu'ici chef du pôle justice au cabinet du Premier ministre, prendra la tête de la DACG au ministère de la Justice à partir du 4 janvier.",
-   "secteur": "Public",
-   "source": "Lexis Veille",
-   "titre": "Nicolas Hennebelle nommé directeur des affaires criminelles et des grâces",
-   "url": "https://www.lexisveille.fr/nicolas-hennebelle-est-nomme-directeur-des-affaires-criminelles-et-des-graces",
-   "id": "2026-12-09-hennebelle-dacg"
-  },
-  {
-   "ajout": 1797196100002,
-   "categorie": "restructuration",
-   "credit": "Erik Stattin · CC BY-SA 2.0 · Wikimedia Commons",
-   "date": "2026-12-09",
-   "entreprises": [
-    "Spotify"
-   ],
-   "photo": "photos/2026-12-09-spotify-reorganisation.jpg",
-   "photo_alt": "Siège de Spotify à Stockholm",
-   "piste": "Des profils produit, data et marketing tech vont arriver sur le marché, y compris en Europe.",
-   "region": "International",
-   "resume": "Le leader du streaming musical lance une réorganisation qui touche environ 5 % de ses effectifs, et envisage déjà d'autres suppressions en 2027.",
-   "secteur": "Médias-Télécoms",
-   "source": "Siècle Digital",
-   "titre": "Spotify supprime environ 400 postes",
-   "url": "https://siecledigital.fr/2026/12/10/spotify-lance-une-vaste-reorganisation-et-se-separe-de-400-salaries/",
-   "id": "2026-12-09-spotify-reorganisation"
-  },
-  {
-   "ajout": 1797192500009,
-   "categorie": "nomination",
-   "credit": "Mbzt · CC BY 3.0 · Wikimedia Commons",
-   "date": "2026-12-09",
-   "entreprises": [
-    "Ministère de la Culture"
-   ],
-   "personnes": [
-    {
-     "nom": "Anthony Chaumuzeau",
-     "poste": "délégué général à la langue française et aux langues de France"
-    },
-    {
-     "nom": "Paul de Sinety",
-     "poste": "prédécesseur"
-    }
-   ],
-   "photo": "photos/2026-12-09-chaumuzeau-dglflf.jpg",
-   "photo_alt": "Ministère de la Culture, Palais-Royal à Paris",
-   "region": "Île-de-France",
-   "resume": "Cet ingénieur des mines, ancien conseiller ministériel, remplace Paul de Sinety au ministère de la Culture.",
-   "secteur": "Public",
-   "source": "Acteurs publics",
-   "titre": "Anthony Chaumuzeau prend la délégation générale à la langue française",
-   "url": "https://acteurspublics.fr/nomination/un-ancien-conseiller-ministeriel-nomme-delegue-general-a-la-langue-francaise/",
-   "id": "2026-12-09-chaumuzeau-dglflf"
+   "url": "https://www.titrespresse.com/32409942603/virage-conseil-group"
   },
   {
    "ajout": 1797192500002,
@@ -805,6 +1618,7 @@
     "M6",
     "CMA CGM"
    ],
+   "id": "2026-12-10-tf1-m6",
    "liens": [
     {
      "source": "CB News",
@@ -840,8 +1654,27 @@
    "secteur": "Médias-Télécoms",
    "source": "La Réclame",
    "titre": "TF1 relance son projet de rachat de M6",
-   "url": "https://lareclame.fr/tf1-m6-rachat-344900",
-   "id": "2026-12-10-tf1-m6"
+   "url": "https://lareclame.fr/tf1-m6-rachat-344900"
+  },
+  {
+   "ajout": 1797192500001,
+   "categorie": "acquisition",
+   "credit": "Jiří Sedláček · CC BY-SA 4.0 · Wikimedia Commons",
+   "date": "2026-12-10",
+   "entreprises": [
+    "Vinci",
+    "OHLA ŽS"
+   ],
+   "id": "2026-12-10-vinci-ohla",
+   "photo": "photos/2026-12-10-vinci-ohla.jpg",
+   "photo_alt": "Chantier ferroviaire en République tchèque",
+   "piste": "Intégration à venir : besoins probables en managers pays et en directeurs des opérations en Europe centrale.",
+   "region": "International",
+   "resume": "Vinci Construction renforce son implantation en Tchéquie et en Slovaquie. L'opération doit encore être validée par les autorités, pour une finalisation prévue en 2027.",
+   "secteur": "BTP-Immobilier",
+   "source": "Communiqué Vinci (GlobeNewswire)",
+   "titre": "Vinci rachète OHLA ŽS en République tchèque",
+   "url": "https://www.globenewswire.com/news-release/2026/12/10/3419475/0/fr/vinci-renforce-sa-position-de-leader-des-infrastructures-en-r%C3%A9publique-tch%C3%A8que-avec-l-acquisition-d-ohla-%C5%BEs.html"
   },
   {
    "ajout": 1797192500000,
@@ -857,6 +1690,7 @@
    "focus": [
     "daf"
    ],
+   "id": "2026-12-09-accor-gouvernance",
    "liens": [
     {
      "source": "L'Écho touristique (AFP)",
@@ -908,457 +1742,8 @@
    "secteur": "Hôtellerie-Tourisme",
    "source": "Option Finance",
    "titre": "Accor nomme trois directeurs généraux adjoints et change de directeur financier",
-   "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-09-evolutions-au-sein-de-lorganisation-du-groupe-accor.html",
-   "id": "2026-12-09-accor-gouvernance"
-  },
-  {
-   "ajout": 1797235461518,
-   "categorie": "nomination",
-   "date": "2026-12-08",
-   "entreprises": [
-    "Galeries Lafayette",
-    "Louis Pion",
-    "Royal Quartz"
-   ],
-   "focus": [
-    "luxe"
-   ],
-   "personnes": [
-    {
-     "nom": "Natacha Raab",
-     "poste": "Directrice générale, Louis Pion et Galeries Lafayette Royal Quartz"
-    }
-   ],
-   "piste": "Nouvelle dirigeante venue de LVMH : elle va probablement constituer son comité de direction (finance, achats, retail) dans les prochains mois.",
-   "region": "Île-de-France",
-   "resume": "Forte de 27 ans d'expérience dans les maisons du groupe LVMH, elle est nommée directrice générale du pôle joaillerie-horlogerie du groupe Galeries Lafayette.",
-   "secteur": "Luxe-Mode",
-   "source": "FashionNetwork",
-   "titre": "Natacha Raab prend la tête de Louis Pion et Galeries Lafayette Royal Quartz",
-   "url": "https://fr.fashionnetwork.com/news/Natacha-raab-nommee-directrice-generale-de-louis-pion-et-galeries-lafayette-royal-quartz,1891475.html",
-   "id": "2026-12-08-raab-galeries-lafayette"
-  },
-  {
-   "ajout": 1797196100003,
-   "categorie": "resultats",
-   "credit": "Dietmar Rabich · CC BY-SA 4.0 · Wikimedia Commons",
-   "date": "2026-12-08",
-   "entreprises": [
-    "Volkswagen"
-   ],
-   "photo": "photos/2026-12-08-volkswagen-avertissement.jpg",
-   "photo_alt": "Usine Volkswagen de Wolfsburg",
-   "piste": "Deux avertissements d'affilée mettent la direction sous pression : changements au top management et chez les fournisseurs français à surveiller.",
-   "region": "International",
-   "resume": "Moins de trois mois après un premier avertissement en septembre, le constructeur allemand révise encore ses perspectives, sur fond de réductions d'effectifs.",
-   "secteur": "Industrie",
-   "source": "Option Finance",
-   "titre": "Nouvel avertissement sur résultats pour Volkswagen",
-   "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-09-achats-a-bon-compte-sur-vw-malgre-un-nouvel-avertissement.html",
-   "id": "2026-12-08-volkswagen-avertissement"
-  },
-  {
-   "ajout": 1797192500004,
-   "categorie": "fusion",
-   "credit": "Boubloub · CC0 · Wikimedia Commons",
-   "date": "2026-12-08",
-   "entreprises": [
-    "BDO France",
-    "ELIDE"
-   ],
-   "liens": [
-    {
-     "source": "CFNEWS",
-     "titre": "BDO France se renforce auprès des gestionnaires d'actifs",
-     "url": "https://www.cfnews.net/L-actualite/M-A-Corporate/Operations/100/BDO-France-se-renforce-aupres-des-gestionnaires-d-actifs-764523"
-    }
-   ],
-   "personnes": [
-    {
-     "nom": "Pierre Seguin",
-     "poste": "fondateur d'ELIDE, devient associé chez BDO France"
-    },
-    {
-     "nom": "Arnaud Naudan",
-     "poste": "président du directoire de BDO France"
-    }
-   ],
-   "photo": "photos/2026-12-10-bdo-elide.jpg",
-   "photo_alt": "Immeuble de bureaux avenue Kléber, Paris",
-   "piste": "BDO achète en rafale (Blueway, Wise Advisory, Ici&Demain, ELIDE) : besoins probables en associés et managers spécialisés asset management.",
-   "region": "Île-de-France",
-   "resume": "C'est le 4e rapprochement de BDO France en six mois. ELIDE (25 collaborateurs, 3 M€ de CA) travaille surtout pour des sociétés de gestion d'actifs.",
-   "secteur": "Audit-Conseil",
-   "source": "Finyear",
-   "titre": "BDO France rachète le cabinet ELIDE",
-   "url": "https://finyear.com/bdo-france-rachete-elide-4e-acquisition-en-6-mois-dans-lasset-management/",
-   "id": "2026-12-10-bdo-elide"
-  },
-  {
-   "ajout": 1797235461520,
-   "categorie": "pe",
-   "date": "2026-12-07",
-   "entreprises": [
-    "Siparex",
-    "SLM"
-   ],
-   "focus": [],
-   "personnes": [],
-   "piste": "Premier investisseur financier : la PME va devoir structurer sa fonction finance (reporting, DAF) pour répondre aux exigences d'un fonds.",
-   "region": "Auvergne-Rhône-Alpes",
-   "resume": "Le spécialiste de la vidéoprotection, créé il y a 22 ans, ouvre pour la première fois son capital : Siparex investit 7 M€ en minoritaire via Siparex Entrepreneurs 6.",
-   "secteur": "Industrie",
-   "source": "CFNEWS",
-   "titre": "Siparex entre au capital du lyonnais SLM",
-   "url": "https://www.cfnews.net/L-actualite/LBO/Operations/OBO/Un-OBO-dans-le-champ-de-vision-de-SLM-762872",
-   "id": "2026-12-07-siparex-slm"
-  },
-  {
-   "ajout": 1797196200001,
-   "categorie": "acquisition",
-   "credit": "Zairon · CC BY-SA 3.0 · Wikimedia Commons",
-   "date": "2026-12-07",
-   "entreprises": [
-    "Altamount",
-    "Infosoft"
-   ],
-   "personnes": [
-    {
-     "nom": "Dean Marti",
-     "poste": "vendeur"
-    },
-    {
-     "nom": "Daniel Jossen",
-     "poste": "vendeur"
-    }
-   ],
-   "photo": "photos/2026-12-07-altamount-infosoft.jpg",
-   "photo_alt": "Vue de Lausanne",
-   "piste": "Les fondateurs vendeurs sortent : la direction d'Infosoft va probablement être renouvelée ou renforcée.",
-   "region": "Suisse",
-   "resume": "Le spécialiste suisse des logiciels pour les transports publics passe sous le contrôle d'Altamount ; l'opération a été bouclée le 7 décembre, sans montant communiqué.",
-   "secteur": "Tech-Logiciels",
-   "source": "Dealroom",
-   "titre": "Altamount rachète l'éditeur suisse Infosoft",
-   "url": "https://dealroom.co/news/180508-altamount-buys-swiss-transit-software-firm-infosoft-to-grow-european-gro/",
-   "id": "2026-12-07-altamount-infosoft"
-  },
-  {
-   "ajout": 1797192500010,
-   "categorie": "levee",
-   "credit": "BobVillars · CC BY-SA 4.0 · Wikimedia Commons",
-   "date": "2026-12-07",
-   "entreprises": [
-    "French Tech"
-   ],
-   "liens": [
-    {
-     "source": "Journal du Net",
-     "titre": "680 M€ levés en novembre par les start-up françaises",
-     "url": "https://www.journaldunet.com/start-up/1559635-les-start-up-francaises-ont-leve-680-millions-d-euros-en-novembre/"
-    }
-   ],
-   "photo": "photos/2026-12-07-levees-s49.jpg",
-   "photo_alt": "Espace de startups à Station F, Paris",
-   "piste": "Une startup qui vient de lever recrute dans les mois qui suivent : c'est la liste des boîtes à démarcher.",
-   "region": "France",
-   "resume": "Le récap hebdo des tours de table de la French Tech.",
-   "secteur": "Startups",
-   "source": "Les Pépites Tech",
-   "titre": "186,6 M€ levés par les startups françaises en semaine 49",
-   "url": "https://lespepitestech.com/node/35513",
-   "id": "2026-12-07-levees-s49"
-  },
-  {
-   "ajout": 1797196100004,
-   "categorie": "restructuration",
-   "credit": "Mbzt · CC BY 3.0 · Wikimedia Commons",
-   "date": "2026-12-03",
-   "entreprises": [
-    "BNP Paribas"
-   ],
-   "photo": "photos/2026-12-03-bnp-paribas-cib.jpg",
-   "photo_alt": "Boulevard des Italiens, siège historique de BNP Paribas à Paris",
-   "piste": "Banquiers d'affaires et profils RH seniors potentiellement à l'écoute : à approcher avant le plan stratégique de février.",
-   "region": "Île-de-France",
-   "resume": "Le projet a été présenté au CSE central le 3 décembre. Selon la CFDT, 100 postes RH seraient aussi transférés au Portugal. Nouveau plan stratégique attendu en février.",
-   "secteur": "Banque-Finance",
-   "source": "MoneyVox",
-   "titre": "BNP Paribas prévoit 120 suppressions de postes dans sa banque d'investissement en France",
-   "url": "https://www.moneyvox.fr/banque/actualites/111692/bnp-paribas-prevoit-de-supprimer-120-postes-dans-sa-banque-investissement-en-france",
-   "id": "2026-12-03-bnp-paribas-cib"
-  },
-  {
-   "ajout": 1797192500011,
-   "categorie": "nomination",
-   "credit": "Croquant · CC BY-SA 3.0 · Wikimedia Commons",
-   "date": "2026-12-02",
-   "entreprises": [
-    "Ministère de l'Agriculture"
-   ],
-   "personnes": [
-    {
-     "nom": "Grégoire Halliez",
-     "poste": "DG de la performance économique et environnementale des entreprises"
-    },
-    {
-     "nom": "Serge Lhermitte",
-     "poste": "prédécesseur"
-    }
-   ],
-   "photo": "photos/2026-12-02-dgpe-halliez.jpg",
-   "photo_alt": "Hôtel de Villeroy, siège du ministère de l'Agriculture",
-   "region": "Île-de-France",
-   "resume": "L'ancien directeur de cabinet d'Annie Genevard prend cette direction du ministère de l'Agriculture, à la place de Serge Lhermitte.",
-   "secteur": "Public",
-   "source": "Acteurs publics",
-   "titre": "Grégoire Halliez nommé directeur général de la DGPE",
-   "url": "https://acteurspublics.fr/nomination/lancien-dircab-dannie-genevard-promu-directeur-dadministration-centrale/",
-   "id": "2026-12-02-dgpe-halliez"
-  },
-  {
-   "ajout": 1797196400001,
-   "categorie": "nomination",
-   "credit": "iMahesh · CC BY-SA 4.0 · Wikimedia Commons",
-   "date": "2026-12-01",
-   "entreprises": [
-    "Richemont",
-    "Delvaux"
-   ],
-   "focus": [
-    "luxe"
-   ],
-   "personnes": [
-    {
-     "nom": "Yanina Novitskaya",
-     "poste": "directrice générale de Delvaux"
-    },
-    {
-     "nom": "Philippe Fortunato",
-     "poste": "directeur général des Maisons Mode et Accessoires de Richemont"
-    }
-   ],
-   "photo": "photos/2026-12-01-delvaux-novitskaya.jpg",
-   "photo_alt": "Galeries Royales Saint-Hubert à Bruxelles",
-   "piste": "Nouvelle DG venue de Cartier : son équipe de direction à Bruxelles risque d'être remaniée, et un poste se libère chez Cartier.",
-   "region": "International",
-   "resume": "Passée par Cartier, elle dirige depuis le 1er décembre la maison belge de maroquinerie, rattachée à Philippe Fortunato, patron des maisons Mode et Accessoires de Richemont.",
-   "secteur": "Luxe-Mode",
-   "source": "Journal du Luxe",
-   "titre": "Yanina Novitskaya prend la direction générale de Delvaux (Richemont)",
-   "url": "https://www.journalduluxe.fr/fr/mode/delvaux-nomme-sa-nouvelle-directrice-generale",
-   "id": "2026-12-01-delvaux-novitskaya"
-  },
-  {
-   "ajout": 1797196200000,
-   "categorie": "nomination",
-   "credit": "Ank Kumar · CC BY-SA 4.0 · Wikimedia Commons",
-   "date": "2026-12-01",
-   "entreprises": [
-    "Forvis Mazars"
-   ],
-   "personnes": [
-    {
-     "nom": "Antonio Rubino",
-     "poste": "CEO et président du conseil d'administration de Forvis Mazars en Suisse"
-    },
-    {
-     "nom": "Angelo Accardi",
-     "poste": "DACH Head of Strategic Growth, ancien CEO"
-    }
-   ],
-   "photo": "photos/2026-12-01-forvis-mazars-suisse.jpg",
-   "photo_alt": "Paradeplatz, quartier financier de Zurich",
-   "piste": "Un nouveau CEO venu du Financial Advisory recompose souvent son comité de direction : associés M&A et audit à suivre.",
-   "region": "Suisse",
-   "resume": "Il devient CEO et président du conseil d'administration au 1er décembre. Son prédécesseur Angelo Accardi passe à un rôle de croissance stratégique pour la zone DACH.",
-   "secteur": "Audit-Conseil",
-   "source": "Communiqué Forvis Mazars Suisse",
-   "titre": "Antonio Rubino prend la tête de Forvis Mazars en Suisse",
-   "url": "https://www.forvismazars.com/ch/fr/insights/presse/communiques-de-presse/evolution-de-la-direction",
-   "id": "2026-12-01-forvis-mazars-suisse"
-  },
-  {
-   "ajout": 1797192500013,
-   "categorie": "nomination",
-   "credit": "Corboz, André · CC BY-SA 4.0 · Wikimedia Commons",
-   "date": "2026-12-01",
-   "entreprises": [
-    "Société Générale"
-   ],
-   "photo": "photos/2026-12-01-socgen-ameriques.jpg",
-   "photo_alt": "Tours Société Générale à La Défense",
-   "region": "International",
-   "resume": "Les nominations prennent effet au 1er janvier 2027.",
-   "secteur": "Banque-Finance",
-   "source": "Option Finance",
-   "titre": "Société Générale nomme trois responsables sur les Amériques",
-   "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-01-societe-generale-nomme-trois-responsables-dans-les-ameriques.html",
-   "id": "2026-12-01-socgen-ameriques"
-  },
-  {
-   "ajout": 1797192500012,
-   "categorie": "nomination",
-   "cotee": true,
-   "credit": "Velvet · CC BY-SA 4.0 · Wikimedia Commons",
-   "date": "2026-12-01",
-   "entreprises": [
-    "OVHcloud"
-   ],
-   "focus": [
-    "daf"
-   ],
-   "liens": [
-    {
-     "source": "Idéal Investisseur",
-     "titre": "OVH Groupe : nouveau directeur financier et un ex-colonel recruté pour la défense",
-     "url": "https://www.ideal-investisseur.fr/actions-b/ovh-groupe-nouveau-directeur-financier-et-un-ex-colonel-recrute-pour-la-defense/30612.html"
-    }
-   ],
-   "personnes": [
-    {
-     "nom": "Jean-François Landry",
-     "poste": "directeur financier d'OVHcloud, ex-DAF groupe de Socotec"
-    },
-    {
-     "nom": "Stéphanie Besnier",
-     "poste": "directrice financière sortante"
-    }
-   ],
-   "photo": "photos/2026-12-01-ovh-cfo.jpg",
-   "photo_alt": "Site OVHcloud à Roubaix",
-   "piste": "Deux pistes : la DAF sortante Stéphanie Besnier, et le poste de DAF groupe qui se libère chez Socotec (société non cotée).",
-   "region": "Hauts-de-France",
-   "resume": "Ancien directeur financier groupe de Socotec (et passé par Kereis, JCDecaux et Valeo), il succède à Stéphanie Besnier et entre au comité exécutif, dans une série de nominations à la direction.",
-   "secteur": "Tech-Logiciels",
-   "source": "Option Finance",
-   "titre": "OVHcloud nomme Jean-François Landry directeur financier",
-   "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-01-une-salve-de-nominations-a-la-direction-dovh.html",
-   "id": "2026-12-01-ovh-cfo"
-  },
-  {
-   "ajout": 1797196400000,
-   "categorie": "nomination",
-   "credit": "Gecina · CC BY-SA 4.0 · Wikimedia Commons",
-   "date": "2026-11-30",
-   "entreprises": [
-    "LVMH",
-    "Louis Vuitton"
-   ],
-   "focus": [
-    "luxe"
-   ],
-   "liens": [
-    {
-     "source": "Luxury Tribune",
-     "titre": "Louis Vuitton nomme Damien Bertrand au poste de directeur général",
-     "url": "https://www.luxurytribune.com/louis-vuitton-damien-bertrand"
-    },
-    {
-     "source": "FashionUnited",
-     "titre": "Damien Bertrand est le nouveau directeur général de Louis Vuitton",
-     "url": "https://fashionunited.fr/actualite/people/damien-bertrand-est-le-nouveau-directeur-general-de-louis-vuitton/2026113043726"
-    }
-   ],
-   "personnes": [
-    {
-     "nom": "Damien Bertrand",
-     "poste": "directeur général de Louis Vuitton au 1er janvier 2027"
-    },
-    {
-     "nom": "Pietro Beccari",
-     "poste": "président de Louis Vuitton, PDG de LVMH Fashion Group"
-    }
-   ],
-   "photo": "photos/2026-11-30-louis-vuitton-bertrand.jpg",
-   "photo_alt": "Maison Louis Vuitton sur les Champs-Élysées",
-   "piste": "Un nouveau DG recompose généralement son comité de direction : le poste de DG délégué se libère et des mouvements sont à prévoir dans les équipes de Vuitton.",
-   "region": "Île-de-France",
-   "resume": "Directeur général délégué de la marque, il succède à Pietro Beccari au 1er janvier 2027. Beccari reste président de Louis Vuitton et PDG de LVMH Fashion Group, alors que les ventes de la maison reculent.",
-   "secteur": "Luxe-Mode",
-   "source": "Communiqué LVMH",
-   "titre": "Damien Bertrand devient directeur général de Louis Vuitton",
-   "url": "https://www.lvmh.com/fr/publications/annonce-concernant-louis-vuitton",
-   "id": "2026-11-30-louis-vuitton-bertrand"
-  },
-  {
-   "ajout": 1797196300002,
-   "categorie": "juridique",
-   "credit": "Vincent Montcuit · CC BY-SA 4.0 · Wikimedia Commons",
-   "date": "2026-11-25",
-   "entreprises": [
-    "CMS Francis Lefebvre"
-   ],
-   "focus": [
-    "avocats"
-   ],
-   "personnes": [
-    {
-     "nom": "Romain Genois",
-     "poste": "avocat counsel, département fiscal"
-    }
-   ],
-   "photo": "photos/2026-11-25-cms-lyon-genois.jpg",
-   "photo_alt": "Vue de Lyon",
-   "piste": "Promotion interne : les collaborateurs seniors fiscalistes du bureau qui n'ont pas été promus peuvent être ouverts à un départ.",
-   "region": "Auvergne-Rhône-Alpes",
-   "resume": "Le bureau lyonnais renforce son département fiscal ; il compte 71 personnes dont 13 associés et 10 counsels.",
-   "secteur": "Juridique",
-   "source": "Communiqué CMS Francis Lefebvre",
-   "titre": "CMS Francis Lefebvre Lyon nomme Romain Genois counsel en fiscal",
-   "url": "https://cms.law/en/fra/news-information/cms-francis-lefebvre-lyon-nomme-romain-genois-en-qualite-d-avocat-counsel",
-   "id": "2026-11-25-cms-lyon-genois"
-  },
-  {
-   "ajout": 1797196200002,
-   "categorie": "acquisition",
-   "credit": "Adrian Sulc · CC BY-SA 3.0 · Wikimedia Commons",
-   "date": "2026-11-24",
-   "entreprises": [
-    "Jungfraubahn Holding",
-    "Schilthornbahn"
-   ],
-   "photo": "photos/2026-11-24-jungfraubahn-schilthornbahn.jpg",
-   "photo_alt": "Train de la Jungfraubahn dans les Alpes bernoises",
-   "piste": "Consolidation dans le tourisme alpin : doublons de direction à prévoir chez Schilthornbahn après le rachat.",
-   "region": "Suisse",
-   "resume": "Les deux sociétés de remontées mécaniques de l'Oberland bernois ont signé un accord ; l'offre de rachat court jusqu'au 9 décembre, avant une période d'acceptation supplémentaire.",
-   "secteur": "Hôtellerie-Tourisme",
-   "source": "Option Finance",
-   "titre": "Jungfraubahn veut racheter Schilthornbahn",
-   "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-11-24-jungfraubahn-holding-veut-soffrir-schilthornbahn.html",
-   "id": "2026-11-24-jungfraubahn-schilthornbahn"
-  },
-  {
-   "ajout": 1797196100005,
-   "categorie": "recrutement",
-   "credit": "Jérémy-Günther-Heinz Jähnick · CC BY-SA 3.0 · Wikimedia Commons",
-   "date": "2026-11-16",
-   "entreprises": [
-    "Renault"
-   ],
-   "liens": [
-    {
-     "source": "MotorsActu",
-     "titre": "Renault recrute 2 000 personnes en France et ouvre 1 000 départs volontaires",
-     "url": "https://motorsactu.com/renault-1650-embauches-usines-france-1000-departs-volontaires-2028/"
-    },
-    {
-     "source": "Connaissance des Énergies (AFP)",
-     "titre": "Renault Group prévoit 2 000 créations de postes et 1 000 départs volontaires",
-     "url": "https://www.connaissancedesenergies.org/afp/renault-group-prevoit-2000-creations-de-postes-et-1000-departs-volontaires-en-france-261116"
-    }
-   ],
-   "photo": "photos/2026-11-16-renault-embauches.jpg",
-   "photo_alt": "Usine Renault de Douai",
-   "piste": "Besoins en managers de production et en RH industrielles dans les usines, mais des ingénieurs expérimentés vont aussi quitter le groupe.",
-   "region": "France",
-   "resume": "Les embauches visent surtout les usines, notamment Douai et Sandouville. En parallèle, 1 000 départs volontaires sont ouverts dans l'ingénierie, sans licenciement.",
-   "secteur": "Industrie",
-   "source": "Journal de l'Automobile",
-   "titre": "Renault va recruter 2 000 personnes en France d'ici fin 2028",
-   "url": "https://journalauto.com/constructeurs/renault-va-embaucher-dans-ses-usines-francaises/",
-   "id": "2026-11-16-renault-embauches"
+   "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-09-evolutions-au-sein-de-lorganisation-du-groupe-accor.html"
   }
- ]
+ ],
+ "maj": "2026-12-14T19:20:00Z"
 }
