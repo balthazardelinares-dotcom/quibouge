@@ -302,7 +302,7 @@ footer a{color:var(--bg)}
 <section class="stats" aria-label="Chiffres"><div class="wrap" id="stats"></div></section>
 
 <section class="wrap sec">
-  <div class="hd"><h2 id="secT">Toutes les alertes</h2><div class="grp" id="grp" role="group" aria-label="Classer les alertes"><span>Classer par</span><button type="button" data-g="date">Date</button><button type="button" data-g="journal">Journal</button></div></div>
+  <div class="hd"><h2 id="secT">Toutes les alertes</h2><div class="grp" id="grp" role="group" aria-label="Classer les alertes"><span>Classer par</span><button type="button" data-g="edition">Édition</button><button type="button" data-g="date">Date</button><button type="button" data-g="journal">Journal</button></div></div>
   <div id="feed"></div>
 </section>
 </main>
@@ -340,7 +340,7 @@ const LAB={nomination:"Nomination",acquisition:"Rachat",fusion:"Fusion",levee:"L
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const ls={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 const $=id=>document.getElementById(id);
-let items=[],cat=ls.get("b_cat","all"),q="",sect="",reg="",jrn="",grp=ls.get("b_grp","date");
+let items=[],cat=ls.get("b_cat","all"),q="",sect="",reg="",jrn="",grp=ls.get("b_grp2","edition");
 let SRC=null;const nrm=x=>slug(String(x||"").replace(/^les?\s+|^l['’]/i,""));
 const srcName=i=>{const s=String(i.source||"").trim();if(!s)return"Autres";if(/^communiqu/i.test(s))return"Communiqués officiels";return s.replace(/\s*\(.*\)\s*$/,"").trim()};
 const slug=s=>String(s||"").normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"");
@@ -444,6 +444,9 @@ function stats(){const n=c=>items.filter(i=>i.categorie===c).length;const nv=las
 function ticker(){const l=items.slice(0,12);if(!l.length)return;const h=l.map(i=>`<li><b>${esc(LAB[i.categorie]||"")}</b>${esc(i.titre)}</li>`).join("");$("tick").innerHTML=h+h}
 function feed(){const l=filtered();$("secT").textContent=(foc?"Radar · "+FOC[foc].l+" · ":"")+(cat==="all"?"Toutes les alertes":(CATS.find(c=>c[0]===cat)||[,""])[1]);
   if(!l.length){$("feed").innerHTML=`<p class="empty">${items.length?"Aucune alerte pour ce filtre.":"Pas encore d'alertes : la prochaine édition arrive bientôt."}</p>`;return}
+  if(grp==="edition"){const ed=i=>{const t=new Date(i.ajout||0);if(!i.ajout||isNaN(t))return["0","Éditions précédentes"];const p=new Intl.DateTimeFormat("fr-FR",{timeZone:"Europe/Paris",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",hour12:false}).formatToParts(t).reduce((o,x)=>(o[x.type]=x.value,o),{});const soir=+p.hour>=14;const day=new Date(+p.year,+p.month-1,+p.day);const td=new Date();td.setHours(0,0,0,0);const diff=Math.round((td-day)/864e5);const lab=`Édition du ${day.toLocaleDateString("fr-FR",{weekday:"long",day:"numeric",month:"long"})} ${soir?"au soir":"au matin"}${diff===0?" · aujourd'hui":diff===1?" · hier":""}`;return[`${p.year}${p.month}${p.day}${soir?1:0}`,lab]};
+  const g={},lb={};for(const i of l){const [k,t]=ed(i);(g[k]=g[k]||[]).push(i);lb[k]=t}
+  $("feed").innerHTML=Object.keys(g).sort().reverse().map(k=>`<div class="day"><h3>${esc(lb[k])}<span class="cnt">${g[k].length}</span></h3><div class="grid">${g[k].sort((a,b)=>String(b.date).localeCompare(String(a.date))||(b.ajout||0)-(a.ajout||0)).map(card).join("")}</div></div>`).join("")}else
   if(grp==="journal"){const g={};for(const i of l)(g[srcName(i)]=g[srcName(i)]||[]).push(i);
   $("feed").innerHTML=Object.entries(g).sort((a,b)=>b[1].length-a[1].length||a[0].localeCompare(b[0],"fr")).map(([n,a])=>`<div class="day"><h3>${esc(n)}<span class="cnt">${a.length}</span></h3><div class="grid">${a.map(card).join("")}</div></div>`).join("")}else{
   const days={};for(const i of l)(days[i.date]=days[i.date]||[]).push(i);
@@ -483,7 +486,7 @@ $("q").addEventListener("input",e=>{q=e.target.value;feed()});
 $("fs").addEventListener("change",e=>{sect=e.target.value;e.target.classList.toggle("on",!!sect);feed()});
 $("fr").addEventListener("change",e=>{reg=e.target.value;e.target.classList.toggle("on",!!reg);feed()});
 $("fj").addEventListener("change",e=>{jrn=e.target.value;e.target.classList.toggle("on",!!jrn);feed()});
-$("grp").addEventListener("click",e=>{const b=e.target.closest("[data-g]");if(!b)return;grp=b.dataset.g;ls.set("b_grp",grp);$("grp").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));feed()});
+$("grp").addEventListener("click",e=>{const b=e.target.closest("[data-g]");if(!b)return;grp=b.dataset.g;ls.set("b_grp2",grp);$("grp").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));feed()});
 addEventListener("hashchange",fromHash);
 addEventListener("keydown",e=>{if(e.key==="Escape")closeF()});
 document.addEventListener("click",e=>{const s=e.target.closest(".star");if(s){const id=s.dataset.s;stars.has(id)?stars.delete(id):stars.add(id);ls.set("b_stars",[...stars]);document.querySelectorAll(`.star[data-s="${CSS.escape(id)}"]`).forEach(b=>{b.setAttribute("aria-pressed",stars.has(id));b.textContent=stars.has(id)?"★":"☆"});nav();return}
