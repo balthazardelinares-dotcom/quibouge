@@ -144,6 +144,13 @@ a{color:inherit}button,input,select{font:inherit;color:inherit}
 @media(max-width:640px){.stats .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.stat:nth-child(3){border-left:0;padding-left:0}.stat:nth-child(-n+2){border-bottom:1px solid var(--line)}}
 
 /* Fil */
+.grp{display:flex;align-items:center;gap:0;font:600 13px var(--sans)}
+.grp span{color:var(--ink2);margin-right:10px;font-weight:500}
+.grp button{border:1px solid var(--rule);background:none;padding:6px 12px;cursor:pointer;color:var(--ink);font:inherit}
+.grp button+button{border-left:0}
+.grp button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.day h3 .cnt{color:var(--claret);margin-left:8px}
+
 .sec{padding-block:30px 10px}
 .sec>.hd h2{font:700 clamp(24px,3vw,30px)/1.1 var(--serif);letter-spacing:-.01em;text-transform:none}
 .day{margin-top:22px}
@@ -260,6 +267,7 @@ footer a{color:var(--bg)}
     <input class="q" id="q" type="search" placeholder="Entreprise, dirigeant, cabinet…" aria-label="Rechercher">
     <select class="sel" id="fs" aria-label="Filtrer par secteur"><option value="">Tous secteurs</option></select>
     <select class="sel" id="fr" aria-label="Filtrer par région"><option value="">Toutes régions</option></select>
+    <select class="sel" id="fj" aria-label="Filtrer par journal"><option value="">Tous les journaux</option></select>
     <button class="mlb" type="button" id="mlOpen">＋ Ma liste perso</button>
   </div>
 </div></nav>
@@ -283,7 +291,7 @@ footer a{color:var(--bg)}
 <section class="stats" aria-label="Chiffres"><div class="wrap" id="stats"></div></section>
 
 <section class="wrap sec">
-  <div class="hd"><h2 id="secT">Toutes les alertes</h2></div>
+  <div class="hd"><h2 id="secT">Toutes les alertes</h2><div class="grp" id="grp" role="group" aria-label="Classer les alertes"><span>Classer par</span><button type="button" data-g="date">Date</button><button type="button" data-g="journal">Journal</button></div></div>
   <div id="feed"></div>
 </section>
 </main>
@@ -317,7 +325,8 @@ const LAB={nomination:"Nomination",acquisition:"Rachat",fusion:"Fusion",levee:"L
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const ls={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 const $=id=>document.getElementById(id);
-let items=[],cat=ls.get("b_cat","all"),q="",sect="",reg="";
+let items=[],cat=ls.get("b_cat","all"),q="",sect="",reg="",jrn="",grp=ls.get("b_grp","date");
+const srcName=i=>{const s=String(i.source||"").trim();if(!s)return"Autres";if(/^communiqu/i.test(s))return"Communiqués officiels";return s.replace(/\s*\(.*\)\s*$/,"").trim()};
 const slug=s=>String(s||"").normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"");
 if(!CATS.some(c=>c[0]===cat))cat="all";
 const stars=new Set(ls.get("b_stars",[]));
@@ -366,7 +375,7 @@ function card(i){const f=fset(i).length;return `<article class="card rise${f?" i
 ${i.piste?`<div class="piste"><b>Piste</b>${esc(i.piste)}</div>`:""}${tags(i)}${more(i)}
 <div class="foot">${srcLink(i)}${starBtn(i)}</div></div></article>`}
 
-function filtered(){const s=q.trim().toLowerCase();let l=items.filter(i=>cat==="all"||(cat==="suivi"?stars.has(i.id):i.categorie===cat));if(s)l=l.filter(i=>[i.titre,i.resume,i.piste,(i.entreprises||[]).join(" "),(i.personnes||[]).map(pTxt).join(" "),i.secteur].join(" ").toLowerCase().includes(s));if(foc)l=l.filter(i=>fset(i).includes(foc));if(sect)l=l.filter(i=>i.secteur===sect);if(reg)l=l.filter(i=>inReg(i,reg));return l}
+function filtered(){const s=q.trim().toLowerCase();let l=items.filter(i=>cat==="all"||(cat==="suivi"?stars.has(i.id):i.categorie===cat));if(s)l=l.filter(i=>[i.titre,i.resume,i.piste,(i.entreprises||[]).join(" "),(i.personnes||[]).map(pTxt).join(" "),i.secteur].join(" ").toLowerCase().includes(s));if(foc)l=l.filter(i=>fset(i).includes(foc));if(sect)l=l.filter(i=>i.secteur===sect);if(reg)l=l.filter(i=>inReg(i,reg));if(jrn)l=l.filter(i=>srcName(i)===jrn);return l}
 const NOFR=["Suisse","International"];
 const FOC={dj:{l:"Direction juridique",s:"DJ nommés, recherchés, équipes",i:'<path d="M12 3v18M7 21h10M5 7h14M5 7l-3 6a3 3 0 0 0 6 0zM19 7l-3 6a3 3 0 0 0 6 0z"/>'},avocats:{l:"Cabinets d'avocats",s:"Associés, équipes, cessions, recrutements",i:'<path d="M4 21V9l8-5 8 5v12M9 21v-6h6v6M8 11h.01M12 11h.01M16 11h.01"/>'},daf:{l:"Directeurs financiers",s:"DAF / CFO, cotées et non cotées",i:'<path d="M3 3v18h18M7 15l4-4 3 3 6-6M16 8h4v4"/>'},luxe:{l:"Luxe & horlogerie",s:"Groupes, maisons, mode, montres, retail",i:'<path d="M6 3h12l4 6-10 12L2 9zM2 9h20M12 21 8 9l4-6 4 6"/>'}};
 let foc="";
@@ -389,7 +398,10 @@ function selects(){
   const cnt=r=>items.filter(i=>inReg(i,r)).length;
   const frR=[...new Set(items.map(i=>i.region).filter(r=>r&&!NOFR.includes(r)&&r!=="France"))].sort((a,b)=>a.localeCompare(b,"fr"));
   const o=(v,l)=>`<option value="${esc(v)}"${v===reg?" selected":""}>${esc(l)} (${cnt(v)})</option>`;
-  const fr=$("fr");fr.innerHTML=`<option value="">Toutes régions</option><optgroup label="France">${o("__fr","France entière")}${frR.map(r=>o(r,r)).join("")}</optgroup><optgroup label="Suisse">${o("Suisse","Suisse")}</optgroup><optgroup label="Reste du monde">${o("International","International")}</optgroup>`;fr.classList.toggle("on",!!reg)}
+  const fr=$("fr");fr.innerHTML=`<option value="">Toutes régions</option><optgroup label="France">${o("__fr","France entière")}${frR.map(r=>o(r,r)).join("")}</optgroup><optgroup label="Suisse">${o("Suisse","Suisse")}</optgroup><optgroup label="Reste du monde">${o("International","International")}</optgroup>`;fr.classList.toggle("on",!!reg);
+  const jc={};items.forEach(i=>{const n=srcName(i);jc[n]=(jc[n]||0)+1});
+  const fj=$("fj");fj.innerHTML=`<option value="">Tous les journaux</option>`+Object.entries(jc).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0],"fr")).map(([n,c])=>`<option value="${esc(n)}"${n===jrn?" selected":""}>${esc(n)} (${c})</option>`).join("");fj.classList.toggle("on",!!jrn);
+  $("grp").querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.g===grp))}
 
 function nav(){const c={all:items.length,suivi:items.filter(i=>stars.has(i.id)).length};for(const i of items)c[i.categorie]=(c[i.categorie]||0)+1;
 $("rub").innerHTML=CATS.filter(([k])=>k==="all"||k==="suivi"||c[k]).map(([k,l])=>`<button type="button" data-c="${k}" aria-pressed="${k===cat}">${k==="suivi"?ico(k):""}${l}${k!=="all"?`<sup>${c[k]||0}</sup>`:""}</button>`).join("")}
@@ -411,8 +423,10 @@ function stats(){const n=c=>items.filter(i=>i.categorie===c).length;const nv=las
 function ticker(){const l=items.slice(0,12);if(!l.length)return;const h=l.map(i=>`<li><b>${esc(LAB[i.categorie]||"")}</b>${esc(i.titre)}</li>`).join("");$("tick").innerHTML=h+h}
 function feed(){const l=filtered();$("secT").textContent=(foc?"Radar · "+FOC[foc].l+" · ":"")+(cat==="all"?"Toutes les alertes":(CATS.find(c=>c[0]===cat)||[,""])[1]);
   if(!l.length){$("feed").innerHTML=`<p class="empty">${items.length?"Aucune alerte pour ce filtre.":"Pas encore d'alertes : la prochaine édition arrive bientôt."}</p>`;return}
+  if(grp==="journal"){const g={};for(const i of l)(g[srcName(i)]=g[srcName(i)]||[]).push(i);
+  $("feed").innerHTML=Object.entries(g).sort((a,b)=>b[1].length-a[1].length||a[0].localeCompare(b[0],"fr")).map(([n,a])=>`<div class="day"><h3>${esc(n)}<span class="cnt">${a.length}</span></h3><div class="grid">${a.map(card).join("")}</div></div>`).join("")}else{
   const days={};for(const i of l)(days[i.date]=days[i.date]||[]).push(i);
-  $("feed").innerHTML=Object.keys(days).sort().reverse().map(d=>`<div class="day"><h3>${esc(fmtDay(d))}</h3><div class="grid">${days[d].map(card).join("")}</div></div>`).join("");
+  $("feed").innerHTML=Object.keys(days).sort().reverse().map(d=>`<div class="day"><h3>${esc(fmtDay(d))}</h3><div class="grid">${days[d].map(card).join("")}</div></div>`).join("")}
   observe()}
 const io="IntersectionObserver" in window?new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{rootMargin:"0px 0px -40px"}):null;
 function observe(){document.querySelectorAll(".rise:not(.in)").forEach((el,k)=>{el.style.transitionDelay=Math.min(k%6,5)*60+"ms";io?io.observe(el):el.classList.add("in")})}
@@ -447,12 +461,14 @@ $("rub").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)r
 $("q").addEventListener("input",e=>{q=e.target.value;feed()});
 $("fs").addEventListener("change",e=>{sect=e.target.value;e.target.classList.toggle("on",!!sect);feed()});
 $("fr").addEventListener("change",e=>{reg=e.target.value;e.target.classList.toggle("on",!!reg);feed()});
+$("fj").addEventListener("change",e=>{jrn=e.target.value;e.target.classList.toggle("on",!!jrn);feed()});
+$("grp").addEventListener("click",e=>{const b=e.target.closest("[data-g]");if(!b)return;grp=b.dataset.g;ls.set("b_grp",grp);$("grp").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));feed()});
 addEventListener("hashchange",fromHash);
 addEventListener("keydown",e=>{if(e.key==="Escape")closeF()});
 document.addEventListener("click",e=>{const s=e.target.closest(".star");if(s){const id=s.dataset.s;stars.has(id)?stars.delete(id):stars.add(id);ls.set("b_stars",[...stars]);document.querySelectorAll(`.star[data-s="${CSS.escape(id)}"]`).forEach(b=>{b.setAttribute("aria-pressed",stars.has(id));b.textContent=stars.has(id)?"★":"☆"});nav();return}
   const fx=e.target.closest("[data-f]");if(fx){e.preventDefault();fiche(fx.dataset.f);return}
   if(e.target.closest("[data-close]")){closeF();return}
-  const g=e.target.closest("[data-go]");if(g){if(cat!=="all"||foc||sect||reg||q){cat="all";foc="";sect="";reg="";q="";$("q").value="";selects();radar();nav();feed()}const t=document.getElementById("a-"+g.dataset.go);if(t){t.classList.add("in");t.scrollIntoView({behavior:"smooth",block:"center"})}}});
+  const g=e.target.closest("[data-go]");if(g){if(cat!=="all"||foc||sect||reg||q){cat="all";foc="";sect="";reg="";jrn="";q="";$("q").value="";selects();radar();nav();feed()}const t=document.getElementById("a-"+g.dataset.go);if(t){t.classList.add("in");t.scrollIntoView({behavior:"smooth",block:"center"})}}});
 addEventListener("pagehide",()=>{if(items.length)ls.set("b_seen",Date.now())});
 
 const ML="quibouge.alertes@gmail.com";let mlA="ajout";
