@@ -1,9 +1,10 @@
 {
- "maj": "2026-12-13T21:50:00Z",
+ "maj": "2026-12-14T06:30:40Z",
  "alertes": [
   {
    "ajout": 1797196300000,
    "categorie": "nomination",
+   "credit": "Paul Asman and Jill Lenoble · CC BY 2.0 · Wikimedia Commons",
    "date": "2026-12-10",
    "entreprises": [
     "Ministères sociaux"
@@ -21,6 +22,8 @@
      "poste": "prédécesseure"
     }
    ],
+   "photo": "photos/2026-12-10-agnoux-daj-ministeres-sociaux.jpg",
+   "photo_alt": "Plaque du ministère du Travail et des Solidarités",
    "piste": "Profil de directrice juridique publique qui change de poste : à suivre pour une éventuelle mobilité vers le privé.",
    "region": "Île-de-France",
    "resume": "Maître des requêtes au Conseil d'État, il remplace Pearl Nguyên Duy à la tête de la direction juridique des ministères sociaux, nomination faite en Conseil des ministres.",
@@ -33,12 +36,15 @@
   {
    "ajout": 1797196100001,
    "categorie": "pe",
+   "credit": "Ros K · CC BY 2.0 · Wikimedia Commons",
    "date": "2026-12-10",
    "entreprises": [
     "Tikehau Capital",
     "MatHolding",
     "Netafim"
    ],
+   "photo": "photos/2026-12-10-tikehau-matholding.jpg",
+   "photo_alt": "Quartier d'affaires de La Défense",
    "piste": "Un nouvel actionnaire financier renforce en général la gouvernance : recrutements de cadres financiers et d'intégration probables.",
    "region": "International",
    "resume": "Le gestionnaire d'actifs français investit dans ce groupe familial espagnol (agriculture, gestion de l'eau), qui doit reprendre 70 % de Netafim au groupe mexicain Orbia.",
@@ -51,6 +57,7 @@
   {
    "ajout": 1797196100000,
    "categorie": "juridique",
+   "credit": "Coldcreation · CC BY 3.0 · Wikimedia Commons",
    "date": "2026-12-10",
    "entreprises": [
     "Hogan Lovells Cadwalader",
@@ -66,6 +73,8 @@
      "url": "https://www.canadianlawyermag.com/news/international/global-firms-to-form-hogan-lovells-cadwalader-cahill/395022"
     }
    ],
+   "photo": "photos/2026-12-10-hogan-lovells-cahill.jpg",
+   "photo_alt": "Avenue Montaigne, quartier des cabinets d'affaires à Paris",
    "piste": "Les fusions de cabinets entraînent souvent des départs d'associés, y compris au bureau de Paris : bon moment pour approcher les profils finance et contentieux.",
    "region": "International",
    "resume": "Le nouvel ensemble réunirait plus de 3 400 avocats et dépasserait 4,5 Md$ de chiffre d'affaires, ce qui le placerait parmi les cinq premiers cabinets mondiaux. C'est la deuxième fusion du cabinet en un an.",
@@ -78,6 +87,7 @@
   {
    "ajout": 1797192500008,
    "categorie": "acquisition",
+   "credit": "Ilkka Simomaa · CC BY 4.0 · Wikimedia Commons",
    "date": "2026-12-10",
    "entreprises": [
     "Factorial",
@@ -114,6 +124,8 @@
      "poste": "cofondateur d'Agyn, codirigera le Lab"
     }
    ],
+   "photo": "photos/2026-12-10-factorial-kenjo.jpg",
+   "photo_alt": "Vue de Barcelone, siège de Factorial",
    "piste": "Factorial achète en série depuis sa levée de 150 M$ : recrutements IA et expansion en Allemagne à venir.",
    "region": "International",
    "resume": "Le spécialiste barcelonais des logiciels RH rachète l'allemand Kenjo (environ 1 100 clients) et Agyn, et crée un labo IA à Barcelone.",
@@ -126,12 +138,15 @@
   {
    "ajout": 1797192500007,
    "categorie": "acquisition",
+   "credit": "ESA_events · CC BY-SA 2.0 · Wikimedia Commons",
    "date": "2026-12-10",
    "entreprises": [
     "Leonardo",
     "Avio",
     "Iceye"
    ],
+   "photo": "photos/2026-12-10-leonardo-avio.jpg",
+   "photo_alt": "Décollage d'une fusée Vega à Kourou",
    "region": "International",
    "resume": "L'italien Leonardo monte au capital d'Avio pendant que le finlandais Iceye maintient son projet de rachat, estimé à environ 2 Md€.",
    "secteur": "Défense-Spatial",
@@ -143,6 +158,7 @@
   {
    "ajout": 1797192500006,
    "categorie": "acquisition",
+   "credit": "iMahesh · CC BY-SA 4.0 · Wikimedia Commons",
    "date": "2026-12-10",
    "entreprises": [
     "Aether Financial Services",
@@ -166,6 +182,8 @@
      "poste": "fondateur de Canopée (2011)"
     }
    ],
+   "photo": "photos/2026-12-10-aether-canopee.jpg",
+   "photo_alt": "Immeubles haussmanniens rue Soufflot, Paris",
    "piste": "Nouvelle business unit créée : il va falloir la staffer, et le groupe se pose en consolidateur d'un marché fragmenté.",
    "region": "Île-de-France",
    "resume": "Aether reprend Canopée, spécialiste de la gestion externalisée de sociétés de projet (infrastructures, énergie, immobilier), et crée un pôle Real Asset Management.",
@@ -178,6 +196,7 @@
   {
    "ajout": 1797192500005,
    "categorie": "acquisition",
+   "credit": "Marek Ślusarczyk (Tupungato) Photo portfolio · CC BY 3.0 · Wikimedia Commons",
    "date": "2026-12-10",
    "entreprises": [
     "Rubix",
@@ -191,6 +210,8 @@
      "poste": "président de Rubix France"
     }
    ],
+   "photo": "photos/2026-12-10-rubix.jpg",
+   "photo_alt": "Ligne d'assemblage industrielle",
    "region": "France",
    "resume": "Les trois sociétés françaises (15 salariés, 3 sites) rejoignent Rubix et complètent sa filiale LIMA, notamment sur les adhésifs mousse et le marquage au sol.",
    "secteur": "Industrie",
@@ -202,6 +223,7 @@
   {
    "ajout": 1797192500003,
    "categorie": "acquisition",
+   "credit": "Agence de presse Meurisse · Public domain · Wikimedia Commons",
    "date": "2026-12-10",
    "entreprises": [
     "Virage Conseil",
@@ -213,6 +235,8 @@
      "poste": "fondateur de Virage Conseil"
     }
    ],
+   "photo": "photos/2026-12-10-virage-conseil-sig.jpg",
+   "photo_alt": "Port de pêche de Keroman à Lorient (archive 1920)",
    "piste": "PME en forte croissance externe : elle va avoir besoin de cadres (finance, intégration, direction de BU).",
    "region": "Bretagne",
    "resume": "Le groupe breton vise plus de 100 M€ de chiffre d'affaires dès 2027 grâce à cette opération.",
@@ -225,11 +249,14 @@
   {
    "ajout": 1797192500001,
    "categorie": "acquisition",
+   "credit": "Jiří Sedláček · CC BY-SA 4.0 · Wikimedia Commons",
    "date": "2026-12-10",
    "entreprises": [
     "Vinci",
     "OHLA ŽS"
    ],
+   "photo": "photos/2026-12-10-vinci-ohla.jpg",
+   "photo_alt": "Chantier ferroviaire en République tchèque",
    "piste": "Intégration à venir : besoins probables en managers pays et en directeurs des opérations en Europe centrale.",
    "region": "International",
    "resume": "Vinci Construction renforce son implantation en Tchéquie et en Slovaquie. L'opération doit encore être validée par les autorités, pour une finalisation prévue en 2027.",
@@ -242,6 +269,7 @@
   {
    "ajout": 1797196300001,
    "categorie": "nomination",
+   "credit": "Moonik · CC BY-SA 3.0 · Wikimedia Commons",
    "date": "2026-12-09",
    "entreprises": [
     "Ministère de la Justice"
@@ -262,6 +290,8 @@
      "poste": "directeur des affaires criminelles et des grâces"
     }
    ],
+   "photo": "photos/2026-12-09-hennebelle-dacg.jpg",
+   "photo_alt": "Ministère de la Justice, place Vendôme",
    "piste": "Son départ libère le poste de conseiller justice à Matignon ; mouvements à suivre dans les directions juridiques publiques.",
    "region": "Île-de-France",
    "resume": "Ce magistrat, jusqu'ici chef du pôle justice au cabinet du Premier ministre, prendra la tête de la DACG au ministère de la Justice à partir du 4 janvier.",
@@ -274,10 +304,13 @@
   {
    "ajout": 1797196100002,
    "categorie": "restructuration",
+   "credit": "Erik Stattin · CC BY-SA 2.0 · Wikimedia Commons",
    "date": "2026-12-09",
    "entreprises": [
     "Spotify"
    ],
+   "photo": "photos/2026-12-09-spotify-reorganisation.jpg",
+   "photo_alt": "Siège de Spotify à Stockholm",
    "piste": "Des profils produit, data et marketing tech vont arriver sur le marché, y compris en Europe.",
    "region": "International",
    "resume": "Le leader du streaming musical lance une réorganisation qui touche environ 5 % de ses effectifs, et envisage déjà d'autres suppressions en 2027.",
@@ -290,6 +323,7 @@
   {
    "ajout": 1797192500009,
    "categorie": "nomination",
+   "credit": "Mbzt · CC BY 3.0 · Wikimedia Commons",
    "date": "2026-12-09",
    "entreprises": [
     "Ministère de la Culture"
@@ -304,6 +338,8 @@
      "poste": "prédécesseur"
     }
    ],
+   "photo": "photos/2026-12-09-chaumuzeau-dglflf.jpg",
+   "photo_alt": "Ministère de la Culture, Palais-Royal à Paris",
    "region": "Île-de-France",
    "resume": "Cet ingénieur des mines, ancien conseiller ministériel, remplace Paul de Sinety au ministère de la Culture.",
    "secteur": "Public",
@@ -315,6 +351,7 @@
   {
    "ajout": 1797192500002,
    "categorie": "acquisition",
+   "credit": "Edison McCullen · CC BY-SA 4.0 · Wikimedia Commons",
    "date": "2026-12-09",
    "entreprises": [
     "TF1",
@@ -349,6 +386,8 @@
      "poste": "président du directoire de M6, futur DG du nouvel ensemble"
     }
    ],
+   "photo": "photos/2026-12-10-tf1-m6.jpg",
+   "photo_alt": "Tour TF1 à Boulogne-Billancourt",
    "piste": "Le patron de M6 évoque déjà de probables réductions d'effectifs : des cadres de l'audiovisuel vont devenir disponibles.",
    "region": "Île-de-France",
    "resume": "Bouygues, TF1 et RTL Group sont entrés en négociations exclusives le 9 décembre. M6 est valorisé 1,9 Md€ (prime de 36 %), pour une finalisation visée d'ici fin 2028.",
@@ -362,6 +401,7 @@
    "ajout": 1797192500000,
    "categorie": "nomination",
    "cotee": true,
+   "credit": "Jimmy Baikovicius from Montevideo, Uruguay · CC BY-SA 2.0 · Wikimedia Commons",
    "date": "2026-12-09",
    "entreprises": [
     "Accor",
@@ -414,6 +454,8 @@
      "poste": "directrice financière, quitte le groupe après les résultats 2026"
     }
    ],
+   "photo": "photos/2026-12-09-accor-gouvernance.jpg",
+   "photo_alt": "Façade d'un hôtel Sofitel",
    "piste": "Organigramme resserré et succession du PDG en toile de fond : les équipes sous ces dirigeants vont bouger, et une directrice financière de grand groupe arrive sur le marché.",
    "region": "Île-de-France",
    "resume": "Maud Bailly, Gaurav Bhushan et Alix Boulnois deviennent DGA au 1er février 2027. Patrick Laurent succédera à Martine Gerow aux finances. Le fonds activiste Parvus réclame toujours le départ du PDG Sébastien Bazin.",
@@ -426,10 +468,13 @@
   {
    "ajout": 1797196100003,
    "categorie": "resultats",
+   "credit": "Dietmar Rabich · CC BY-SA 4.0 · Wikimedia Commons",
    "date": "2026-12-08",
    "entreprises": [
     "Volkswagen"
    ],
+   "photo": "photos/2026-12-08-volkswagen-avertissement.jpg",
+   "photo_alt": "Usine Volkswagen de Wolfsburg",
    "piste": "Deux avertissements d'affilée mettent la direction sous pression : changements au top management et chez les fournisseurs français à surveiller.",
    "region": "International",
    "resume": "Moins de trois mois après un premier avertissement en septembre, le constructeur allemand révise encore ses perspectives, sur fond de réductions d'effectifs.",
@@ -442,6 +487,7 @@
   {
    "ajout": 1797192500004,
    "categorie": "fusion",
+   "credit": "Boubloub · CC0 · Wikimedia Commons",
    "date": "2026-12-08",
    "entreprises": [
     "BDO France",
@@ -464,6 +510,8 @@
      "poste": "président du directoire de BDO France"
     }
    ],
+   "photo": "photos/2026-12-10-bdo-elide.jpg",
+   "photo_alt": "Immeuble de bureaux avenue Kléber, Paris",
    "piste": "BDO achète en rafale (Blueway, Wise Advisory, Ici&Demain, ELIDE) : besoins probables en associés et managers spécialisés asset management.",
    "region": "Île-de-France",
    "resume": "C'est le 4e rapprochement de BDO France en six mois. ELIDE (25 collaborateurs, 3 M€ de CA) travaille surtout pour des sociétés de gestion d'actifs.",
@@ -476,6 +524,7 @@
   {
    "ajout": 1797196200001,
    "categorie": "acquisition",
+   "credit": "Zairon · CC BY-SA 3.0 · Wikimedia Commons",
    "date": "2026-12-07",
    "entreprises": [
     "Altamount",
@@ -491,6 +540,8 @@
      "poste": "vendeur"
     }
    ],
+   "photo": "photos/2026-12-07-altamount-infosoft.jpg",
+   "photo_alt": "Vue de Lausanne",
    "piste": "Les fondateurs vendeurs sortent : la direction d'Infosoft va probablement être renouvelée ou renforcée.",
    "region": "Suisse",
    "resume": "Le spécialiste suisse des logiciels pour les transports publics passe sous le contrôle d'Altamount ; l'opération a été bouclée le 7 décembre, sans montant communiqué.",
@@ -503,6 +554,7 @@
   {
    "ajout": 1797192500010,
    "categorie": "levee",
+   "credit": "BobVillars · CC BY-SA 4.0 · Wikimedia Commons",
    "date": "2026-12-07",
    "entreprises": [
     "French Tech"
@@ -514,6 +566,8 @@
      "url": "https://www.journaldunet.com/start-up/1559635-les-start-up-francaises-ont-leve-680-millions-d-euros-en-novembre/"
     }
    ],
+   "photo": "photos/2026-12-07-levees-s49.jpg",
+   "photo_alt": "Espace de startups à Station F, Paris",
    "piste": "Une startup qui vient de lever recrute dans les mois qui suivent : c'est la liste des boîtes à démarcher.",
    "region": "France",
    "resume": "Le récap hebdo des tours de table de la French Tech.",
@@ -526,10 +580,13 @@
   {
    "ajout": 1797196100004,
    "categorie": "restructuration",
+   "credit": "Mbzt · CC BY 3.0 · Wikimedia Commons",
    "date": "2026-12-03",
    "entreprises": [
     "BNP Paribas"
    ],
+   "photo": "photos/2026-12-03-bnp-paribas-cib.jpg",
+   "photo_alt": "Boulevard des Italiens, siège historique de BNP Paribas à Paris",
    "piste": "Banquiers d'affaires et profils RH seniors potentiellement à l'écoute : à approcher avant le plan stratégique de février.",
    "region": "Île-de-France",
    "resume": "Le projet a été présenté au CSE central le 3 décembre. Selon la CFDT, 100 postes RH seraient aussi transférés au Portugal. Nouveau plan stratégique attendu en février.",
@@ -542,6 +599,7 @@
   {
    "ajout": 1797192500011,
    "categorie": "nomination",
+   "credit": "Croquant · CC BY-SA 3.0 · Wikimedia Commons",
    "date": "2026-12-02",
    "entreprises": [
     "Ministère de l'Agriculture"
@@ -556,6 +614,8 @@
      "poste": "prédécesseur"
     }
    ],
+   "photo": "photos/2026-12-02-dgpe-halliez.jpg",
+   "photo_alt": "Hôtel de Villeroy, siège du ministère de l'Agriculture",
    "region": "Île-de-France",
    "resume": "L'ancien directeur de cabinet d'Annie Genevard prend cette direction du ministère de l'Agriculture, à la place de Serge Lhermitte.",
    "secteur": "Public",
@@ -567,6 +627,7 @@
   {
    "ajout": 1797196400001,
    "categorie": "nomination",
+   "credit": "iMahesh · CC BY-SA 4.0 · Wikimedia Commons",
    "date": "2026-12-01",
    "entreprises": [
     "Richemont",
@@ -585,6 +646,8 @@
      "poste": "directeur général des Maisons Mode et Accessoires de Richemont"
     }
    ],
+   "photo": "photos/2026-12-01-delvaux-novitskaya.jpg",
+   "photo_alt": "Galeries Royales Saint-Hubert à Bruxelles",
    "piste": "Nouvelle DG venue de Cartier : son équipe de direction à Bruxelles risque d'être remaniée, et un poste se libère chez Cartier.",
    "region": "International",
    "resume": "Passée par Cartier, elle dirige depuis le 1er décembre la maison belge de maroquinerie, rattachée à Philippe Fortunato, patron des maisons Mode et Accessoires de Richemont.",
@@ -597,6 +660,7 @@
   {
    "ajout": 1797196200000,
    "categorie": "nomination",
+   "credit": "Ank Kumar · CC BY-SA 4.0 · Wikimedia Commons",
    "date": "2026-12-01",
    "entreprises": [
     "Forvis Mazars"
@@ -611,6 +675,8 @@
      "poste": "DACH Head of Strategic Growth, ancien CEO"
     }
    ],
+   "photo": "photos/2026-12-01-forvis-mazars-suisse.jpg",
+   "photo_alt": "Paradeplatz, quartier financier de Zurich",
    "piste": "Un nouveau CEO venu du Financial Advisory recompose souvent son comité de direction : associés M&A et audit à suivre.",
    "region": "Suisse",
    "resume": "Il devient CEO et président du conseil d'administration au 1er décembre. Son prédécesseur Angelo Accardi passe à un rôle de croissance stratégique pour la zone DACH.",
@@ -623,10 +689,13 @@
   {
    "ajout": 1797192500013,
    "categorie": "nomination",
+   "credit": "Corboz, André · CC BY-SA 4.0 · Wikimedia Commons",
    "date": "2026-12-01",
    "entreprises": [
     "Société Générale"
    ],
+   "photo": "photos/2026-12-01-socgen-ameriques.jpg",
+   "photo_alt": "Tours Société Générale à La Défense",
    "region": "International",
    "resume": "Les nominations prennent effet au 1er janvier 2027.",
    "secteur": "Banque-Finance",
@@ -639,6 +708,7 @@
    "ajout": 1797192500012,
    "categorie": "nomination",
    "cotee": true,
+   "credit": "Velvet · CC BY-SA 4.0 · Wikimedia Commons",
    "date": "2026-12-01",
    "entreprises": [
     "OVHcloud"
@@ -663,6 +733,8 @@
      "poste": "directrice financière sortante"
     }
    ],
+   "photo": "photos/2026-12-01-ovh-cfo.jpg",
+   "photo_alt": "Site OVHcloud à Roubaix",
    "piste": "Deux pistes : la DAF sortante Stéphanie Besnier, et le poste de DAF groupe qui se libère chez Socotec (société non cotée).",
    "region": "Hauts-de-France",
    "resume": "Ancien directeur financier groupe de Socotec (et passé par Kereis, JCDecaux et Valeo), il succède à Stéphanie Besnier et entre au comité exécutif, dans une série de nominations à la direction.",
@@ -675,6 +747,7 @@
   {
    "ajout": 1797196400000,
    "categorie": "nomination",
+   "credit": "Gecina · CC BY-SA 4.0 · Wikimedia Commons",
    "date": "2026-11-30",
    "entreprises": [
     "LVMH",
@@ -705,6 +778,8 @@
      "poste": "président de Louis Vuitton, PDG de LVMH Fashion Group"
     }
    ],
+   "photo": "photos/2026-11-30-louis-vuitton-bertrand.jpg",
+   "photo_alt": "Maison Louis Vuitton sur les Champs-Élysées",
    "piste": "Un nouveau DG recompose généralement son comité de direction : le poste de DG délégué se libère et des mouvements sont à prévoir dans les équipes de Vuitton.",
    "region": "Île-de-France",
    "resume": "Directeur général délégué de la marque, il succède à Pietro Beccari au 1er janvier 2027. Beccari reste président de Louis Vuitton et PDG de LVMH Fashion Group, alors que les ventes de la maison reculent.",
@@ -717,6 +792,7 @@
   {
    "ajout": 1797196300002,
    "categorie": "juridique",
+   "credit": "Vincent Montcuit · CC BY-SA 4.0 · Wikimedia Commons",
    "date": "2026-11-25",
    "entreprises": [
     "CMS Francis Lefebvre"
@@ -730,6 +806,8 @@
      "poste": "avocat counsel, département fiscal"
     }
    ],
+   "photo": "photos/2026-11-25-cms-lyon-genois.jpg",
+   "photo_alt": "Vue de Lyon",
    "piste": "Promotion interne : les collaborateurs seniors fiscalistes du bureau qui n'ont pas été promus peuvent être ouverts à un départ.",
    "region": "Auvergne-Rhône-Alpes",
    "resume": "Le bureau lyonnais renforce son département fiscal ; il compte 71 personnes dont 13 associés et 10 counsels.",
@@ -742,11 +820,14 @@
   {
    "ajout": 1797196200002,
    "categorie": "acquisition",
+   "credit": "Adrian Sulc · CC BY-SA 3.0 · Wikimedia Commons",
    "date": "2026-11-24",
    "entreprises": [
     "Jungfraubahn Holding",
     "Schilthornbahn"
    ],
+   "photo": "photos/2026-11-24-jungfraubahn-schilthornbahn.jpg",
+   "photo_alt": "Train de la Jungfraubahn dans les Alpes bernoises",
    "piste": "Consolidation dans le tourisme alpin : doublons de direction à prévoir chez Schilthornbahn après le rachat.",
    "region": "Suisse",
    "resume": "Les deux sociétés de remontées mécaniques de l'Oberland bernois ont signé un accord ; l'offre de rachat court jusqu'au 9 décembre, avant une période d'acceptation supplémentaire.",
@@ -759,6 +840,7 @@
   {
    "ajout": 1797196100005,
    "categorie": "recrutement",
+   "credit": "Jérémy-Günther-Heinz Jähnick · CC BY-SA 3.0 · Wikimedia Commons",
    "date": "2026-11-16",
    "entreprises": [
     "Renault"
@@ -775,6 +857,8 @@
      "url": "https://www.connaissancedesenergies.org/afp/renault-group-prevoit-2000-creations-de-postes-et-1000-departs-volontaires-en-france-261116"
     }
    ],
+   "photo": "photos/2026-11-16-renault-embauches.jpg",
+   "photo_alt": "Usine Renault de Douai",
    "piste": "Besoins en managers de production et en RH industrielles dans les usines, mais des ingénieurs expérimentés vont aussi quitter le groupe.",
    "region": "France",
    "resume": "Les embauches visent surtout les usines, notamment Douai et Sandouville. En parallèle, 1 000 départs volontaires sont ouverts dans l'ingénierie, sans licenciement.",
