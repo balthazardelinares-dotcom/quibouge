@@ -254,6 +254,9 @@ a{color:inherit}button,input,select{font:inherit;color:inherit}
 .srct li span{color:var(--ink2);font-size:13px}
 @media(max-width:500px){.srct ul{columns:1}}
 
+.dosq{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin:18px 0 0;padding:14px 16px;border:1px solid var(--claret);background:var(--paper);font:500 15px var(--sans)}
+.dosq button{border:0;background:var(--claret);color:#fff;font:600 14px var(--sans);padding:9px 14px;cursor:pointer;border-radius:2px}
+
 /* Pied */
 footer{background:var(--ink);color:color-mix(in srgb,var(--bg) 80%,transparent);margin-top:56px}
 footer .wrap{padding-block:34px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;font:400 14px/1.6 var(--sans)}
@@ -313,10 +316,10 @@ footer a{color:var(--bg)}
 <div class="fh"><span class="kick">Ta veille perso</span><h2 id="mlT">Ma liste</h2></div>
 <p class="fsum">Ajoute tes clients, cibles, placements, rencontres, ou un journal à lire en plus : ils seront suivis à chaque édition et regroupés en haut de ton mail, dans « Concerne ta liste ». Ta liste reste privée et n'apparaît jamais sur ce site.</p>
 <form class="mlf" id="mlf">
-<label>Je veux</label><div class="seg" id="mlAct"><button type="button" data-a="ajout" aria-pressed="true">Ajouter</button><button type="button" data-a="retrait" aria-pressed="false">Retirer</button><button type="button" data-a="liste" aria-pressed="false">Voir ma liste</button></div>
+<label>Je veux</label><div class="seg" id="mlAct"><button type="button" data-a="ajout" aria-pressed="true">Ajouter</button><button type="button" data-a="retrait" aria-pressed="false">Retirer</button><button type="button" data-a="dossier" aria-pressed="false">Dossier</button><button type="button" data-a="liste" aria-pressed="false">Voir ma liste</button></div>
 <div id="mlFields">
 <label for="mlN">Société(s), personne(s) ou journal</label><textarea id="mlN" placeholder="Une par ligne, ex.&#10;Castel&#10;Inetum&#10;(ou un journal : Challenges)"></textarea>
-<div id="mlTypeW"><label for="mlType">C'est</label><select id="mlType"><option value="client">Un client</option><option value="cible">Une cible</option><option value="placement">Un placement</option><option value="rencontre">Une rencontre</option><option value="journal">Un journal / une source à lire</option><option value="autre">Autre</option></select>
+<p class="hint" id="mlDos" hidden>Un dossier sur les 2-3 derniers mois (nominations, départs, associés, opérations, actu) sera préparé et inclus dans ton mail de l'édition suivante. Pratique avant un rendez-vous.</p><div id="mlTypeW"><label for="mlType">C'est</label><select id="mlType"><option value="client">Un client</option><option value="cible">Une cible</option><option value="placement">Un placement</option><option value="contact">Un contact (personne + société)</option><option value="rencontre">Une rencontre</option><option value="journal">Un journal / une source à lire</option><option value="autre">Autre</option></select>
 <label for="mlNote">Note (facultatif)</label><input id="mlNote" placeholder="ex. en cours de vente, suivre le futur DG"></div>
 </div>
 <button class="go" type="submit">Envoyer ma demande</button>
@@ -443,14 +446,15 @@ function stats(){const n=c=>items.filter(i=>i.categorie===c).length;const nv=las
   $("stats").querySelectorAll("b").forEach(b=>count(b,+b.dataset.v));}
 function ticker(){const l=items.slice(0,12);if(!l.length)return;const h=l.map(i=>`<li><b>${esc(LAB[i.categorie]||"")}</b>${esc(i.titre)}</li>`).join("");$("tick").innerHTML=h+h}
 function feed(){const l=filtered();$("secT").textContent=(foc?"Radar · "+FOC[foc].l+" · ":"")+(cat==="all"?"Toutes les alertes":(CATS.find(c=>c[0]===cat)||[,""])[1]);
-  if(!l.length){$("feed").innerHTML=`<p class="empty">${items.length?"Aucune alerte pour ce filtre.":"Pas encore d'alertes : la prochaine édition arrive bientôt."}</p>`;return}
-  if(grp==="edition"){const ed=i=>{const t=new Date(i.ajout||0);if(!i.ajout||isNaN(t))return["0","Éditions précédentes"];const p=new Intl.DateTimeFormat("fr-FR",{timeZone:"Europe/Paris",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",hour12:false}).formatToParts(t).reduce((o,x)=>(o[x.type]=x.value,o),{});const soir=+p.hour>=14;const day=new Date(+p.year,+p.month-1,+p.day);const td=new Date();td.setHours(0,0,0,0);const diff=Math.round((td-day)/864e5);const lab=`Édition du ${day.toLocaleDateString("fr-FR",{weekday:"long",day:"numeric",month:"long"})} ${soir?"au soir":"au matin"}${diff===0?" · aujourd'hui":diff===1?" · hier":""}`;return[`${p.year}${p.month}${p.day}${soir?1:0}`,lab]};
+  const dq=q.trim();const dos=dq.length>2?`<div class="dosq"><span>Besoin de tout savoir sur <b>${esc(dq)}</b> sur les 2-3 derniers mois ?</span><button type="button" data-dos="${esc(dq)}">Demander un dossier</button></div>`:"";
+  if(!l.length){$("feed").innerHTML=dos+`<p class="empty">${items.length?"Aucune alerte pour ce filtre dans Qui Bouge.":"Pas encore d'alertes : la prochaine édition arrive bientôt."}</p>`;return}
+  if(grp==="edition"){const ed=i=>{if(i.rattrapage)return["0","Rattrapage : l'essentiel des 3 derniers mois"];const t=new Date(i.ajout||0);if(!i.ajout||isNaN(t))return["0","Éditions précédentes"];const p=new Intl.DateTimeFormat("fr-FR",{timeZone:"Europe/Paris",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",hour12:false}).formatToParts(t).reduce((o,x)=>(o[x.type]=x.value,o),{});const soir=+p.hour>=14;const day=new Date(+p.year,+p.month-1,+p.day);const td=new Date();td.setHours(0,0,0,0);const diff=Math.round((td-day)/864e5);const lab=`Édition du ${day.toLocaleDateString("fr-FR",{weekday:"long",day:"numeric",month:"long"})} ${soir?"au soir":"au matin"}${diff===0?" · aujourd'hui":diff===1?" · hier":""}`;return[`${p.year}${p.month}${p.day}${soir?1:0}`,lab]};
   const g={},lb={};for(const i of l){const [k,t]=ed(i);(g[k]=g[k]||[]).push(i);lb[k]=t}
-  $("feed").innerHTML=Object.keys(g).sort().reverse().map(k=>`<div class="day"><h3>${esc(lb[k])}<span class="cnt">${g[k].length}</span></h3><div class="grid">${g[k].sort((a,b)=>String(b.date).localeCompare(String(a.date))||(b.ajout||0)-(a.ajout||0)).map(card).join("")}</div></div>`).join("")}else
+  $("feed").innerHTML=dos+Object.keys(g).sort().reverse().map(k=>`<div class="day"><h3>${esc(lb[k])}<span class="cnt">${g[k].length}</span></h3><div class="grid">${g[k].sort((a,b)=>String(b.date).localeCompare(String(a.date))||(b.ajout||0)-(a.ajout||0)).map(card).join("")}</div></div>`).join("")}else
   if(grp==="journal"){const g={};for(const i of l)(g[srcName(i)]=g[srcName(i)]||[]).push(i);
-  $("feed").innerHTML=Object.entries(g).sort((a,b)=>b[1].length-a[1].length||a[0].localeCompare(b[0],"fr")).map(([n,a])=>`<div class="day"><h3>${esc(n)}<span class="cnt">${a.length}</span></h3><div class="grid">${a.map(card).join("")}</div></div>`).join("")}else{
+  $("feed").innerHTML=dos+Object.entries(g).sort((a,b)=>b[1].length-a[1].length||a[0].localeCompare(b[0],"fr")).map(([n,a])=>`<div class="day"><h3>${esc(n)}<span class="cnt">${a.length}</span></h3><div class="grid">${a.map(card).join("")}</div></div>`).join("")}else{
   const days={};for(const i of l)(days[i.date]=days[i.date]||[]).push(i);
-  $("feed").innerHTML=Object.keys(days).sort().reverse().map(d=>`<div class="day"><h3>${esc(fmtDay(d))}</h3><div class="grid">${days[d].map(card).join("")}</div></div>`).join("")}
+  $("feed").innerHTML=dos+Object.keys(days).sort().reverse().map(d=>`<div class="day"><h3>${esc(fmtDay(d))}</h3><div class="grid">${days[d].map(card).join("")}</div></div>`).join("")}
   observe()}
 const io="IntersectionObserver" in window?new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{rootMargin:"0px 0px -40px"}):null;
 function observe(){document.querySelectorAll(".rise:not(.in)").forEach((el,k)=>{el.style.transitionDelay=Math.min(k%6,5)*60+"ms";io?io.observe(el):el.classList.add("in")})}
@@ -489,19 +493,19 @@ $("fj").addEventListener("change",e=>{jrn=e.target.value;e.target.classList.togg
 $("grp").addEventListener("click",e=>{const b=e.target.closest("[data-g]");if(!b)return;grp=b.dataset.g;ls.set("b_grp2",grp);$("grp").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));feed()});
 addEventListener("hashchange",fromHash);
 addEventListener("keydown",e=>{if(e.key==="Escape")closeF()});
-document.addEventListener("click",e=>{const s=e.target.closest(".star");if(s){const id=s.dataset.s;stars.has(id)?stars.delete(id):stars.add(id);ls.set("b_stars",[...stars]);document.querySelectorAll(`.star[data-s="${CSS.escape(id)}"]`).forEach(b=>{b.setAttribute("aria-pressed",stars.has(id));b.textContent=stars.has(id)?"★":"☆"});nav();return}
+document.addEventListener("click",e=>{const dz=e.target.closest("[data-dos]");if(dz){mlOpen(dz.dataset.dos,"dossier");return}const s=e.target.closest(".star");if(s){const id=s.dataset.s;stars.has(id)?stars.delete(id):stars.add(id);ls.set("b_stars",[...stars]);document.querySelectorAll(`.star[data-s="${CSS.escape(id)}"]`).forEach(b=>{b.setAttribute("aria-pressed",stars.has(id));b.textContent=stars.has(id)?"★":"☆"});nav();return}
   const fx=e.target.closest("[data-f]");if(fx){e.preventDefault();fiche(fx.dataset.f);return}
   if(e.target.closest("[data-close]")){closeF();return}
   const g=e.target.closest("[data-go]");if(g){if(cat!=="all"||foc||sect||reg||q){cat="all";foc="";sect="";reg="";jrn="";q="";$("q").value="";selects();radar();nav();feed()}const t=document.getElementById("a-"+g.dataset.go);if(t){t.classList.add("in");t.scrollIntoView({behavior:"smooth",block:"center"})}}});
 addEventListener("pagehide",()=>{if(items.length)ls.set("b_seen",Date.now())});
 
 const ML="quibouge.alertes@gmail.com";let mlA="ajout";
-const mlLines=()=>{if(mlA==="liste")return["Liste"];const n=$("mlN").value.split(/\n|;/).map(x=>x.trim()).filter(Boolean);const note=$("mlNote").value.trim();return n.map(x=>mlA==="ajout"?`Ajout : ${x} (${$("mlType").value})${note?" — "+note:""}`:`Retrait : ${x}`)};
+const mlLines=()=>{if(mlA==="liste")return["Liste"];if(mlA==="dossier"){return $("mlN").value.split(/\n|;/).map(x=>x.trim()).filter(Boolean).map(x=>`Dossier : ${x}`)}const n=$("mlN").value.split(/\n|;/).map(x=>x.trim()).filter(Boolean);const note=$("mlNote").value.trim();return n.map(x=>mlA==="ajout"?`Ajout : ${x} (${$("mlType").value})${note?" — "+note:""}`:`Retrait : ${x}`)};
 const mlPrev=()=>{const l=mlLines();$("mlPrev").textContent=l.join("\n");$("mlPrev").hidden=$("mlPrevH").hidden=!l.length};
-const mlOpen=()=>{const m=$("ml");m.hidden=false;document.body.style.overflow="hidden";setTimeout(()=>$("mlN").focus(),50)};
+const mlOpen=(pre,act)=>{if(act){const b=$("mlAct").querySelector(`[data-a="${act}"]`);if(b)b.click()}if(typeof pre==="string"){$("mlN").value=pre;mlPrev()}const m=$("ml");m.hidden=false;document.body.style.overflow="hidden";setTimeout(()=>$("mlN").focus(),50)};
 const mlClose=()=>{$("ml").hidden=true;document.body.style.overflow=""};
-$("mlOpen").addEventListener("click",mlOpen);
-$("ml").addEventListener("click",e=>{if(e.target.closest("[data-mlclose]"))mlClose();const b=e.target.closest("[data-a]");if(b){mlA=b.dataset.a;$("mlAct").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));$("mlFields").hidden=mlA==="liste";$("mlTypeW").hidden=mlA!=="ajout";mlPrev()}});
+$("mlOpen").addEventListener("click",()=>mlOpen());
+$("ml").addEventListener("click",e=>{if(e.target.closest("[data-mlclose]"))mlClose();const b=e.target.closest("[data-a]");if(b){mlA=b.dataset.a;$("mlAct").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));$("mlFields").hidden=mlA==="liste";$("mlTypeW").hidden=mlA!=="ajout";$("mlDos").hidden=mlA!=="dossier";mlPrev()}});
 ["mlN","mlType","mlNote"].forEach(id=>$(id).addEventListener("input",mlPrev));
 $("mlf").addEventListener("submit",e=>{e.preventDefault();const l=mlLines();if(!l.length){$("mlN").focus();return}location.href=`mailto:${ML}?subject=${encodeURIComponent("Qui Bouge – ma liste")}&body=${encodeURIComponent(l.join("\n")+"\n")}`});
 addEventListener("keydown",e=>{if(e.key==="Escape")mlClose()});
