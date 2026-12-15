@@ -452,7 +452,7 @@ const srcName=i=>{const s=String(i.source||"").trim();if(!s)return"Autres";if(/^
 const slug=s=>String(s||"").normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"");
 if(!CATS.some(c=>c[0]===cat))cat="all";
 const stars=new Set(ls.get("b_stars",[]));
-const lastSeen=ls.get("b_seen",0);
+const lastSeen=ls.get("b_seen2",0);
 const catVars=c=>`--k:var(--k-${LAB[c]?c:"depart"})`;
 
 const IC={all:'<path d="M4 5h13v14H6a2 2 0 0 1-2-2zM17 9h3v8a2 2 0 0 1-2 2M7 9h7M7 13h7M7 16h4"/>',
@@ -604,7 +604,7 @@ document.addEventListener("click",e=>{const sv=e.target.closest("[data-suiv]");i
   const fx=e.target.closest("[data-f]");if(fx){e.preventDefault();fiche(fx.dataset.f);return}
   if(e.target.closest("[data-close]")){closeF();return}
   const g=e.target.closest("[data-go]");if(g){if(cat!=="all"||foc||sect||reg||q){cat="all";foc="";sect="";reg="";jrn="";q="";$("q").value="";selects();radar();nav();feed()}const t=document.getElementById("a-"+g.dataset.go);if(t){t.classList.add("in");t.scrollIntoView({behavior:"smooth",block:"center"})}}});
-addEventListener("pagehide",()=>{if(items.length)ls.set("b_seen",Date.now())});
+addEventListener("pagehide",()=>{if(items.length){const m=Math.max(...items.map(i=>+i.ajout||0));if(m>ls.get("b_seen2",0))ls.set("b_seen2",m)}});
 
 const ML="quibouge.alertes@gmail.com";let mlA="ajout";
 const mlLines=()=>{if(mlA==="liste")return["Liste"];if(mlA==="dossier"){return $("mlN").value.split(/\n|;/).map(x=>x.trim()).filter(Boolean).map(x=>`Dossier : ${x}`)}const n=$("mlN").value.split(/\n|;/).map(x=>x.trim()).filter(Boolean);const note=$("mlNote").value.trim();return n.map(x=>mlA==="ajout"?`Ajout : ${x} (${$("mlType").value})${note?" — "+note:""}`:`Retrait : ${x}`)};
