@@ -429,8 +429,8 @@ footer a{color:var(--bg)}
 <div class="ct-row"><button type="button" id="ctDone">✓ Marquer comme contacté</button></div>
 <details><summary class="ct-lb" style="cursor:pointer">Ma signature et ma plaquette</summary>
 <label class="ct-lb" for="ctSig">Signature</label><textarea class="ct-ta" id="ctSig" style="min-height:90px"></textarea>
-<label class="ct-lb" for="ctPl">Lien vers ta plaquette (facultatif)</label><input class="ct-in" id="ctPl" placeholder="https://…" inputmode="url">
-<p class="ct-note">Enregistré sur ce téléphone. Sans lien, pense à joindre la plaquette dans Outlook avant d'envoyer.</p></details>
+<label class="ct-lb" for="ctPl">Lien vers une autre plaquette (facultatif)</label><input class="ct-in" id="ctPl" placeholder="Par défaut : ta plaquette Tax &amp; Legal" inputmode="url">
+<p class="ct-note">Enregistré sur ce téléphone. Le mail « Présentation » contient déjà le lien vers ta plaquette.</p></details>
 </aside></div>
 
 
@@ -654,29 +654,30 @@ function cxBtns(i,o){if(!o||!o.nom||!i.id)return"";const k=pKey(o);const done=ct
   return `<span class="cx"><a href="${esc(liUrl(o))}" target="_blank" rel="noopener" aria-label="LinkedIn de ${esc(o.nom)}">in</a><button type="button" class="${done?"ok":""}" data-ct="${esc(i.id)}" data-cn="${esc(o.nom)}" aria-label="Contacter ${esc(o.nom)}">${done?"✓":"✉"}</button></span>`}
 const prenom=n=>String(n||"").trim().split(/\s+/)[0]||"";
 let ctCur=null,ctTp="felic";
-const sig=()=>ls.get("b_sig","Charles\nLivingstone RH");
-const plq=()=>ls.get("b_plq","");
+const SIG0="Charles du Pontavice\nAssocié référent – Livingstone RH\n+33 7 89 02 14 03\n12, rue de Naples – Paris 8\nwww.livingstone-rh.com",PLQ0="https://balthazardelinares-dotcom.github.io/quibouge/plaquette-livingstone.pdf",EQUIPE="https://www.livingstone-rh.com/#equipe";
+const sig=()=>{const v=ls.get("b_sig","");return !v||v==="Charles\nLivingstone RH"?SIG0:v};
+const plq=()=>ls.get("b_plq","")||PLQ0;
 function ctFait(i,o){const e=(i.entreprises||[])[0]||"";const p=o.poste||"";
   if(i.categorie==="depart")return `votre nouvelle étape${e?" après "+e:""}`;
   if(i.categorie==="nomination"||i.categorie==="recrutement"||/promeu|promot|nomm|rejoin|arriv|devient|coopt|prend la t|succ[eè]de|recrut/i.test((i.titre||"")+" "+p))return `votre nomination${p?" ("+p.replace(/^./,c=>c.toLowerCase())+(e&&!p.includes(e)?", "+e:"")+")":e?" chez "+e:""}`;
   return e?`l'actualité ${/^[aeiouyhéèêâîô]/i.test(e)?"d'":"de "}${e}`:"votre actualité"}
-function ctText(){const {i,o}=ctCur;const P=prenom(o.nom);const f=ctFait(i,o);const pl=plq();const pls=pl?`\n\nMa plaquette : ${pl}`:"";
-  const T={felic:[`Félicitations`,`Bonjour ${P},\n\nJe viens d'apprendre ${f} : toutes mes félicitations !\n\nJe serais ravi d'échanger avec vous à l'occasion, notamment si vous êtes amené(e) à renforcer vos équipes.${pls}\n\nBien à vous,\n${sig()}`],
+function ctText(){const {i,o}=ctCur;const P=prenom(o.nom);const f=ctFait(i,o);const pl=plq();
+  const T={felic:[`Félicitations`,`Bonjour ${P},\n\nJe viens d'apprendre ${f} : toutes mes félicitations !\n\nJe serais ravi d'échanger avec vous à l'occasion.\n\nBien à vous,\n${sig()}`],
     revoir:[`Un café prochainement ?`,`Bonjour ${P},\n\nJ'ai vu passer ${f}, félicitations. Cela fait un moment que nous n'avons pas échangé : seriez-vous disponible pour un café ou un déjeuner dans les prochaines semaines ?\n\nBien à vous,\n${sig()}`],
-    pres:[`Présentation – ${sig().split("\n").slice(-1)[0]}`,`Bonjour ${P},\n\nFélicitations pour ${f}.\n\nJe me permets de me présenter : chasseur de têtes, j'accompagne directions juridiques, cabinets d'avocats et directions financières dans leurs recrutements.${pl?"\n\nVous trouverez ma plaquette ici : "+pl:" Vous trouverez ma plaquette en pièce jointe."}\n\nJe serais heureux d'en discuter si vos équipes évoluent.\n\nBien cordialement,\n${sig()}`]};
+    pres:[`Présentation – Livingstone RH`,`Bonjour ${P},\n\nFélicitations pour ${f}.\n\nJe me permets de me présenter : associé chez Livingstone RH, j'accompagne depuis 15 ans cabinets d'avocats et directions juridiques dans le recrutement de leurs associés, collaborateurs, directeurs juridiques et fiscalistes.\n\nDécouvrez notre approche : ${pl}\nEt notre équipe : ${EQUIPE}\n\nJe serais heureux d'en discuter si vos équipes évoluent.\n\nBien cordialement,\n${sig()}`]};
   return T[ctTp]}
 function ctFill(){const [ob,tx]=ctText();$("ctObj").value=ob;$("ctTa").value=tx;$("ctTpl").querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.tp===ctTp));
-  $("ctPlq").textContent=(ctTp==="pres"&&!plq())?"📎 Pense à joindre ta plaquette dans Outlook (ou ajoute son lien dans « Ma signature »).":"";ctLink()}
+  $("ctPlq").textContent="";ctLink()}
 function ctLink(){const {o}=ctCur;const m=okMail(o.email);$("ctSend").href=`mailto:${m?encodeURIComponent(m).replace("%40","@"):""}?subject=${encodeURIComponent($("ctObj").value)}&body=${encodeURIComponent($("ctTa").value)}`}
 function ctOpen(id,nom){const i=items.find(x=>x.id===id);if(!i)return;const o=(i.personnes||[]).map(x=>typeof x==="string"?{nom:x}:x).find(x=>x.nom===nom);if(!o)return;
   ctCur={i,o};ctTp=i.categorie==="depart"?"revoir":"felic";$("ctT").textContent=o.nom;$("ctWho").textContent=[o.poste,(i.entreprises||[]).join(", ")].filter(Boolean).join(" · ");
   const m=okMail(o.email);$("ctMail").innerHTML=m?`<p class="ct-note">E-mail pro : <span class="ct-mail">${esc(m)}</span>${okUrl(o.profil)?` · <a href="${esc(o.profil)}" target="_blank" rel="noopener">source</a>`:""}</p>`:`<p class="ct-note">Pas d'e-mail public trouvé : passe par LinkedIn (ou complète l'adresse dans ta messagerie).${okUrl(o.profil)?` <a href="${esc(o.profil)}" target="_blank" rel="noopener">Page officielle ↗</a>`:""}</p>`;
-  $("ctSig").value=sig();$("ctPl").value=plq();$("ctDone").textContent=cts[pKey(o)]?"✓ Contacté le "+cts[pKey(o)]:"✓ Marquer comme contacté";ctFill();$("ct").hidden=false;document.body.style.overflow="hidden"}
+  $("ctSig").value=sig();$("ctPl").value=ls.get("b_plq","");$("ctDone").textContent=cts[pKey(o)]?"✓ Contacté le "+cts[pKey(o)]:"✓ Marquer comme contacté";ctFill();$("ct").hidden=false;document.body.style.overflow="hidden"}
 const ctClose=()=>{$("ct").hidden=true;if(["pi","fiche","ml"].every(k=>$(k).hidden))document.body.style.overflow=""};
 const ctMark=()=>{if(!ctCur)return;const k=pKey(ctCur.o);cts[k]=new Date().toLocaleDateString("fr-FR");ls.set("b_contactes",cts);$("ctDone").textContent="✓ Contacté le "+cts[k];document.querySelectorAll(`[data-cn="${CSS.escape(ctCur.o.nom)}"]`).forEach(b=>{b.classList.add("ok");b.textContent="✓"});adjRender()};
 $("ct").addEventListener("click",e=>{if(e.target.closest("[data-cclose]")){ctClose();return}const t=e.target.closest("[data-tp]");if(t){ctTp=t.dataset.tp;ctFill()}});
 $("ctObj").addEventListener("input",ctLink);$("ctTa").addEventListener("input",ctLink);
-$("ctSig").addEventListener("change",()=>{ls.set("b_sig",$("ctSig").value.trim()||"Charles\nLivingstone RH");ctFill()});
+$("ctSig").addEventListener("change",()=>{ls.set("b_sig",$("ctSig").value.trim()||SIG0);ctFill()});
 $("ctPl").addEventListener("change",()=>{const v=$("ctPl").value.trim();ls.set("b_plq",okUrl(v));ctFill()});
 $("ctSend").addEventListener("click",()=>setTimeout(ctMark,400));
 $("ctLi").addEventListener("click",async()=>{const {o}=ctCur;const tx=$("ctTa").value;try{await navigator.clipboard.writeText(tx)}catch(e){}$("ctLi").textContent="Message copié ✓ · ouverture…";setTimeout(()=>$("ctLi").textContent="in · Copier + ouvrir LinkedIn",2500);window.open(liUrl(o),"_blank","noopener");setTimeout(ctMark,400)});
