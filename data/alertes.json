@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-14T22:35:07Z",
+ "maj": "2026-12-15T00:20:00Z",
  "alertes": [
   {
    "ajout": 1797287621680,
@@ -550,8 +550,10 @@
    ],
    "personnes": [
     {
+     "linkedin": "https://www.linkedin.com/in/benoitdesforges",
      "nom": "Benoit Desforges",
-     "poste": "Managing Partner, Fonds France Nucléaire"
+     "poste": "Managing Partner, Fonds France Nucléaire",
+     "profil": "https://siparex.com/?p=7574"
     }
    ],
    "piste": "Fonds bien doté qui va multiplier les prises de participation dans des PME et ETI du nucléaire : autant de futurs besoins en DAF et dirigeants.",
@@ -1103,8 +1105,11 @@
    ],
    "personnes": [
     {
+     "email": "abizard@kslaw.com",
+     "linkedin": "https://www.linkedin.com/in/agn%C3%A8s-bizard-86543230",
      "nom": "Agnès Bizard",
-     "poste": "Associée arbitrage international, King & Spalding"
+     "poste": "Associée arbitrage international, King & Spalding",
+     "profil": "https://www.kslaw.com/people/agnes-bizard"
     }
    ],
    "piste": "Promotion interne en arbitrage : le bureau va devoir renforcer ses rangs de collaborateurs seniors sous sa nouvelle associée.",
@@ -1431,7 +1436,8 @@
     },
     {
      "nom": "Arnaud Naudan",
-     "poste": "président du directoire de BDO France"
+     "poste": "président du directoire de BDO France",
+     "profil": "https://www.bdo.fr/en-gb/our-people/arnaud-naudan"
     }
    ],
    "photo": "photos/2026-12-10-bdo-elide.jpg",
@@ -1458,8 +1464,11 @@
    "liens": [],
    "personnes": [
     {
+     "email": "CDelivre@wfw.com",
+     "linkedin": "https://www.linkedin.com/in/cendrine-delivr%C3%A9-03625a18",
      "nom": "Cendrine Delivré",
-     "poste": "Avocate"
+     "poste": "Avocate",
+     "profil": "https://www.wfw.com/people/cendrine-delivre/"
     }
    ],
    "piste": "Arrivée latérale chez WFW : vérifier le cabinet quitté et l'équipe éventuellement à reconstituer.",
@@ -1491,12 +1500,17 @@
    ],
    "personnes": [
     {
+     "email": "arthur.dethomas@hlc.com",
+     "linkedin": "https://www.linkedin.com/in/arthurdethomas",
      "nom": "Arthur Dethomas",
-     "poste": "Managing partner du bureau de Paris"
+     "poste": "Managing partner du bureau de Paris",
+     "profil": "https://www.hlc.com/en/dethomas-arthur"
     },
     {
+     "email": "xenia.legendre@hlc.com",
      "nom": "Xenia Legendre",
-     "poste": "Managing partner sortante"
+     "poste": "Managing partner sortante",
+     "profil": "https://hlc.com/en/professionals/xenia-legendre"
     }
    ],
    "piste": "Changement de gouvernance en pleine intégration post-fusion (et avant le rapprochement annoncé avec Cahill) : risques de départs et besoins de recrutements latéraux.",
@@ -1659,12 +1673,17 @@
    ],
    "personnes": [
     {
+     "email": "Elsa.Decourt@ashurstperkins.com",
+     "linkedin": "https://www.linkedin.com/in/elsa-decourt-a7086191",
      "nom": "Elsa Decourt",
-     "poste": "Associée corporate/restructuring"
+     "poste": "Associée corporate/restructuring",
+     "profil": "https://www.ashurstperkinscoie.com/en/people/elsa-decourt/"
     },
     {
+     "email": "Maxime.Gandibleux@ashurstperkins.com",
      "nom": "Maxime Gandibleux",
-     "poste": "Associé réglementation financière"
+     "poste": "Associé réglementation financière",
+     "profil": "https://www.ashurstperkinscoie.com/en/people/maxime-gandibleux/"
     }
    ],
    "piste": "Première vague de promotions de l'entité fusionnée : des équipes restructuring et regulatory à compléter en collaborateurs.",
@@ -1922,12 +1941,16 @@
    ],
    "personnes": [
     {
+     "linkedin": "https://www.linkedin.com/in/antonio-rubino-a132591aa",
      "nom": "Antonio Rubino",
-     "poste": "CEO et président du conseil d'administration de Forvis Mazars en Suisse"
+     "poste": "CEO et président du conseil d'administration de Forvis Mazars en Suisse",
+     "profil": "https://www.forvismazars.com/ch/fr/users/our-team/antonio-rubino"
     },
     {
+     "linkedin": "https://www.linkedin.com/in/angelo-accardi",
      "nom": "Angelo Accardi",
-     "poste": "DACH Head of Strategic Growth, ancien CEO"
+     "poste": "DACH Head of Strategic Growth, ancien CEO",
+     "profil": "https://forvismazars.com/ch/en/users/our-team/angelo-accardi"
     }
    ],
    "photo": "photos/2026-12-01-forvis-mazars-suisse.jpg",
@@ -2058,7 +2081,8 @@
    "personnes": [
     {
      "nom": "Romain Genois",
-     "poste": "avocat counsel, département fiscal"
+     "poste": "avocat counsel, département fiscal",
+     "profil": "https://cms.law/fr/fra/avocats/romain-genois"
     }
    ],
    "photo": "photos/2026-11-25-cms-lyon-genois.jpg",
@@ -2154,8 +2178,10 @@
    ],
    "personnes": [
     {
+     "linkedin": "https://www.linkedin.com/in/hinda-gharbi-1712226",
      "nom": "Hinda Gharbi",
-     "poste": "Directrice générale, Bureau Veritas"
+     "poste": "Directrice générale, Bureau Veritas",
+     "profil": "https://group.bureauveritas.com/group/governance/executive-committee"
     }
    ],
    "piste": "Bureau Veritas multiplie les acquisitions dans le cadre de LEAP | 28 : ses équipes M&A et d'intégration ont besoin de renforts.",
@@ -2240,8 +2266,10 @@
      "poste": "Président de Sodikart"
     },
     {
+     "linkedin": "https://www.linkedin.com/in/alexandre-t-61a8086",
      "nom": "Alexandre Tremblin",
-     "poste": "Partner, Siparex ETI"
+     "poste": "Partner, Siparex ETI",
+     "profil": "https://www.siparex.com/en/the-group/the-teams/page/10/"
     },
     {
      "nom": "Maxime Picat",
@@ -2435,7 +2463,8 @@
    "personnes": [
     {
      "nom": "Nicolas Bos",
-     "poste": "Directeur général de Richemont"
+     "poste": "Directeur général de Richemont",
+     "profil": "https://www.richemont.com/about-us/corporate-governance/nicolas-bos"
     },
     {
      "nom": "Johann Rupert",
@@ -2558,7 +2587,8 @@
     },
     {
      "nom": "Jean-Marie Leroy",
-     "poste": "Partner, responsable Small Cap de LBO France"
+     "poste": "Partner, responsable Small Cap de LBO France",
+     "profil": "https://www.lbofrance.com/en/equipe/jean-marie-leroy-2/"
     }
    ],
    "piste": "Nouveau LBO avec une ligne de croissance externe : besoin probable de profils finance et M&A pour accompagner les acquisitions.",
@@ -2704,8 +2734,10 @@
      "poste": "Partner, Siparex ETI"
     },
     {
+     "linkedin": "https://www.linkedin.com/in/benjamin-rousseau-calisti-4544582",
      "nom": "Benjamin Rousseau-Calisti",
-     "poste": "Partner, Fonds France Nucléaire (Siparex)"
+     "poste": "Partner, Fonds France Nucléaire (Siparex)",
+     "profil": "https://www.siparex.com/en/the-group/the-teams/page/10/"
     }
    ],
    "piste": "Deux départs à remplacer chez IK Partners (directrice de participations) et chez Weinberg Capital Partners.",
@@ -2781,32 +2813,46 @@
    "liens": [],
    "personnes": [
     {
+     "email": "alexandre.namoun@lw.com",
      "nom": "Alexandre Namoun",
-     "poste": "Associé corporate"
+     "poste": "Associé corporate",
+     "profil": "https://www.lw.com/en/people/alexandre-namoun"
     },
     {
+     "email": "francois.blanchet@lw.com",
      "nom": "François Blanchet",
-     "poste": "Counsel corporate"
+     "poste": "Counsel corporate",
+     "profil": "https://www.lw.com/en/people/francois-blanchet"
     },
     {
+     "email": "morgane.chaloin@lw.com",
      "nom": "Morgane Chaloin",
-     "poste": "Counsel corporate"
+     "poste": "Counsel corporate",
+     "profil": "https://www.lw.com/fr/people/morgane-chaloin"
     },
     {
+     "email": "aymerick.fradin@lw.com",
      "nom": "Aymerick Fradin",
-     "poste": "Counsel corporate"
+     "poste": "Counsel corporate",
+     "profil": "https://www.lw.com/en/people/aymerick-fradin"
     },
     {
+     "email": "julia.lefevre@lw.com",
      "nom": "Julia Lefevre",
-     "poste": "Counsel corporate"
+     "poste": "Counsel corporate",
+     "profil": "https://www.lw.com/en/people/julia-lefevre"
     },
     {
+     "email": "hugo.bodkin@lw.com",
      "nom": "Hugo Bodkin",
-     "poste": "Counsel restructuring"
+     "poste": "Counsel restructuring",
+     "profil": "https://www.lw.com/fr/people/hugo-bodkin"
     },
     {
+     "email": "hugo.matricon@lw.com",
      "nom": "Hugo Matricon",
-     "poste": "Counsel fiscal"
+     "poste": "Counsel fiscal",
+     "profil": "https://www.lw.com/people/hugo-matricon"
     }
    ],
    "piste": "Les counsel non promus associés et les collaborateurs seniors corporate de Latham peuvent être ouverts à une offre d'association ailleurs.",
@@ -2840,7 +2886,8 @@
    "personnes": [
     {
      "nom": "Luigi La Corte",
-     "poste": "Directeur financier sortant de Galderma"
+     "poste": "Directeur financier sortant de Galderma",
+     "profil": "https://www.galderma.com/luigi-la-corte"
     }
    ],
    "piste": "Recherche d'un CFO pour un poids lourd de la bourse suisse, sans successeur encore désigné.",
@@ -2945,11 +2992,14 @@
     },
     {
      "nom": "Augustin de Jerphanion",
-     "poste": "Senior Partner, Siparex"
+     "poste": "Senior Partner, Siparex",
+     "profil": "https://siparex.com/en/the-group/the-teams/page/3"
     },
     {
+     "linkedin": "https://www.linkedin.com/in/henri-dumas-045061102",
      "nom": "Henri Dumas",
-     "poste": "Partner, Siparex"
+     "poste": "Partner, Siparex",
+     "profil": "https://www.siparex.com/en/the-group/the-teams/page/4/"
     }
    ],
    "piste": "Le management devient majoritaire avec un nouvel actionnaire financier, ce qui ouvre souvent le renforcement de la direction financière et du reporting.",
@@ -3081,16 +3131,22 @@
      "poste": "Associé restructuring"
     },
     {
+     "email": "mlarbaoui@whitecase.com",
      "nom": "Mounia Larbaoui",
-     "poste": "Associée arbitrage"
+     "poste": "Associée arbitrage",
+     "profil": "https://whitecase.com/people/mounia-larbaoui"
     },
     {
+     "email": "claire.sardet@whitecase.com",
      "nom": "Claire Sardet",
-     "poste": "Associée fiscal"
+     "poste": "Associée fiscal",
+     "profil": "https://www.whitecase.com/people/claire-sardet"
     },
     {
+     "email": "victoire.segard@whitecase.com",
      "nom": "Victoire Segard",
-     "poste": "Associée contentieux"
+     "poste": "Associée contentieux",
+     "profil": "https://whitecase.com/people/victoire-segard"
     }
    ],
    "piste": "Une promotion large qui peut pousser des seniors non retenus en fiscal et contentieux à chercher une association latérale.",
@@ -3575,16 +3631,21 @@
    "liens": [],
    "personnes": [
     {
+     "email": "frederic.nouel@gide.com",
      "nom": "Frédéric Nouel",
-     "poste": "Senior partner"
+     "poste": "Senior partner",
+     "profil": "https://www.gide.com/en/lawyers/frederic-nouel/"
     },
     {
+     "email": "levraud@gide.com",
      "nom": "Jean-François Levraud",
-     "poste": "Managing partner"
+     "poste": "Managing partner",
+     "profil": "https://www.gide.com/en/lawyers/jean-francois-levraud/"
     },
     {
      "nom": "Caroline Lan",
-     "poste": "Membre du comité exécutif"
+     "poste": "Membre du comité exécutif",
+     "profil": "https://gide.com/en/node/3878"
     }
    ],
    "piste": "Continuité de la direction de Gide, qui poursuit ses recrutements d'associés (retour de Judith Rousvoal en décembre).",
@@ -3818,7 +3879,8 @@
    "personnes": [
     {
      "nom": "Alexandru Popescu",
-     "poste": "Directeur financier de Generali France"
+     "poste": "Directeur financier de Generali France",
+     "profil": "https://www.generali.fr/institutionnel/alexandru-popescu"
     }
    ],
    "piste": "Promotion interne qui libère le poste de directeur financier adjoint et peut entraîner une recomposition de l'équipe finance de Generali France.",
@@ -3844,8 +3906,10 @@
    "liens": [],
    "personnes": [
     {
+     "linkedin": "https://www.linkedin.com/in/christophe-pourreau",
      "nom": "Christophe Pourreau",
-     "poste": "Associé fiscal"
+     "poste": "Associé fiscal",
+     "profil": "https://cms.law/en/fra/people/christophe-pourreau"
     }
    ],
    "piste": "Un profil d'ancien haut fonctionnaire qui renforce l'attractivité de CMS en fiscalité ; les cabinets concurrents pourraient chercher des recrues comparables.",
@@ -3972,8 +4036,10 @@
    "liens": [],
    "personnes": [
     {
+     "email": "ederancher@proskauer.com",
      "nom": "Édouard de Rancher",
-     "poste": "Associé fiscal"
+     "poste": "Associé fiscal",
+     "profil": "https://www.proskauer.com/professionals/edouard-de-rancher"
     }
    ],
    "piste": "Renforcement fiscal du bureau parisien de Proskauer, susceptible de recruter des collaborateurs en fiscalité transactionnelle.",
@@ -4231,8 +4297,10 @@
    "liens": [],
    "personnes": [
     {
+     "email": "guillaume.hecketsweiler@dlapiper.com",
      "nom": "Guillaume Hecketsweiler",
-     "poste": "Associé corporate"
+     "poste": "Associé corporate",
+     "profil": "https://www.dlapiper.com/fr-fr/people/h/hecketsweiler-guillaume"
     }
    ],
    "piste": "Passage d'un grand directeur juridique vers un cabinet : vérifier les postes de direction juridique laissés vacants et le recrutement d'équipe autour de lui.",
