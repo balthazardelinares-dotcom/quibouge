@@ -657,7 +657,7 @@ let ctCur=null,ctTp="felic";
 const SIG0="Charles du Pontavice\nAssocié référent – Livingstone RH\n+33 7 89 02 14 03\n12, rue de Naples – Paris 8\nwww.livingstone-rh.com",PLQ0="https://balthazardelinares-dotcom.github.io/quibouge/plaquette-livingstone.pdf",EQUIPE="https://www.livingstone-rh.com/#equipe";
 const sig=()=>{const v=ls.get("b_sig","");return !v||v==="Charles\nLivingstone RH"?SIG0:v};
 const plq=()=>ls.get("b_plq","")||PLQ0;
-function ctFait(i,o){const e=(i.entreprises||[])[0]||"";const p=o.poste||"";
+function ctFait(i,o){const e=(i.entreprises||[])[0]||"";const p=(o.poste||"").replace(/\s*\([^)]*\)/g,"").trim();
   if(i.categorie==="depart")return `votre nouvelle étape${e?" après "+e:""}`;
   if(i.categorie==="nomination"||i.categorie==="recrutement"||/promeu|promot|nomm|rejoin|arriv|devient|coopt|prend la t|succ[eè]de|recrut/i.test((i.titre||"")+" "+p))return `votre nomination${p?" ("+p.replace(/^./,c=>c.toLowerCase())+(e&&!p.includes(e)?", "+e:"")+")":e?" chez "+e:""}`;
   return e?`l'actualité ${/^[aeiouyhéèêâîô]/i.test(e)?"d'":"de "}${e}`:"votre actualité"}
